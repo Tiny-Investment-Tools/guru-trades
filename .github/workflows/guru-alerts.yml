@@ -2,7 +2,8 @@ name: Guru trade alerts
 
 on:
   schedule:
-    # Every 5 minutes, the most often GitHub allows. Free on a public repo.
+    # Every 5 minutes, the most often GitHub allows (runs may start a few
+    # minutes late when GitHub is busy). Free on a public repo.
     - cron: "*/5 * * * *"
     # Once a month, keep the schedule from being paused for inactivity.
     - cron: "0 9 1 * *"
