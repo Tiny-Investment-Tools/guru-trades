@@ -41,8 +41,12 @@ TYPE_LABEL = {"P": "🟢 Bought", "S": "🔴 Sold", "S (partial)": "🔴 Sold pa
               "E": "🔁 Exchanged"}
 
 
-def load_index(year):
-    data = ga.http_get(f"{BASE}/financial-pdfs/{year}FD.zip")
+def load_index(year, since=None):
+    """Return (reports, last_modified). reports is None if unchanged since `since`."""
+    data, last_modified = ga.http_get_conditional(
+        f"{BASE}/financial-pdfs/{year}FD.zip", since)
+    if data is None:
+        return None, last_modified
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         xml_name = next(n for n in z.namelist() if n.lower().endswith(".xml"))
         root = ET.fromstring(z.read(xml_name))
@@ -60,7 +64,7 @@ def load_index(year):
             "filed": get("FilingDate"),
             "year": str(year),
         })
-    return out
+    return out, last_modified
 
 
 def pdf_text(pdf_bytes):
@@ -117,14 +121,25 @@ def run():
 
     today = dt.date.today()
     years = [today.year] + ([today.year - 1] if today.month == 1 else [])
-    reports = []
+    modified = state.setdefault("house_index_modified", {})
+    reports, changed, complete = [], False, True
     for y in years:
         try:
-            reports += load_index(y)
+            got, last_modified = load_index(y, None if first_time else modified.get(str(y)))
         except Exception as e:
             print(f"ERROR loading House index {y}: {e}", file=sys.stderr)
-    if not reports:
-        return 1
+            complete = False
+            continue
+        if got is None:
+            complete = False  # unchanged, not downloaded again
+            continue
+        changed = True
+        reports += got
+        if last_modified:
+            modified[str(y)] = last_modified
+    if not changed:
+        print("House index unchanged since last check")
+        return 0
 
     new = [r for r in reports if r["doc_id"] and r["doc_id"] not in seen]
     if first_time:
@@ -152,9 +167,14 @@ def run():
         print(f"Sent {sent} House trade alerts")
 
     seen.update(r["doc_id"] for r in new)
-    # Keep only this and last year's ids so the file stays small.
-    keep = {r["doc_id"] for r in reports}
-    state["house_ptr"] = sorted(seen & keep)
+    if complete:
+        # Keep only ids still in the index so the file stays small.
+        keep = {r["doc_id"] for r in reports}
+        seen &= keep
+    for y in list(modified):
+        if y not in {str(x) for x in years}:
+            del modified[y]
+    state["house_ptr"] = sorted(seen)
     with open(ga.STATE_FILE, "w") as f:
         json.dump(state, f, indent=2, sort_keys=True)
         f.write("\n")

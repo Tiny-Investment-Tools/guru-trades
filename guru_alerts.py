@@ -35,17 +35,26 @@ def _user_agent():
 
 
 def http_get(url, retries=3):
-    req = urllib.request.Request(url, headers={
-        "User-Agent": _user_agent(),
-        "Accept-Encoding": "identity",
-    })
+    return http_get_conditional(url, None, retries)[0]
+
+
+def http_get_conditional(url, since, retries=3):
+    """GET a URL. If `since` (a Last-Modified value) is given and the file
+    hasn't changed, returns (None, since) without downloading it again."""
+    headers = {"User-Agent": _user_agent(), "Accept-Encoding": "identity"}
+    if since:
+        headers["If-Modified-Since"] = since
+    req = urllib.request.Request(url, headers=headers)
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = resp.read()
+                last_modified = resp.headers.get("Last-Modified")
             time.sleep(0.2)  # SEC allows max 10 requests/second
-            return data
+            return data, last_modified
         except urllib.error.HTTPError as e:
+            if e.code == 304:
+                return None, since
             if e.code in (429, 503) and attempt < retries - 1:
                 time.sleep(2 * (attempt + 1))
                 continue

@@ -2,9 +2,10 @@ name: Guru trade alerts
 
 on:
   schedule:
-    # Every hour, at 17 minutes past (GitHub is busiest on the hour).
-    # About 720 runner minutes a month, inside the free 2,000.
-    - cron: "17 * * * *"
+    # Every 5 minutes, the most often GitHub allows. Free on a public repo.
+    - cron: "*/5 * * * *"
+    # Once a month, keep the schedule from being paused for inactivity.
+    - cron: "0 9 1 * *"
   workflow_dispatch:
     inputs:
       test_message:
@@ -14,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: guru-alerts
@@ -22,7 +24,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v5
 
@@ -66,5 +68,12 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add state.json
             git commit -m "Update seen filings"
+            git pull --rebase --quiet origin main
             git push
           fi
+
+      - name: Keep the schedule active
+        if: ${{ github.event.schedule == '0 9 1 * *' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/guru-alerts.yml/enable"
