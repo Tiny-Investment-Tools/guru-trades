@@ -2,8 +2,9 @@ name: Guru trade alerts
 
 on:
   schedule:
-    # Every day at 13:00 and 22:00 UTC (SEC filings land during US hours).
-    - cron: "0 13,22 * * *"
+    # Every hour, at 17 minutes past (GitHub is busiest on the hour).
+    # About 720 runner minutes a month, inside the free 2,000.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       test_message:

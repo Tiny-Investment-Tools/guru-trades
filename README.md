@@ -3,7 +3,7 @@
 Sends you a Telegram message when a famous investor or a member of the US
 House of Representatives buys or sells stocks. Data comes free from the SEC
 (13F filings) and the House Clerk (trade reports), and it runs free on GitHub
-Actions twice a day.
+Actions every hour.
 
 **Note:** funds file 13F reports once a quarter, up to 45 days after the quarter
 ends. Most fund alerts arrive in mid-February, May, August and November.
