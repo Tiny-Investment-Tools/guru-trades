@@ -68,8 +68,23 @@ def send_telegram(text):
         }).encode()
         req = urllib.request.Request(
             f"https://api.telegram.org/bot{token}/sendMessage", data=body)
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            resp.read()
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                resp.read()
+        except urllib.error.HTTPError as e:
+            try:
+                reason = json.loads(e.read()).get("description", "")
+            except Exception:
+                reason = ""
+            hint = {
+                401: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
+                404: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
+                403: "The bot can't message you. Open your bot in Telegram and press Start.",
+            }.get(e.code, "")
+            if "chat not found" in reason.lower():
+                hint = ("Telegram doesn't know this chat. Check TELEGRAM_CHAT_ID is your "
+                        "number from @userinfobot (digits only), and press Start in your bot.")
+            raise SystemExit(f"Telegram error {e.code}: {reason}\n{hint}")
 
 
 def _chunks(text, size):
