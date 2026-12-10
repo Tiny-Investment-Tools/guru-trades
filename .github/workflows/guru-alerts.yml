@@ -1,0 +1,69 @@
+name: Guru trade alerts
+
+on:
+  schedule:
+    # Every day at 13:00 and 22:00 UTC (SEC filings land during US hours).
+    - cron: "0 13,22 * * *"
+  workflow_dispatch:
+    inputs:
+      test_message:
+        description: "Only send a test message to Telegram"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guru-alerts
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PDF reader
+        run: pip install --quiet pypdf
+
+      - name: Send test message
+        if: ${{ inputs.test_message }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python guru_alerts.py --test
+
+      - name: Check fund manager filings
+        if: ${{ !inputs.test_message }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python guru_alerts.py
+
+      - name: Check Congress trade reports
+        if: ${{ !inputs.test_message }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python congress_alerts.py
+
+      - name: Save what has been seen
+        if: ${{ !inputs.test_message && !cancelled() }}
+        run: |
+          if ! git diff --quiet state.json; then
+            git config user.name "guru-alerts-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Update seen filings"
+            git push
+          fi
