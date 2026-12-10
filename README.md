@@ -1,5 +1,7 @@
 # Guru trade alerts
 
+**Join the free public channel: [t.me/GuruTradeAlerts](https://t.me/GuruTradeAlerts)**
+
 Posts a Telegram message (to your private chat, a public channel, or both) when a famous investor or a member of the US
 House of Representatives buys or sells stocks. Data comes free from the SEC
 (13F filings) and the House Clerk (trade reports), and it runs free on GitHub
