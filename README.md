@@ -1,6 +1,6 @@
 # Guru trade alerts
 
-Sends you a Telegram message when a famous investor or a member of the US
+Posts a Telegram message (to your private chat, a public channel, or both) when a famous investor or a member of the US
 House of Representatives buys or sells stocks. Data comes free from the SEC
 (13F filings) and the House Clerk (trade reports), and it runs free on GitHub
 Actions every 5 minutes.
@@ -20,11 +20,24 @@ House members report each trade within 45 days, so those alerts come all year.
    **Settings → Secrets and variables → Actions → New repository secret** and add:
    - `TELEGRAM_BOT_TOKEN`: the token from step 1
    - `TELEGRAM_CHAT_ID`: the number from step 2
-   - `SEC_CONTACT_EMAIL`: any email you read (the SEC asks for a contact)
+   - `SEC_CONTACT_EMAIL` (optional): an email the SEC can contact about traffic
 4. **Test it.** Go to **Actions → Guru trade alerts → Run workflow**, tick
    "Only send a test message", and run. You should get a ✅ message.
 5. **Start tracking.** Run the workflow once more without the tick. It records
    each investor's latest filing; from then on you get a message for every new one.
+
+## Post to a public channel
+
+1. In Telegram, create a **New Channel**, make it **Public**, and pick a link
+   such as `t.me/your_channel`.
+2. In the channel, open **Administrators → Add Admin**, search for your bot,
+   and allow it to **post messages**.
+3. Add a secret `TELEGRAM_CHANNEL_ID` with the channel's username, including
+   the `@` (for example `@your_channel`).
+4. Run the test again. The ✅ message goes to your private chat and the channel.
+
+Remove `TELEGRAM_CHAT_ID` if you only want the channel. Every alert ends with a
+short "Not financial advice" line.
 
 ## Change who is tracked
 
@@ -35,3 +48,8 @@ which you can look up at https://www.sec.gov/edgar/search/.
 
 Edit `congress.json`. Leave `watchlist` empty to hear about every House member,
 or add last names, for example `"watchlist": ["Pelosi", "Khanna"]`.
+
+## Roadmap
+
+- **Next: Senate trades.** Add US Senate members' trade reports alongside the
+  House (from the Senate's eFD disclosure site).

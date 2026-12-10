@@ -5,7 +5,8 @@ Runs on a schedule in GitHub Actions. Uses only the Python standard library.
 
 Environment variables (set as GitHub Actions secrets):
   TELEGRAM_BOT_TOKEN  token from @BotFather
-  TELEGRAM_CHAT_ID    your Telegram user id (from @userinfobot)
+  TELEGRAM_CHAT_ID    your Telegram user id (from @userinfobot), optional
+  TELEGRAM_CHANNEL_ID a public channel's @username, optional
   SEC_CONTACT_EMAIL   an email the SEC can contact (they require one)
 """
 
@@ -61,12 +62,44 @@ def http_get_conditional(url, since, retries=3):
             raise
 
 
-def send_telegram(text):
+DISCLAIMER = "<i>Public filings only. Not financial advice.</i>"
+SEND_ERRORS = []
+
+
+def destinations():
+    """Your private chat and/or the public channel, whichever are set."""
+    out = []
+    for name in ("TELEGRAM_CHAT_ID", "TELEGRAM_CHANNEL_ID"):
+        value = os.environ.get(name, "").strip()
+        if value:
+            out.append((name, value))
+    return out
+
+
+def send_telegram(text, footer=True):
+    """Send to every destination. A failure for one destination is recorded
+    in SEND_ERRORS and doesn't stop the others (or the run)."""
+    if footer:
+        text = text.rstrip("\n") + "\n\n" + DISCLAIMER
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat_id:
+    targets = destinations()
+    if not token or not targets:
         print("[no Telegram secrets set, printing instead]\n" + text + "\n")
         return
+    for secret_name, chat_id in targets:
+        try:
+            _send_one(token, chat_id, text)
+        except TelegramError as e:
+            msg = f"{secret_name}: {e}"
+            print("ERROR " + msg, file=sys.stderr)
+            SEND_ERRORS.append(msg)
+
+
+class TelegramError(Exception):
+    pass
+
+
+def _send_one(token, chat_id, text):
     # Telegram messages max out at 4096 characters.
     for chunk in _chunks(text, 4000):
         body = urllib.parse.urlencode({
@@ -88,12 +121,15 @@ def send_telegram(text):
             hint = {
                 401: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
                 404: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
-                403: "The bot can't message you. Open your bot in Telegram and press Start.",
+                403: ("The bot can't post here. For your private chat, press Start in "
+                      "your bot. For the channel, make the bot an admin that can post."),
             }.get(e.code, "")
             if "chat not found" in reason.lower():
-                hint = ("Telegram doesn't know this chat. Check TELEGRAM_CHAT_ID is your "
-                        "number from @userinfobot (digits only), and press Start in your bot.")
-            raise SystemExit(f"Telegram error {e.code}: {reason}\n{hint}")
+                hint = ("Telegram doesn't know this chat. TELEGRAM_CHAT_ID should be your "
+                        "number from @userinfobot; TELEGRAM_CHANNEL_ID should be the "
+                        "channel's @username. Also check the bot was started or added "
+                        "as a channel admin.")
+            raise TelegramError(f"Telegram error {e.code}: {reason} {hint}".strip())
 
 
 def _chunks(text, size):
@@ -275,16 +311,19 @@ def run():
         json.dump(state, f, indent=2, sort_keys=True)
         f.write("\n")
 
+    # Errors stay in the run log (not Telegram), so a public channel never
+    # sees them and an outage doesn't send a message every 5 minutes.
     if errors and len(errors) == len(gurus):
-        send_telegram("⚠️ Guru alerts could not check any filings this run:\n"
-                      + esc("\n".join(errors[:5])))
         return 1
     return 0
 
 
 def test_message():
-    send_telegram("✅ Guru trade alerts are connected. You'll get a message here "
-                  "when a tracked investor buys or sells.")
+    send_telegram("✅ Guru trade alerts are connected. Messages will appear here "
+                  "when a tracked investor or member of Congress buys or sells.")
+    if SEND_ERRORS:
+        raise SystemExit("\n".join(SEND_ERRORS))
+    print("Sent to: " + ", ".join(n for n, _ in destinations()))
 
 
 if __name__ == "__main__":
