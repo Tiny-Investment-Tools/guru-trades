@@ -326,8 +326,26 @@ def test_message():
     print("Sent to: " + ", ".join(n for n, _ in destinations()))
 
 
+def announce():
+    """Post an update notice to the public channel only. The text is Telegram
+    HTML: write & as &amp; and use <b>bold</b> if you like."""
+    text = os.environ.get("ANNOUNCEMENT", "").replace("\\n", "\n").strip()
+    channel = os.environ.get("TELEGRAM_CHANNEL_ID", "").strip()
+    if not text:
+        raise SystemExit("The announcement is empty.")
+    if not channel:
+        raise SystemExit("Set the TELEGRAM_CHANNEL_ID secret to post announcements.")
+    # The workflow step sets only the channel, so your private chat is skipped.
+    send_telegram(text, footer=False)
+    if SEND_ERRORS:
+        raise SystemExit("\n".join(SEND_ERRORS))
+    print(f"Posted the announcement to {channel}")
+
+
 if __name__ == "__main__":
     if "--test" in sys.argv:
         test_message()
+    elif "--announce" in sys.argv:
+        announce()
     else:
         sys.exit(run())
