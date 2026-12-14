@@ -37,6 +37,20 @@ TRADE_RE = re.compile(
     r"(\d{2}/\d{2}/\d{4})\s+(\d{2}/\d{2}/\d{4})\s+"
     r"(\$[\d,]+\s*-\s*\$[\d,]+|Over \$[\d,]+|\$[\d,]+ ?\+?)",
     re.S)
+# Lines that end the previous row or the table header, so a company name
+# never reaches back past them: "F S: New", "S O: Trust", "$200?", amounts,
+# and comments that wrap onto a line starting in lower case.
+NAME_STOP_RE = re.compile(
+    r"^\s*[A-Z](?:\s+[A-Z])*\s*:|\$|\d{2}/\d{2}/\d{4}|Filing ID|^\s*[*a-z]")
+# The row's optional ID number and owner (spouse, joint, dependent child).
+ROW_PREFIX_RE = re.compile(r"^(?:\d{5,}\s+)?(?:(?:SP|JT|DC)\s+)?")
+# Share-class words after the company name: "- Class A Common Stock".
+SHARE_CLASS_RE = re.compile(
+    r"\s+-\s.*$|\s+(?:Class\s+[A-Z]\s+)?(?:Common|Ordinary|American\s+Depositary|"
+    r"Sponsored\s+ADR|ADR|ADS)\b.*$", re.I)
+SUFFIX_RE = re.compile(
+    r"(?:,|\s)+(?:Inc|Incorporated|Corp|Corporation|Co|Company|Ltd|Limited|PLC|"
+    r"N\.?V|S\.?A|L\.?P|AG|SE|Holdings?|Group|and|&)\.?$", re.I)
 TYPE_LABEL = {"P": "🟢 Bought", "S": "🔴 Sold", "S (partial)": "🔴 Sold part",
               "E": "🔁 Exchanged"}
 
@@ -79,11 +93,38 @@ def pdf_text(pdf_bytes):
         return ""
 
 
+def asset_name(before):
+    """The asset text just before "(TICKER)", which can wrap over a few lines."""
+    lines = before.split("\n")
+    parts = [lines[-1]]
+    for line in reversed(lines[-3:-1]):
+        if not line.strip() or NAME_STOP_RE.search(line):
+            break
+        parts.insert(0, line)
+    return ROW_PREFIX_RE.sub("", " ".join(p.strip() for p in parts).strip())
+
+
+def short_company(name):
+    """'AT&T Inc.' -> 'AT&T', 'Alphabet Inc. - Class A Common Stock' -> 'Alphabet'."""
+    name = SHARE_CLASS_RE.sub("", re.sub(r"\s+", " ", name)).strip()
+    if name.lower().startswith("the "):
+        name = name[4:]
+    while True:
+        shorter = SUFFIX_RE.sub("", name).strip(" ,")
+        if shorter == name or not shorter:
+            break
+        name = shorter
+    return name if len(name) <= 40 else name[:39].rstrip() + "…"
+
+
 def parse_trades(text):
+    # Some PDFs pad their small-caps labels with NUL characters ("F\0\0 S\0: New").
+    text = text.replace("\x00", "")
     trades = []
     for m in TRADE_RE.finditer(text):
         ticker, asset, kind, tx_date, _notified, amount = m.groups()
         trades.append({"ticker": ticker, "asset": asset, "type": kind.strip(),
+                       "company": short_company(asset_name(text[:m.start()])),
                        "date": tx_date, "amount": re.sub(r"\s+", " ", amount).strip()})
     return trades
 
@@ -94,7 +135,9 @@ def build_message(report, trades, url):
     if trades:
         for t in trades[:20]:
             label = TYPE_LABEL.get(t["type"], t["type"])
-            lines.append(f"{label} <b>{ga.esc(t['ticker'])}</b> on {t['date']}, "
+            company = t.get("company")
+            name = f" ({ga.esc(company)})" if company and company != t["ticker"] else ""
+            lines.append(f"{label} <b>{ga.esc(t['ticker'])}</b>{name} on {t['date']}, "
                          f"{ga.esc(t['amount'])}")
         if len(trades) > 20:
             lines.append(f"…and {len(trades) - 20} more")
