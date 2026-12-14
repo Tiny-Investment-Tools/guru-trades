@@ -41,6 +41,14 @@ House members report each trade within 45 days, so those alerts come all year.
 Remove `TELEGRAM_CHAT_ID` if you only want the channel. Every alert ends with a
 short "Not financial advice" line.
 
+## Post an update notice
+
+Go to **Actions → Guru trade alerts → Run workflow**, type your message in
+"Post this update notice to the public channel", and run. It goes to the
+channel only (not your private chat) and skips the usual checks for that run.
+The message uses Telegram's HTML: `<b>bold</b>`, `\n` for a new line, and
+`&amp;` for an `&`.
+
 ## Change who is tracked
 
 Edit `gurus.json`. Each investor needs a name and their SEC "CIK" number,

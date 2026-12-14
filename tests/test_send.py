@@ -3,6 +3,7 @@ import os
 import sys
 import unittest
 import urllib.error
+import urllib.parse
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -34,6 +35,19 @@ class SendTest(unittest.TestCase):
         self.assertIn("Not+financial+advice", sent[0])
         self.assertEqual(len(ga.SEND_ERRORS), 1)
         self.assertTrue(ga.SEND_ERRORS[0].startswith("TELEGRAM_CHANNEL_ID"))
+
+    @mock.patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHANNEL_ID": "@guru_channel",
+                                  "ANNOUNCEMENT": "<b>Update</b>\\nNew line"})
+    def test_announce_goes_to_channel_without_footer(self):
+        os.environ.pop("TELEGRAM_CHAT_ID", None)
+        sent = []
+        ok = mock.MagicMock(__enter__=lambda s: s, __exit__=lambda *a: None, read=lambda: b"{}")
+        with mock.patch("urllib.request.urlopen", lambda req, timeout=30: sent.append(
+                urllib.parse.parse_qs(req.data.decode())) or ok):
+            ga.announce()
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(sent[0]["chat_id"], ["@guru_channel"])
+        self.assertEqual(sent[0]["text"], ["<b>Update</b>\nNew line\n"])
 
 
 if __name__ == "__main__":
