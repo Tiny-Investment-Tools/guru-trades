@@ -3,13 +3,15 @@
 **Join the free public channel: [t.me/GuruTradeAlerts](https://t.me/GuruTradeAlerts)**
 
 Posts a Telegram message (to your private chat, a public channel, or both) when a famous investor or a member of the US
-House of Representatives buys or sells stocks. Data comes free from the SEC
-(13F filings) and the House Clerk (trade reports), and it runs free on GitHub
-Actions every 5 minutes.
+Congress (House or Senate) buys or sells stocks. Data comes free from the SEC
+(13F filings), the House Clerk and the Senate's eFD site (trade reports), and
+it runs free on GitHub Actions every 5 minutes.
 
 **Note:** funds file 13F reports once a quarter, up to 45 days after the quarter
 ends. Most fund alerts arrive in mid-February, May, August and November.
-House members report each trade within 45 days, so those alerts come all year.
+Members of Congress report each trade within 45 days, so those alerts come all year.
+Senate alerts skip dividend reinvestments, which are automatic rather than a
+decision to buy.
 
 ## Setup (one time)
 
@@ -56,10 +58,16 @@ which you can look up at https://www.sec.gov/edgar/search/.
 
 ## Choose which Congress members to follow
 
-Edit `congress.json`. Leave `watchlist` empty to hear about every House member,
-or add last names, for example `"watchlist": ["Pelosi", "Khanna"]`.
+Edit `congress.json`. Leave `watchlist` empty to hear about every member of
+the House and Senate, or add last names, for example
+`"watchlist": ["Pelosi", "Khanna", "Tuberville"]`. To follow only one chamber,
+set `"chambers": ["house"]` or `"chambers": ["senate"]`.
 
-## Roadmap
-
-- **Next: Senate trades.** Add US Senate members' trade reports alongside the
-  House (from the Senate's eFD disclosure site).
+To search the Senate's site, the script ticks its "I understand the
+prohibitions" box for you each run, the same box you'd tick at
+https://efdsearch.senate.gov. The prohibitions are federal law (the Ethics in
+Government Act): you may not use the reports for any unlawful purpose, for a
+commercial purpose (news media sharing them with the public is allowed), to
+set anyone's credit rating, or to ask for money for political, charitable or
+other causes. Breaking them can bring a fine of up to $10,000. Read them on
+the site before you run your own copy.

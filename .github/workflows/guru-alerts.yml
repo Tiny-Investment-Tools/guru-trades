@@ -66,7 +66,7 @@ jobs:
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
         run: python guru_alerts.py
 
-      - name: Check Congress trade reports
+      - name: Check House trade reports
         if: ${{ !inputs.test_message && !inputs.announcement }}
         continue-on-error: true
         env:
@@ -75,6 +75,16 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
         run: python congress_alerts.py
+
+      - name: Check Senate trade reports
+        if: ${{ !inputs.test_message && !inputs.announcement }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: python senate_alerts.py
 
       - name: Save what has been seen
         if: ${{ !inputs.test_message && !inputs.announcement && !cancelled() }}
