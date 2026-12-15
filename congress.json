@@ -1,4 +1,5 @@
 {
-  "_help": "Leave watchlist empty to get every House member's trades, or add last names like \"Pelosi\" to only follow those people.",
-  "watchlist": []
+  "_help": "Leave watchlist empty to get every member's trades, or add last names like \"Pelosi\" or \"Tuberville\" to only follow those people. The watchlist covers both the House and the Senate. Remove \"house\" or \"senate\" from chambers to stop alerts for that chamber.",
+  "watchlist": [],
+  "chambers": ["house", "senate"]
 }

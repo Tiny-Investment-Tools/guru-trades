@@ -10,7 +10,8 @@ in each alert are read from the PDF on a best-effort basis; every alert links
 to the original report.
 
 Optional: list names in congress.json ("watchlist") to only hear about those
-members. An empty watchlist means every House member.
+members. An empty watchlist means every House member. senate_alerts.py does the
+same for the Senate; "chambers" in congress.json turns either one off.
 """
 
 import io
@@ -157,6 +158,9 @@ def matches_watchlist(report, watchlist):
 
 def run():
     config = ga.load_json(CONFIG_FILE, {"watchlist": []})
+    if "house" not in config.get("chambers", ["house", "senate"]):
+        print("House alerts are turned off in congress.json")
+        return 0
     watchlist = [w for w in config.get("watchlist", []) if w.strip()]
     state = ga.load_json(ga.STATE_FILE, {})
     seen = set(state.get("house_ptr", []))
