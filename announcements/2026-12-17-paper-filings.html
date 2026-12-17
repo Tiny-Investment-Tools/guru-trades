@@ -9,7 +9,7 @@
           --teal: #1f6c75; --stone: #b8ab9b; }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
-  body { width: 1200px; height: 780px; background: var(--paper); color: var(--ink);
+  body { width: 1200px; height: 840px; background: var(--paper); color: var(--ink);
          font-family: "Bitstream Charter", Charter, Georgia, serif; padding: 34px 56px 30px; position: relative; }
   .mast { display: flex; align-items: baseline; justify-content: space-between;
           border-bottom: 5px double var(--rule); padding-bottom: 10px; }
@@ -24,23 +24,31 @@
   .col { flex: 1; }
   .label { font-family: Inter, sans-serif; font-size: 16px; font-weight: 600; margin-bottom: 4px; }
   .sub { font-family: Inter, sans-serif; font-size: 14px; color: var(--muted); margin-bottom: 14px; }
-  /* A sketch of the paper form */
-  .form { background: #fbf6ee; border: 1.5px solid #2b2620; font-family: Inter, sans-serif; position: relative; }
-  .form .head, .form .row { display: grid; grid-template-columns: 2.3fr 0.8fr 1fr repeat(4, 0.42fr); }
-  .form .head div { font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; padding: 7px 6px;
-                    border-right: 1px solid #2b2620; border-bottom: 1.5px solid #2b2620; text-align: center; }
-  .form .row div { height: 50px; border-right: 1px solid #2b2620; border-bottom: 1px solid #c9bfb2;
-                   position: relative; padding: 6px 8px; }
-  .form .head div:last-child, .form .row div:last-child { border-right: none; }
-  .hand { font-family: "Bitstream Charter", serif; font-style: italic; font-size: 25px; color: #23407a;
-          transform: rotate(-2deg); display: inline-block; white-space: nowrap; }
-  .x { position: absolute; left: 50%; top: 50%; width: 26px; height: 26px; transform: translate(-50%, -50%) rotate(4deg); }
-  .x::before, .x::after { content: ""; position: absolute; left: 50%; top: -2px; width: 3px; height: 30px;
-                          background: #23407a; border-radius: 2px; }
-  .x::before { transform: rotate(40deg); } .x::after { transform: rotate(-38deg); }
-  .ring { position: absolute; width: 62px; height: 62px; border: 3px solid var(--teal); border-radius: 50%;
-          left: 50%; top: 50%; transform: translate(-50%, -50%); }
-  .note { font-family: Inter, sans-serif; font-size: 15px; color: var(--teal); font-weight: 600; margin-top: 10px; }
+  /* A sketch of the paper form: fixed column widths so every line meets,
+     amount ranges written sideways under each letter as on the real form,
+     and column B picked out with a wash of teal. */
+  @font-face { font-family: "Hand"; src: url("fonts/Caveat.ttf"); }
+  table.form { border-collapse: collapse; table-layout: fixed; width: 520px; background: #fbf6ee;
+               font-family: Inter, sans-serif; border: 1.5px solid #2b2620; }
+  .form th, .form td { border: 1px solid #2b2620; padding: 0; text-align: center; vertical-align: middle; }
+  .form th { font-size: 10px; font-weight: 700; letter-spacing: 0.05em; color: #2b2620; }
+  .form thead tr:first-child th { height: 28px; border-bottom-width: 1px; }
+  .form thead tr:last-child th { height: 76px; border-bottom: 1.5px solid #2b2620; }
+  .form .side { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 10.5px; font-weight: 600;
+                letter-spacing: 0.02em; white-space: nowrap; line-height: 1; }
+  .form .side b { font-weight: 800; margin-bottom: 6px; display: inline-block; }
+  .form td { height: 46px; position: relative; }
+  .form td.name { text-align: left; padding-left: 10px; }
+  .form .pick { background: rgba(31, 108, 117, 0.16); }
+  .form thead .pick { color: var(--teal); }
+  .hand { font-family: "Hand", cursive; font-size: 27px; color: #263f7c; line-height: 1; white-space: nowrap;
+          display: inline-block; transform: rotate(-1.5deg); }
+  .mark { width: 24px; height: 24px; display: block; margin: 0 auto; }
+  .mark path { stroke: #263f7c; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+  .note { position: relative; font-family: Inter, sans-serif; font-size: 15px; color: var(--teal);
+          font-weight: 600; margin-top: 16px; }
+  .note::before { content: ""; position: absolute; left: 380px; top: -15px; border: 7px solid transparent;
+                  border-bottom-color: var(--teal); }
   /* Chart */
   .bar { display: grid; grid-template-columns: 70px 1fr; align-items: center; gap: 12px; margin: 12px 0; }
   .bar .who { font-family: Inter, sans-serif; font-size: 15px; color: var(--muted); }
@@ -70,12 +78,25 @@
 <div class="cols">
   <div class="col">
     <div class="label">What a paper filing looks like</div>
-    <div class="sub">Amounts are a tick in one of eleven columns</div>
-    <div class="form">
-      <div class="head"><div>FULL ASSET NAME</div><div>TYPE</div><div>DATE</div><div>A</div><div>B</div><div>C</div><div>D</div></div>
-      <div class="row"><div><span class="hand">Mega Corp stock</span></div><div><span class="hand">Sale</span></div><div><span class="hand">6/30/26</span></div><div></div><div><span class="x"></span><span class="ring"></span></div><div></div><div></div></div>
-      <div class="row"><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    </div>
+    <div class="sub">The amount is an X in one of eleven columns. Here are the first five.</div>
+    <table class="form">
+      <colgroup><col style="width:170px"><col style="width:38px"><col style="width:38px"><col style="width:84px"><col span="5" style="width:38px"></colgroup>
+      <thead>
+        <tr><th rowspan="2">FULL ASSET NAME</th><th colspan="2">TYPE</th><th rowspan="2">DATE</th><th colspan="5">AMOUNT</th></tr>
+        <tr><th><span class="side">Purchase</span></th><th><span class="side">Sale</span></th>
+            <th><span class="side"><b>A</b> $1K&ndash;15K</span></th>
+            <th class="pick"><span class="side"><b>B</b> $15K&ndash;50K</span></th>
+            <th><span class="side"><b>C</b> $50K&ndash;100K</span></th>
+            <th><span class="side"><b>D</b> $100K&ndash;250K</span></th>
+            <th><span class="side"><b>E</b> $250K&ndash;500K</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="name"><span class="hand">Mega Corp stock</span></td><td></td><td><svg class="mark" viewBox="0 0 24 24"><path d="M4 5 C9 10, 14 15, 20 21"/><path d="M19 4 C14 10, 10 14, 5 20"/></svg></td>
+            <td><span class="hand">6/30/26</span></td><td></td><td class="pick"><svg class="mark" viewBox="0 0 24 24" style="transform:rotate(7deg)"><path d="M5 4 C10 9, 15 15, 19 20"/><path d="M20 5 C15 9, 9 15, 4 21"/></svg></td><td></td><td></td><td></td></tr>
+        <tr><td class="name"><span class="hand" style="transform:rotate(-0.5deg)">US Treasury bill</span></td><td><svg class="mark" viewBox="0 0 24 24" style="transform:rotate(7deg)"><path d="M5 4 C10 9, 15 15, 19 20"/><path d="M20 5 C15 9, 9 15, 4 21"/></svg></td><td></td>
+            <td><span class="hand">7/2/26</span></td><td></td><td class="pick"></td><td><svg class="mark" viewBox="0 0 24 24"><path d="M4 5 C9 10, 14 15, 20 21"/><path d="M19 4 C14 10, 10 14, 5 20"/></svg></td><td></td><td></td></tr>
+      </tbody>
+    </table>
     <div class="note">B = $15,001 to $50,000. The alert now says so.</div>
   </div>
   <div class="col">
