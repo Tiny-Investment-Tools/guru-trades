@@ -50,5 +50,60 @@ class SendTest(unittest.TestCase):
         self.assertEqual(sent[0]["text"], ["<b>Update</b>\nNew line\n"])
 
 
+class AnnouncePhotoTest(unittest.TestCase):
+    """An announcement given as a file in announcements/ goes out with its picture."""
+
+    def post(self, text):
+        d = os.path.join(ga.HERE, "announcements")
+        name = "zz-test-" + os.urandom(4).hex()
+        self.addCleanup(lambda: [os.remove(os.path.join(d, name + ext))
+                                 for ext in (".txt", ".png") if os.path.exists(os.path.join(d, name + ext))])
+        with open(os.path.join(d, name + ".txt"), "w") as f:
+            f.write(text)
+        with open(os.path.join(d, name + ".png"), "wb") as f:
+            f.write(b"\x89PNG fake")
+        calls = []
+
+        def fake_urlopen(req, timeout=30):
+            calls.append((req.full_url.rsplit("/", 1)[1], req.headers, req.data))
+            return mock.MagicMock(__enter__=lambda s: s, __exit__=lambda *a: None, read=lambda: b"{}")
+
+        env = {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHANNEL_ID": "@guru_channel",
+               "ANNOUNCEMENT": f"announcements/{name}.txt"}
+        with mock.patch.dict(os.environ, env), mock.patch("urllib.request.urlopen", fake_urlopen):
+            ga.announce()
+        return calls
+
+    def parts(self, headers, data):
+        import email
+        msg = email.message_from_bytes(
+            b"Content-Type: " + headers["Content-type"].encode() + b"\r\n\r\n" + data)
+        return {p.get_param("name", header="content-disposition"): p.get_payload(decode=True)
+                for p in msg.get_payload()}
+
+    def test_short_text_is_the_caption(self):
+        calls = self.post("<b>Update</b> &amp; more")
+        self.assertEqual([c[0] for c in calls], ["sendPhoto"])
+        parts = self.parts(calls[0][1], calls[0][2])
+        self.assertEqual(parts["chat_id"], b"@guru_channel")
+        self.assertEqual(parts["caption"], b"<b>Update</b> &amp; more")
+        self.assertEqual(parts["parse_mode"], b"HTML")
+        self.assertEqual(parts["photo"], b"\x89PNG fake")
+
+    def test_long_text_follows_the_picture(self):
+        calls = self.post("x" * 1100)
+        self.assertEqual([c[0] for c in calls], ["sendPhoto", "sendMessage"])
+        self.assertEqual(self.parts(calls[0][1], calls[0][2])["caption"], b"")
+
+    def test_only_files_in_announcements_are_read(self):
+        self.assertEqual(ga.load_announcement("../state.json"), ("../state.json", None))
+        self.assertEqual(ga.load_announcement("announcements/../state.json")[1], None)
+        with self.assertRaises(SystemExit):
+            ga.load_announcement("announcements/missing.txt")
+        text, image = ga.load_announcement("announcements/2026-12-17-paper-filings.txt")
+        self.assertLessEqual(ga.visible_length(text), ga.CAPTION_LIMIT)
+        self.assertTrue(image.endswith("2026-12-17-paper-filings.png"))
+
+
 if __name__ == "__main__":
     unittest.main()

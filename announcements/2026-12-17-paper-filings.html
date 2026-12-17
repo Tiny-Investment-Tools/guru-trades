@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Picture for the 17 Dec 2026 channel announcement. Render with:
+     node announcements/render.js 2026-12-17-paper-filings -->
+<style>
+  :root { --paper: #f4e8d8; --ink: #1e1a16; --muted: #5d544a; --rule: #1e1a16;
+          --teal: #1f6c75; --stone: #b8ab9b; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: 1200px; height: 780px; background: var(--paper); color: var(--ink);
+         font-family: "Bitstream Charter", Charter, Georgia, serif; padding: 34px 56px 30px; position: relative; }
+  .mast { display: flex; align-items: baseline; justify-content: space-between;
+          border-bottom: 5px double var(--rule); padding-bottom: 10px; }
+  .mast .name { font-size: 46px; font-weight: bold; letter-spacing: 0.01em; }
+  .mast .name i { font-weight: normal; font-size: 30px; color: var(--muted); margin-left: 10px; }
+  .mast .date { font-family: Inter, sans-serif; font-size: 17px; color: var(--muted); text-align: right; }
+  .kicker { font-family: Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 0.14em;
+            text-transform: uppercase; color: var(--teal); margin: 26px 0 6px; }
+  h1 { font-size: 66px; line-height: 1.02; margin: 0; font-weight: bold; letter-spacing: -0.01em; max-width: 1040px; }
+  .deck { font-size: 27px; line-height: 1.3; color: var(--muted); margin: 16px 0 0; max-width: 1000px; }
+  .cols { display: flex; gap: 48px; margin-top: 30px; border-top: 1px solid var(--rule); padding-top: 22px; }
+  .col { flex: 1; }
+  .label { font-family: Inter, sans-serif; font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+  .sub { font-family: Inter, sans-serif; font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+  /* A sketch of the paper form */
+  .form { background: #fbf6ee; border: 1.5px solid #2b2620; font-family: Inter, sans-serif; position: relative; }
+  .form .head, .form .row { display: grid; grid-template-columns: 2.3fr 0.8fr 1fr repeat(4, 0.42fr); }
+  .form .head div { font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; padding: 7px 6px;
+                    border-right: 1px solid #2b2620; border-bottom: 1.5px solid #2b2620; text-align: center; }
+  .form .row div { height: 50px; border-right: 1px solid #2b2620; border-bottom: 1px solid #c9bfb2;
+                   position: relative; padding: 6px 8px; }
+  .form .head div:last-child, .form .row div:last-child { border-right: none; }
+  .hand { font-family: "Bitstream Charter", serif; font-style: italic; font-size: 25px; color: #23407a;
+          transform: rotate(-2deg); display: inline-block; white-space: nowrap; }
+  .x { position: absolute; left: 50%; top: 50%; width: 26px; height: 26px; transform: translate(-50%, -50%) rotate(4deg); }
+  .x::before, .x::after { content: ""; position: absolute; left: 50%; top: -2px; width: 3px; height: 30px;
+                          background: #23407a; border-radius: 2px; }
+  .x::before { transform: rotate(40deg); } .x::after { transform: rotate(-38deg); }
+  .ring { position: absolute; width: 62px; height: 62px; border: 3px solid var(--teal); border-radius: 50%;
+          left: 50%; top: 50%; transform: translate(-50%, -50%); }
+  .note { font-family: Inter, sans-serif; font-size: 15px; color: var(--teal); font-weight: 600; margin-top: 10px; }
+  /* Chart */
+  .bar { display: grid; grid-template-columns: 70px 1fr; align-items: center; gap: 12px; margin: 12px 0; }
+  .bar .who { font-family: Inter, sans-serif; font-size: 15px; color: var(--muted); }
+  .track { position: relative; height: 46px; border-left: 1.5px solid var(--ink); }
+  .fill { height: 100%; display: flex; align-items: center; justify-content: flex-end; padding-right: 10px;
+          font-family: Inter, sans-serif; font-weight: 700; font-size: 19px; color: #fff; }
+  .fill.before { background: var(--stone); width: 35.5%; color: var(--ink); }
+  .fill.now { background: var(--teal); width: 100%; }
+  .axis { display: flex; justify-content: space-between; margin-left: 82px; font-family: Inter, sans-serif;
+          font-size: 13px; color: var(--muted); border-top: 1px solid var(--stone); padding-top: 4px; }
+  .source { font-family: Inter, sans-serif; font-size: 12.5px; color: var(--muted); margin-top: 14px; }
+  .foot { position: absolute; left: 56px; right: 56px; bottom: 26px; display: flex; justify-content: space-between;
+          font-family: Inter, sans-serif; font-size: 15px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 9px; }
+  .foot b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="name">Guru Trades<i>Paper edition</i></div>
+  <div class="date">Thursday 17 December 2026<br>Price: free</div>
+</div>
+
+<div class="kicker">Congress trades &middot; Update</div>
+<h1>Handwritten trades by Congress, now read by AI</h1>
+<p class="deck">About 1 in 8 House trade reports still arrives as a scanned paper form. Alerts now list the trades in them, ticked boxes and all.</p>
+
+<div class="cols">
+  <div class="col">
+    <div class="label">What a paper filing looks like</div>
+    <div class="sub">Amounts are a tick in one of eleven columns</div>
+    <div class="form">
+      <div class="head"><div>FULL ASSET NAME</div><div>TYPE</div><div>DATE</div><div>A</div><div>B</div><div>C</div><div>D</div></div>
+      <div class="row"><div><span class="hand">Mega Corp stock</span></div><div><span class="hand">Sale</span></div><div><span class="hand">6/30/26</span></div><div></div><div><span class="x"></span><span class="ring"></span></div><div></div><div></div></div>
+      <div class="row"><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+    </div>
+    <div class="note">B = $15,001 to $50,000. The alert now says so.</div>
+  </div>
+  <div class="col">
+    <div class="label">Also fixed: bonds and Treasury bills</div>
+    <div class="sub">Electronic House reports filed in 2026 with every trade read</div>
+    <div class="bar"><div class="who">Before</div><div class="track"><div class="fill before">161</div></div></div>
+    <div class="bar"><div class="who">Now</div><div class="track"><div class="fill now">454 of 454</div></div></div>
+    <div class="axis"><span>0</span><span>227</span><span>454</span></div>
+    <div class="source">Source: US House Clerk disclosure reports, 1 Jan to 17 Dec 2026</div>
+  </div>
+</div>
+
+<div class="foot"><span><b>t.me/GuruTradeAlerts</b> &middot; free alerts when Congress and famous investors trade</span><span>Public filings only. Not financial advice.</span></div>
+</body>
+</html>

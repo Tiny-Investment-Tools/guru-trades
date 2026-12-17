@@ -66,6 +66,20 @@ channel only (not your private chat) and skips the usual checks for that run.
 The message uses Telegram's HTML: `<b>bold</b>`, `\n` for a new line, and
 `&amp;` for an `&`.
 
+For a longer notice with a picture, put it in the repo instead:
+
+1. Write the text in `announcements/<name>.txt`, in Telegram HTML with real
+   line breaks.
+2. Add a picture as `announcements/<name>.png`. To make one, copy
+   `announcements/2026-12-17-paper-filings.html`, change the words and run
+   `node announcements/render.js <name>` (needs Playwright with Chromium).
+3. Commit both, then run the workflow with `announcements/<name>.txt` in the
+   update notice box.
+
+The picture is posted with the text as its caption. If the text is over
+Telegram's 1,024-character caption limit, the text follows as a second
+message.
+
 ## Change who is tracked
 
 Edit `gurus.json`. Each investor needs a name and their SEC "CIK" number,

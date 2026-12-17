@@ -10,8 +10,10 @@ Environment variables (set as GitHub Actions secrets):
   SEC_CONTACT_EMAIL   an email the SEC can contact (they require one)
 """
 
+import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -108,28 +110,48 @@ def _send_one(token, chat_id, text):
             "parse_mode": "HTML",
             "disable_web_page_preview": "true",
         }).encode()
-        req = urllib.request.Request(
-            f"https://api.telegram.org/bot{token}/sendMessage", data=body)
+        _call(token, "sendMessage", body)
+
+
+def _send_photo(token, chat_id, path, caption=""):
+    """Post a picture, with an optional caption in Telegram HTML."""
+    boundary = "guru-trades-" + os.urandom(8).hex()
+    parts = []
+    for name, value in (("chat_id", chat_id), ("caption", caption), ("parse_mode", "HTML")):
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n'
+                     f'{value}\r\n'.encode())
+    with open(path, "rb") as f:
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; '
+                     f'filename="{os.path.basename(path)}"\r\nContent-Type: image/png\r\n\r\n'.encode()
+                     + f.read() + b"\r\n")
+    parts.append(f"--{boundary}--\r\n".encode())
+    _call(token, "sendPhoto", b"".join(parts),
+          {"Content-Type": f"multipart/form-data; boundary={boundary}"})
+
+
+def _call(token, method, body, headers=None):
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/{method}", data=body, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            resp.read()
+    except urllib.error.HTTPError as e:
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                resp.read()
-        except urllib.error.HTTPError as e:
-            try:
-                reason = json.loads(e.read()).get("description", "")
-            except Exception:
-                reason = ""
-            hint = {
-                401: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
-                404: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
-                403: ("The bot can't post here. For your private chat, press Start in "
-                      "your bot. For the channel, make the bot an admin that can post."),
-            }.get(e.code, "")
-            if "chat not found" in reason.lower():
-                hint = ("Telegram doesn't know this chat. TELEGRAM_CHAT_ID should be your "
-                        "number from @userinfobot; TELEGRAM_CHANNEL_ID should be the "
-                        "channel's @username. Also check the bot was started or added "
-                        "as a channel admin.")
-            raise TelegramError(f"Telegram error {e.code}: {reason} {hint}".strip())
+            reason = json.loads(e.read()).get("description", "")
+        except Exception:
+            reason = ""
+        hint = {
+            401: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
+            404: "The bot token is wrong. Re-save TELEGRAM_BOT_TOKEN.",
+            403: ("The bot can't post here. For your private chat, press Start in "
+                  "your bot. For the channel, make the bot an admin that can post."),
+        }.get(e.code, "")
+        if "chat not found" in reason.lower():
+            hint = ("Telegram doesn't know this chat. TELEGRAM_CHAT_ID should be your "
+                    "number from @userinfobot; TELEGRAM_CHANNEL_ID should be the "
+                    "channel's @username. Also check the bot was started or added "
+                    "as a channel admin.")
+        raise TelegramError(f"Telegram error {e.code}: {reason} {hint}".strip())
 
 
 def _chunks(text, size):
@@ -326,15 +348,52 @@ def test_message():
     print("Sent to: " + ", ".join(n for n, _ in destinations()))
 
 
+ANNOUNCEMENT_FILE_RE = re.compile(r"announcements/[\w.-]+\.(?:txt|html)")
+CAPTION_LIMIT = 1024  # Telegram's limit for a photo caption, in visible characters
+
+
+def load_announcement(value):
+    """The announcement text and picture. `value` is either the text itself or
+    the path of a file in announcements/, such as
+    announcements/2026-12-17-paper-filings.txt; a .png with the same name next
+    to that file is posted with it."""
+    value = value.strip()
+    if ANNOUNCEMENT_FILE_RE.fullmatch(value):
+        path = os.path.join(HERE, value)
+        if not os.path.isfile(path):
+            raise SystemExit(f"There is no file {value} in the repo.")
+        with open(path, encoding="utf-8") as f:
+            text = f.read().strip()
+        image = os.path.splitext(path)[0] + ".png"
+        return text, image if os.path.isfile(image) else None
+    return value.replace("\\n", "\n").strip(), None
+
+
+def visible_length(text):
+    return len(html.unescape(re.sub(r"<[^>]+>", "", text)))
+
+
 def announce():
     """Post an update notice to the public channel only. The text is Telegram
     HTML: write & as &amp; and use <b>bold</b> if you like."""
-    text = os.environ.get("ANNOUNCEMENT", "").replace("\\n", "\n").strip()
+    text, image = load_announcement(os.environ.get("ANNOUNCEMENT", ""))
     channel = os.environ.get("TELEGRAM_CHANNEL_ID", "").strip()
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
     if not text:
         raise SystemExit("The announcement is empty.")
     if not channel:
         raise SystemExit("Set the TELEGRAM_CHANNEL_ID secret to post announcements.")
+    if image and token:
+        # One post when the text fits as the picture's caption; else picture, then text.
+        fits = visible_length(text) <= CAPTION_LIMIT
+        try:
+            _send_photo(token, channel, image, text if fits else "")
+            if not fits:
+                _send_one(token, channel, text)
+        except TelegramError as e:
+            raise SystemExit(f"TELEGRAM_CHANNEL_ID: {e}")
+        print(f"Posted the announcement and {os.path.basename(image)} to {channel}")
+        return
     # The workflow step sets only the channel, so your private chat is skipped.
     send_telegram(text, footer=False)
     if SEND_ERRORS:
