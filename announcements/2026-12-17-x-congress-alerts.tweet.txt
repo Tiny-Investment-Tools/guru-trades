@@ -1,0 +1,7 @@
+Members of Congress filed 522 stock trade reports this year. 116 different members.
+
+I built a free bot that checks every House and Senate filing every 5 minutes and sends the trades to Telegram.
+
+Join: t.me/GuruTradeAlerts
+
+What should it track next?
