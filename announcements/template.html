@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Starting point for a channel update picture. Copy to
+     announcements/<yyyy-mm-dd>-<topic>.html, replace every [bracketed] part,
+     then render: node announcements/render.js <yyyy-mm-dd>-<topic>
+     Read STYLE.md first. -->
+<link rel="stylesheet" href="house.css">
+<style>
+  /* Styles for this picture only go here. */
+  .big { font-size: 88px; font-weight: bold; line-height: 1; color: var(--teal); }
+  .big-note { font-family: Inter, sans-serif; font-size: 16px; color: var(--muted); margin-top: 10px; max-width: 460px; }
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="name">Guru Trades<i>[Edition name]</i></div>
+  <div class="date">[Weekday d Month yyyy]<br>Price: free</div>
+</div>
+
+<div class="kicker">[Section] &middot; Update</div>
+<h1>[Headline: what changed, in plain words]</h1>
+<p class="deck">[One or two sentences: why it matters to someone reading the alerts.]</p>
+
+<div class="cols">
+  <div class="col">
+    <div class="label">[What the number is]</div>
+    <div class="sub">[What it counts, and over what period]</div>
+    <div class="big">[123]</div>
+    <div class="big-note">[A line on what it means.]</div>
+  </div>
+  <div class="col">
+    <div class="label">[Chart title]</div>
+    <div class="sub">[What the bars measure]</div>
+    <div class="bar"><div class="who">Before</div><div class="track"><div class="fill before" style="width:40%">[40]</div></div></div>
+    <div class="bar"><div class="who">Now</div><div class="track"><div class="fill now" style="width:100%">[100]</div></div></div>
+    <div class="axis"><span>0</span><span>[50]</span><span>[100]</span></div>
+    <div class="source">Source: [where the numbers come from, and the dates]</div>
+  </div>
+</div>
+
+<div class="foot"><span><b>t.me/GuruTradeAlerts</b> &middot; free alerts when Congress and famous investors trade</span><span>Public filings only. Not financial advice.</span></div>
+</body>
+</html>

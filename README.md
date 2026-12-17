@@ -60,21 +60,18 @@ short "Not financial advice" line.
 
 ## Post an update notice
 
-Go to **Actions → Guru trade alerts → Run workflow**, type your message in
-"Post this update notice to the public channel", and run. It goes to the
-channel only (not your private chat) and skips the usual checks for that run.
-The message uses Telegram's HTML: `<b>bold</b>`, `\n` for a new line, and
-`&amp;` for an `&`.
+Every update posted to the channel comes with a picture in the house style
+(see `announcements/STYLE.md`). The bot won't post one without it.
 
-For a longer notice with a picture, put it in the repo instead:
-
-1. Write the text in `announcements/<name>.txt`, in Telegram HTML with real
-   line breaks.
-2. Add a picture as `announcements/<name>.png`. To make one, copy
-   `announcements/2026-12-17-paper-filings.html`, change the words and run
-   `node announcements/render.js <name>` (needs Playwright with Chromium).
-3. Commit both, then run the workflow with `announcements/<name>.txt` in the
-   update notice box.
+1. Make the picture: copy `announcements/template.html` to
+   `announcements/<yyyy-mm-dd>-<topic>.html`, fill it in and run
+   `node announcements/render.js <yyyy-mm-dd>-<topic>` (needs Node and
+   Playwright with Chromium). That saves the `.png` next to it.
+2. Write the text in `announcements/<yyyy-mm-dd>-<topic>.txt`, in Telegram
+   HTML (`<b>bold</b>`, `&amp;` for an `&`) with real line breaks.
+3. Commit all three, go to **Actions → Guru trade alerts → Run workflow**,
+   put the `.txt` path in the update box and run. It goes to the channel only
+   (not your private chat) and skips the usual checks for that run.
 
 The picture is posted with the text as its caption. If the text is over
 Telegram's 1,024-character caption limit, the text follows as a second

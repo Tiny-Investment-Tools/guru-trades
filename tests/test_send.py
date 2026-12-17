@@ -36,19 +36,6 @@ class SendTest(unittest.TestCase):
         self.assertEqual(len(ga.SEND_ERRORS), 1)
         self.assertTrue(ga.SEND_ERRORS[0].startswith("TELEGRAM_CHANNEL_ID"))
 
-    @mock.patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHANNEL_ID": "@guru_channel",
-                                  "ANNOUNCEMENT": "<b>Update</b>\\nNew line"})
-    def test_announce_goes_to_channel_without_footer(self):
-        os.environ.pop("TELEGRAM_CHAT_ID", None)
-        sent = []
-        ok = mock.MagicMock(__enter__=lambda s: s, __exit__=lambda *a: None, read=lambda: b"{}")
-        with mock.patch("urllib.request.urlopen", lambda req, timeout=30: sent.append(
-                urllib.parse.parse_qs(req.data.decode())) or ok):
-            ga.announce()
-        self.assertEqual(len(sent), 1)
-        self.assertEqual(sent[0]["chat_id"], ["@guru_channel"])
-        self.assertEqual(sent[0]["text"], ["<b>Update</b>\nNew line\n"])
-
 
 class AnnouncePhotoTest(unittest.TestCase):
     """An announcement given as a file in announcements/ goes out with its picture."""
@@ -96,13 +83,42 @@ class AnnouncePhotoTest(unittest.TestCase):
         self.assertEqual(self.parts(calls[0][1], calls[0][2])["caption"], b"")
 
     def test_only_files_in_announcements_are_read(self):
-        self.assertEqual(ga.load_announcement("../state.json"), ("../state.json", None))
-        self.assertEqual(ga.load_announcement("announcements/../state.json")[1], None)
+        for value in ("../state.json", "announcements/../state.json",
+                      "announcements/2026-12-17-paper-filings.html"):
+            with self.assertRaises(SystemExit):
+                ga.load_announcement(value)
         with self.assertRaises(SystemExit):
             ga.load_announcement("announcements/missing.txt")
         text, image = ga.load_announcement("announcements/2026-12-17-paper-filings.txt")
         self.assertLessEqual(ga.visible_length(text), ga.CAPTION_LIMIT)
         self.assertTrue(image.endswith("2026-12-17-paper-filings.png"))
+
+    def test_plain_text_is_refused(self):
+        with mock.patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHANNEL_ID": "@c",
+                                          "ANNOUNCEMENT": "<b>Update</b>\\nNew line"}), \
+                mock.patch("urllib.request.urlopen") as urlopen:
+            with self.assertRaises(SystemExit):
+                ga.announce()
+        urlopen.assert_not_called()
+
+    def test_text_without_a_picture_is_refused(self):
+        d = os.path.join(ga.HERE, "announcements")
+        name = "zz-test-" + os.urandom(4).hex()
+        path = os.path.join(d, name + ".txt")
+        with open(path, "w") as f:
+            f.write("No picture")
+        self.addCleanup(os.remove, path)
+        with self.assertRaises(SystemExit) as e:
+            ga.load_announcement(f"announcements/{name}.txt")
+        self.assertIn("needs a picture", str(e.exception))
+
+    def test_every_announcement_has_its_picture_and_source(self):
+        d = os.path.join(ga.HERE, "announcements")
+        for f in os.listdir(d):
+            if f.endswith(".txt") and not f.startswith("zz-test-"):
+                stem = f[:-4]
+                for ext in (".png", ".html"):
+                    self.assertTrue(os.path.isfile(os.path.join(d, stem + ext)), f"{stem}{ext} is missing")
 
 
 if __name__ == "__main__":
