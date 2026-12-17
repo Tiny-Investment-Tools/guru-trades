@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="canvas" content="1280x640">
+<!-- The repo's social preview: the picture shown when the GitHub link is
+     shared on X and elsewhere. 1280x640, as GitHub asks. Render with:
+     node announcements/render.js repo-social-preview
+     then upload the PNG in the repo's Settings > General > Social preview.
+     The alert is the bot's real message for House report 20021826. -->
+<link rel="stylesheet" href="house.css">
+<style>
+  body { width: 1280px; height: 640px; padding: 30px 60px 24px; }
+  .mast .name { font-size: 42px; }
+  .mast .name i { font-size: 27px; }
+  .kicker { margin: 24px 0 6px; }
+  h1 { font-size: 74px; line-height: 1.02; max-width: none; }
+  .wrap { display: flex; gap: 48px; margin-top: 24px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  .facts { flex: 1; }
+  .fact { display: flex; gap: 14px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--stone);
+          font-family: Inter, sans-serif; font-size: 19px; color: var(--muted); }
+  .fact:first-child { padding-top: 0; }
+  .fact:last-child { border-bottom: 0; }
+  .fact b { color: var(--ink); font-weight: 700; flex: 0 0 100px; }
+  .side { flex: 0 0 500px; }
+  .from { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); margin: 0 0 6px 4px; }
+  .from b { color: var(--teal); }
+  .msg { background: #fffdf9; border: 1px solid #d9cbb8; border-radius: 14px 14px 14px 4px;
+         padding: 11px 18px 10px; font-family: Inter, sans-serif; font-size: 15px; line-height: 1.45;
+         color: var(--ink); box-shadow: 0 2px 0 rgba(30,26,22,0.06); }
+  .msg .meta { color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+  .msg .t { white-space: nowrap; }
+  .msg a { color: var(--teal); font-weight: 600; display: inline-block; margin-top: 4px; }
+  .foot { left: 60px; right: 60px; bottom: 22px; font-size: 16px; }
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="name">Guru Trades<i>Open-source edition</i></div>
+  <div class="date">github.com/Tiny-Investment-Tools<br>Price: free</div>
+</div>
+
+<div class="kicker">Free Telegram alerts &middot; Open source</div>
+<h1>Know when Congress and<br>famous investors trade</h1>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><b>Congress</b>House and Senate trades, checked every 5 minutes</div>
+    <div class="fact"><b>Investors</b>13F filings from Berkshire, Ackman and 6 more</div>
+    <div class="fact"><b>Open</b>Public filings only. Read the code on GitHub.</div>
+  </div>
+  <div class="side">
+    <div class="from"><b>Guru Trade Alerts</b> &middot; a real alert</div>
+    <div class="msg">
+      <div>🏛 <b>Hon. Grace Meng</b> (NY06) filed a stock trade report</div>
+      <div class="meta">Filed 12/16/2026</div>
+      <div class="t">🟢 Bought <b>GOOGL</b> (Alphabet), $1,001&ndash;$15,000</div>
+      <div class="t">🟢 Bought <b>GOOGL</b> (Alphabet), $1,001&ndash;$15,000</div>
+      <div class="t">🔴 Sold <b>LHX</b> (L3Harris), $1,001&ndash;$15,000</div>
+      <a>Open the report</a>
+    </div>
+  </div>
+</div>
+
+<div class="foot"><span><b>t.me/GuruTradeAlerts</b> &middot; join the free channel</span><span>Not financial advice.</span></div>
+</body>
+</html>

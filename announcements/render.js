@@ -1,16 +1,25 @@
 // Render announcements/<name>.html to <name>.png (1200x840 at 2x) for a
-// channel post. Needs Node and Playwright with Chromium.
+// channel post. A page can set another size with
+// <meta name="canvas" content="1200x675"> (16:9, for X).
+// Needs Node and Playwright with Chromium.
 //   node announcements/render.js 2026-12-17-paper-filings
 // Stops without saving if anything spills off the canvas or into the footer.
 const path = require("path");
 const { chromium } = require("playwright");
-const W = 1200, H = 840;
+let W = 1200, H = 840;
 (async () => {
   const name = process.argv[2];
   if (!name) throw new Error("Give the announcement's name, e.g. 2026-12-17-paper-filings");
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
   await page.goto("file://" + path.join(__dirname, name + ".html"));
+  const canvas = await page.evaluate(() => document.querySelector('meta[name="canvas"]')?.content);
+  if (canvas) {
+    const m = /^(\d+)x(\d+)$/.exec(canvas);
+    if (!m) throw new Error(`Bad canvas size "${canvas}", want e.g. 1200x675`);
+    [W, H] = [+m[1], +m[2]];
+    await page.setViewportSize({ width: W, height: H });
+  }
   await page.evaluate(() => document.fonts.ready);
   const problems = await page.evaluate(([W, H]) => {
     const out = [];

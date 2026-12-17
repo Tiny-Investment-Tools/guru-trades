@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="canvas" content="1200x675">
+<!-- Picture for an X post promoting the channel, 17 Dec 2026. 16:9 so X shows
+     it whole. Render with:
+     node announcements/render.js 2026-12-17-x-congress-alerts
+     Numbers: House Clerk 2026FD.zip index, periodic transaction reports only.
+     The alert is the bot's real message for House report 20021826. -->
+<link rel="stylesheet" href="house.css">
+<style>
+  /* 16:9 canvas: a tighter masthead, a one-line headline and deck. */
+  body { height: 675px; padding: 26px 56px 24px; }
+  .mast { padding-bottom: 8px; }
+  .mast .name { font-size: 38px; }
+  .mast .name i { font-size: 25px; }
+  .mast .date { font-size: 15px; }
+  .kicker { font-size: 15px; margin: 24px 0 6px; }
+  h1 { font-size: 49px; white-space: nowrap; max-width: none; }
+  .deck { font-size: 23px; margin-top: 12px; }
+  .cols { gap: 52px; margin-top: 26px; padding-top: 20px; }
+  .left { flex: 0 0 450px; }
+  .label { font-size: 15px; }
+  .stat { display: flex; align-items: baseline; gap: 16px; }
+  .big { font-size: 88px; font-weight: bold; line-height: 0.95; color: var(--teal); }
+  .big-note { font-family: Inter, sans-serif; font-size: 16px; color: var(--muted); line-height: 1.35; }
+  .big-note b { color: var(--ink); }
+  /* Reports per month, 1 Jan to 17 Dec. Heights are a share of 56, the busiest month. */
+  .months { display: flex; align-items: flex-end; gap: 9px; height: 104px; margin-top: 18px;
+            border-bottom: 1.5px solid var(--ink); }
+  .months div { flex: 1; background: var(--teal); }
+  .months div.part { background: var(--stone); }
+  .mlabels { display: flex; gap: 9px; font-family: Inter, sans-serif; font-size: 11.5px; color: var(--muted);
+             margin-top: 4px; }
+  .mlabels span { flex: 1; text-align: center; }
+  .source { margin-top: 8px; font-size: 12px; }
+  /* The alert, drawn as a chat message (no app branding). */
+  .msg { background: #fffdf9; border: 1px solid #d9cbb8; border-radius: 14px 14px 14px 4px;
+         padding: 14px 20px 12px; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.5;
+         color: var(--ink); box-shadow: 0 2px 0 rgba(30,26,22,0.06); }
+  .msg .meta { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+  .msg .t { white-space: nowrap; }
+  .msg a { color: var(--teal); font-weight: 600; text-decoration: none; display: inline-block; margin-top: 8px; }
+  .from { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); margin: 0 0 7px 4px; }
+  .from b { color: var(--teal); }
+  .also { font-family: Inter, sans-serif; font-size: 15.5px; line-height: 1.45; color: var(--muted); margin-top: 18px; }
+  .also b { color: var(--ink); }
+  .foot { bottom: 20px; font-size: 14px; padding-top: 8px; }
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="name">Guru Trades<i>Capitol edition</i></div>
+  <div class="date">Thursday 17 December 2026<br>Price: free</div>
+</div>
+
+<div class="kicker">Congress trades &middot; Free alerts</div>
+<h1>Every stock trade Congress reports, on your phone</h1>
+<p class="deck">We check House and Senate filings every 5 minutes and send each new one to Telegram.</p>
+
+<div class="cols">
+  <div class="col left">
+    <div class="label">House trade reports filed this year</div>
+    <div class="stat">
+      <div class="big">522</div>
+      <div class="big-note">by <b>116 members</b>,<br>about 10 a week</div>
+    </div>
+    <div class="months">
+      <div style="height:85.7%"></div><div style="height:67.9%"></div><div style="height:82.1%"></div>
+      <div style="height:73.2%"></div><div style="height:92.9%"></div><div style="height:76.8%"></div>
+      <div style="height:100%"></div><div style="height:78.6%"></div><div style="height:64.3%"></div>
+      <div style="height:80.4%"></div><div style="height:73.2%"></div><div class="part" style="height:57.1%"></div>
+    </div>
+    <div class="mlabels"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D*</span></div>
+    <div class="source">Source: US House Clerk trade reports, 1 Jan to 17 Dec 2026. *December so far.</div>
+  </div>
+  <div class="col">
+    <div class="from"><b>Guru Trade Alerts</b> &middot; a real alert from 16 December</div>
+    <div class="msg">
+      <div>🏛 <b>Hon. Grace Meng</b> (NY06) filed a stock trade report</div>
+      <div class="meta">Filed 12/16/2026</div>
+      <div class="t">🟢 Bought <b>GOOGL</b> (Alphabet) on 11/20/2026, $1,001&ndash;$15,000</div>
+      <div class="t">🟢 Bought <b>GOOGL</b> (Alphabet) on 11/20/2026, $1,001&ndash;$15,000</div>
+      <div class="t">🔴 Sold <b>LHX</b> (L3Harris) on 11/16/2026, $1,001&ndash;$15,000</div>
+      <a>Open the report</a>
+    </div>
+    <div class="also"><b>Also tracked:</b> 13F filings from Berkshire Hathaway, Bill Ackman, Stanley Druckenmiller and 5 more famous investors.</div>
+  </div>
+</div>
+
+<div class="foot"><span><b>t.me/GuruTradeAlerts</b> &middot; free alerts when Congress and famous investors trade</span><span>Public filings only. Not financial advice.</span></div>
+</body>
+</html>
