@@ -1,0 +1,9 @@
+<b>📰 Update: handwritten trades, now read by AI</b>
+
+Some members of Congress still report their trades on paper: a form filled in by hand, scanned and posted as a picture. Until now, those alerts just said "open the report".
+
+From today, AI reads the scan, handwriting and ticked boxes included, and the alert lists the trades like any other. Those alerts carry a 📝 note, so you know to check the report for exact details.
+
+Also fixed: trades in bonds and Treasury bills were being skipped, and reports made up of them were wrongly called paper filings. Every electronic House report filed this year now reads in full.
+
+Still free, still open source: <a href="https://github.com/Tiny-Investment-Tools/guru-trades">read the code</a>.
