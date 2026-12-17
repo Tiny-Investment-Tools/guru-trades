@@ -14,7 +14,7 @@ on:
         type: boolean
         default: false
       announcement:
-        description: "Post this update notice to the public channel instead (Telegram HTML; \\n for a new line), or the path of one in announcements/, e.g. announcements/2026-12-17-paper-filings.txt, posted with its .png"
+        description: "Post an update to the public channel instead: the path of its text in announcements/, e.g. announcements/2026-12-17-paper-filings.txt. Its .png picture is posted with it."
         type: string
         default: ""
 

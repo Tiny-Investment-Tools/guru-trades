@@ -78,11 +78,10 @@ def destinations():
     return out
 
 
-def send_telegram(text, footer=True):
+def send_telegram(text):
     """Send to every destination. A failure for one destination is recorded
     in SEND_ERRORS and doesn't stop the others (or the run)."""
-    if footer:
-        text = text.rstrip("\n") + "\n\n" + DISCLAIMER
+    text = text.rstrip("\n") + "\n\n" + DISCLAIMER
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     targets = destinations()
     if not token or not targets:
@@ -348,25 +347,30 @@ def test_message():
     print("Sent to: " + ", ".join(n for n, _ in destinations()))
 
 
-ANNOUNCEMENT_FILE_RE = re.compile(r"announcements/[\w.-]+\.(?:txt|html)")
+ANNOUNCEMENT_FILE_RE = re.compile(r"announcements/[\w.-]+\.txt")
 CAPTION_LIMIT = 1024  # Telegram's limit for a photo caption, in visible characters
 
 
 def load_announcement(value):
-    """The announcement text and picture. `value` is either the text itself or
-    the path of a file in announcements/, such as
-    announcements/2026-12-17-paper-filings.txt; a .png with the same name next
-    to that file is posted with it."""
+    """The text and picture of a channel update post. `value` is the path of
+    its text in announcements/, such as announcements/2026-12-17-paper-filings.txt.
+    Every update post carries a picture: the .png of the same name."""
     value = value.strip()
-    if ANNOUNCEMENT_FILE_RE.fullmatch(value):
-        path = os.path.join(HERE, value)
-        if not os.path.isfile(path):
-            raise SystemExit(f"There is no file {value} in the repo.")
-        with open(path, encoding="utf-8") as f:
-            text = f.read().strip()
-        image = os.path.splitext(path)[0] + ".png"
-        return text, image if os.path.isfile(image) else None
-    return value.replace("\\n", "\n").strip(), None
+    if not ANNOUNCEMENT_FILE_RE.fullmatch(value):
+        raise SystemExit(
+            "Give the path of the announcement's text, such as "
+            "announcements/2026-12-17-paper-filings.txt. Every update post needs "
+            "a picture: see announcements/STYLE.md.")
+    path = os.path.join(HERE, value)
+    if not os.path.isfile(path):
+        raise SystemExit(f"There is no file {value} in the repo.")
+    image = os.path.splitext(path)[0] + ".png"
+    if not os.path.isfile(image):
+        raise SystemExit(
+            f"{os.path.relpath(image, HERE)} is missing. Every update post needs a "
+            "picture: see announcements/STYLE.md.")
+    with open(path, encoding="utf-8") as f:
+        return f.read().strip(), image
 
 
 def visible_length(text):
@@ -374,8 +378,8 @@ def visible_length(text):
 
 
 def announce():
-    """Post an update notice to the public channel only. The text is Telegram
-    HTML: write & as &amp; and use <b>bold</b> if you like."""
+    """Post an update to the public channel only: its picture, with the text
+    (Telegram HTML) as the caption."""
     text, image = load_announcement(os.environ.get("ANNOUNCEMENT", ""))
     channel = os.environ.get("TELEGRAM_CHANNEL_ID", "").strip()
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -383,22 +387,17 @@ def announce():
         raise SystemExit("The announcement is empty.")
     if not channel:
         raise SystemExit("Set the TELEGRAM_CHANNEL_ID secret to post announcements.")
-    if image and token:
-        # One post when the text fits as the picture's caption; else picture, then text.
-        fits = visible_length(text) <= CAPTION_LIMIT
-        try:
-            _send_photo(token, channel, image, text if fits else "")
-            if not fits:
-                _send_one(token, channel, text)
-        except TelegramError as e:
-            raise SystemExit(f"TELEGRAM_CHANNEL_ID: {e}")
-        print(f"Posted the announcement and {os.path.basename(image)} to {channel}")
-        return
-    # The workflow step sets only the channel, so your private chat is skipped.
-    send_telegram(text, footer=False)
-    if SEND_ERRORS:
-        raise SystemExit("\n".join(SEND_ERRORS))
-    print(f"Posted the announcement to {channel}")
+    if not token:
+        raise SystemExit("Set the TELEGRAM_BOT_TOKEN secret to post announcements.")
+    # One post when the text fits as the picture's caption; else picture, then text.
+    fits = visible_length(text) <= CAPTION_LIMIT
+    try:
+        _send_photo(token, channel, image, text if fits else "")
+        if not fits:
+            _send_one(token, channel, text)
+    except TelegramError as e:
+        raise SystemExit(f"TELEGRAM_CHANNEL_ID: {e}")
+    print(f"Posted the announcement and {os.path.basename(image)} to {channel}")
 
 
 if __name__ == "__main__":
