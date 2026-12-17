@@ -7,7 +7,8 @@ Data: the House Clerk's free public disclosure files.
 
 Members file within 45 days of a trade. Reports are PDFs, so the trades listed
 in each alert are read from the PDF on a best-effort basis; every alert links
-to the original report.
+to the original report. Scanned paper reports have no text to read: with an
+ANTHROPIC_API_KEY secret, Claude reads them instead (see paper_reader.py).
 
 Optional: list names in congress.json ("watchlist") to only hear about those
 members. An empty watchlist means every House member. senate_alerts.py does the
@@ -24,11 +25,13 @@ import datetime as dt
 import xml.etree.ElementTree as ET
 
 import guru_alerts as ga
+import paper_reader
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_FILE = os.path.join(HERE, "congress.json")
 BASE = "https://disclosures-clerk.house.gov/public_disc"
 MAX_REPORTS_PER_RUN = 25
+MAX_SCANS_PER_RUN = 3  # scanned reports read by Claude; the rest wait a run
 
 # One row of the trades table: the transaction type, its two dates and the
 # amount, usually after an asset-type code such as [ST] (stock) or [GS]
@@ -50,7 +53,7 @@ ASSET_KIND = {"GS": "government bond", "CS": "corporate bond",
               "AB": "asset-backed security", "CT": "crypto",
               "HN": "private fund", "OI": "business interest",
               "OL": "business interest", "PS": "private stock",
-              "VA": "annuity", "OP": "option"}
+              "VA": "annuity", "OP": "option", "MF": "fund"}
 # Lines that end the previous row or the table header, so a company name
 # never reaches back past them: "F S: New", "S O: Trust", "$200?", amounts,
 # and comments that wrap onto a line starting in lower case. A single date can
@@ -150,6 +153,7 @@ def parse_trades(text):
 
 
 def build_message(report, trades, url, scanned=False):
+    """`scanned`: the PDF is a scan. If `trades` came with it, Claude read them."""
     lines = [f"🏛 <b>{ga.esc(report['name'])}</b> ({ga.esc(report['district'])}) "
              f"filed a stock trade report", f"Filed {report['filed']}", ""]
     if trades:
@@ -165,6 +169,9 @@ def build_message(report, trades, url, scanned=False):
             lines.append(f"{label} {what} on {t['date']}, {ga.esc(t['amount'])}")
         if len(trades) > 20:
             lines.append(f"…and {len(trades) - 20} more")
+        if scanned:
+            lines += ["", "📝 Read by AI from a scanned paper filing. Check the "
+                          "report for exact details."]
     elif scanned:
         lines.append("This is a scanned paper filing, so the trades couldn't be "
                      "read automatically. Open the report to see them.")
@@ -221,7 +228,7 @@ def run():
     else:
         new.sort(key=lambda r: dt.datetime.strptime(r["filed"], "%m/%d/%Y")
                  if re.match(r"\d{2}/\d{2}/\d{4}$", r["filed"]) else dt.datetime.min)
-        sent = 0
+        sent = scans = 0
         for r in new:
             if not matches_watchlist(r, watchlist):
                 continue
@@ -231,11 +238,20 @@ def run():
                 break
             url = f"{BASE}/ptr-pdfs/{r['year']}/{r['doc_id']}.pdf"
             try:
-                text = pdf_text(ga.http_get(url))
+                pdf = ga.http_get(url)
+                text = pdf_text(pdf)
                 trades, scanned = parse_trades(text), not text.strip()
             except Exception as e:
                 print(f"Could not read {url}: {e}", file=sys.stderr)
                 trades, scanned = [], False
+            if scanned and paper_reader.enabled():
+                if scans >= MAX_SCANS_PER_RUN:
+                    print("Read enough scanned reports this run; the rest will be sent next run.")
+                    new = new[:new.index(r)]
+                    break
+                scans += 1
+                trades = [dict(t, company=short_company(t["company"]))
+                          for t in paper_reader.read_scanned_report(pdf) or []]
             ga.send_telegram(build_message(r, trades, url, scanned))
             sent += 1
         print(f"Sent {sent} House trade alerts")

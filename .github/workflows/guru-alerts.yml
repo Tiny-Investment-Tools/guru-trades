@@ -29,7 +29,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
 
@@ -37,8 +37,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install PDF reader
-        run: pip install --quiet pypdf
+      - name: Install PDF reader and Claude SDK
+        run: pip install --quiet pypdf "anthropic>=2.22,<3"
 
       - name: Post announcement
         if: ${{ inputs.announcement }}
@@ -69,7 +69,10 @@ jobs:
       - name: Check House trade reports
         if: ${{ !inputs.test_message && !inputs.announcement }}
         continue-on-error: true
+        # Reading a long scanned report with Claude can take a few minutes.
+        timeout-minutes: 7
         env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}

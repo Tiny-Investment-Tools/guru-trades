@@ -30,6 +30,21 @@ decision to buy.
 5. **Start tracking.** Run the workflow once more without the tick. It records
    each investor's latest filing; from then on you get a message for every new one.
 
+## Read scanned paper filings (optional)
+
+Some House members still file on paper: a handwritten or typed form, scanned
+to a PDF with no text in it. Without help, those alerts only link to the
+report. Add an Anthropic API key and Claude reads the scan instead, so the
+alert lists the trades like any other, with a note that AI read them.
+
+1. Create an API key at https://platform.claude.com (Settings → API keys) and
+   add a payment method.
+2. Add it as a repository secret named `ANTHROPIC_API_KEY`.
+
+About 1 in 8 House reports is a scan (68 in 2026). Each costs roughly 5 to 15
+cents to read, so expect about $1 a month. Up to 3 scans are read per run; any
+others wait for the next run. Reports over 100 pages aren't read.
+
 ## Post to a public channel
 
 1. In Telegram, create a **New Channel**, make it **Public**, and pick a link
