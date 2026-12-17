@@ -17,7 +17,9 @@ our own. The bot won't post an update without one.
   that fits the story ("Paper edition" for paper filings), a double rule
   under it, and the date and "Price: free" on the right. No FT logo, wordmark
   or "FT" lettering anywhere.
-- **Canvas:** 1200×840, rendered at 2x by `render.js`.
+- **Canvas:** 1200×840, rendered at 2x by `render.js`. Pictures for X are
+  16:9 so X doesn't crop them: add `<meta name="canvas" content="1200x675">`
+  and set the body height to 675px.
 
 ## What goes on it
 

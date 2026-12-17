@@ -2,38 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Picture for an X post promoting the channel, 17 Dec 2026. Render with:
+<meta name="canvas" content="1200x675">
+<!-- Picture for an X post promoting the channel, 17 Dec 2026. 16:9 so X shows
+     it whole. Render with:
      node announcements/render.js 2026-12-17-x-congress-alerts
      Numbers: House Clerk 2026FD.zip index, periodic transaction reports only.
      The alert is the bot's real message for House report 20021826. -->
 <link rel="stylesheet" href="house.css">
 <style>
-  .cols { gap: 56px; }
-  .left { flex: 0 0 470px; }
+  /* 16:9 canvas: a tighter masthead, a one-line headline and deck. */
+  body { height: 675px; padding: 26px 56px 24px; }
+  .mast { padding-bottom: 8px; }
+  .mast .name { font-size: 38px; }
+  .mast .name i { font-size: 25px; }
+  .mast .date { font-size: 15px; }
+  .kicker { font-size: 15px; margin: 24px 0 6px; }
+  h1 { font-size: 49px; white-space: nowrap; max-width: none; }
+  .deck { font-size: 23px; margin-top: 12px; }
+  .cols { gap: 52px; margin-top: 26px; padding-top: 20px; }
+  .left { flex: 0 0 450px; }
+  .label { font-size: 15px; }
   .stat { display: flex; align-items: baseline; gap: 16px; }
-  .big { font-size: 92px; font-weight: bold; line-height: 0.95; color: var(--teal); }
-  .big-note { font-family: Inter, sans-serif; font-size: 17px; color: var(--muted); line-height: 1.35; }
+  .big { font-size: 88px; font-weight: bold; line-height: 0.95; color: var(--teal); }
+  .big-note { font-family: Inter, sans-serif; font-size: 16px; color: var(--muted); line-height: 1.35; }
   .big-note b { color: var(--ink); }
   /* Reports per month, 1 Jan to 17 Dec. Heights are a share of 56, the busiest month. */
-  .months { display: flex; align-items: flex-end; gap: 9px; height: 100px; margin-top: 22px;
+  .months { display: flex; align-items: flex-end; gap: 9px; height: 104px; margin-top: 18px;
             border-bottom: 1.5px solid var(--ink); }
-  .months div { flex: 1; background: var(--teal); position: relative; }
+  .months div { flex: 1; background: var(--teal); }
   .months div.part { background: var(--stone); }
-  .mlabels { display: flex; gap: 9px; font-family: Inter, sans-serif; font-size: 12px; color: var(--muted);
-             margin-top: 5px; }
+  .mlabels { display: flex; gap: 9px; font-family: Inter, sans-serif; font-size: 11.5px; color: var(--muted);
+             margin-top: 4px; }
   .mlabels span { flex: 1; text-align: center; }
+  .source { margin-top: 8px; font-size: 12px; }
   /* The alert, drawn as a chat message (no app branding). */
   .msg { background: #fffdf9; border: 1px solid #d9cbb8; border-radius: 14px 14px 14px 4px;
-         padding: 16px 20px 14px; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.5;
+         padding: 14px 20px 12px; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.5;
          color: var(--ink); box-shadow: 0 2px 0 rgba(30,26,22,0.06); }
-  .msg .meta { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
+  .msg .meta { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
   .msg .t { white-space: nowrap; }
-  .msg a { color: var(--teal); font-weight: 600; text-decoration: none; display: inline-block; margin-top: 10px; }
-  .also { font-family: Inter, sans-serif; font-size: 16px; line-height: 1.45; color: var(--muted);
-          margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--stone); }
-  .also b { color: var(--ink); }
-  .from { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); margin: 0 0 8px 4px; }
+  .msg a { color: var(--teal); font-weight: 600; text-decoration: none; display: inline-block; margin-top: 8px; }
+  .from { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); margin: 0 0 7px 4px; }
   .from b { color: var(--teal); }
+  .also { font-family: Inter, sans-serif; font-size: 15.5px; line-height: 1.45; color: var(--muted); margin-top: 18px; }
+  .also b { color: var(--ink); }
+  .foot { bottom: 20px; font-size: 14px; padding-top: 8px; }
 </style>
 </head>
 <body>
@@ -44,7 +57,7 @@
 
 <div class="kicker">Congress trades &middot; Free alerts</div>
 <h1>Every stock trade Congress reports, on your phone</h1>
-<p class="deck">We check House and Senate filings every 5 minutes.<br>Each new one comes to Telegram with the trades listed.</p>
+<p class="deck">We check House and Senate filings every 5 minutes and send each new one to Telegram.</p>
 
 <div class="cols">
   <div class="col left">
@@ -60,7 +73,7 @@
       <div style="height:80.4%"></div><div style="height:73.2%"></div><div class="part" style="height:57.1%"></div>
     </div>
     <div class="mlabels"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D*</span></div>
-    <div class="source">Source: US House Clerk periodic transaction reports, 1 Jan to 17 Dec 2026. *December so far.</div>
+    <div class="source">Source: US House Clerk trade reports, 1 Jan to 17 Dec 2026. *December so far.</div>
   </div>
   <div class="col">
     <div class="from"><b>Guru Trade Alerts</b> &middot; a real alert from 16 December</div>
@@ -72,7 +85,7 @@
       <div class="t">🔴 Sold <b>LHX</b> (L3Harris) on 11/16/2026, $1,001&ndash;$15,000</div>
       <a>Open the report</a>
     </div>
-    <div class="also"><b>Also tracked:</b> quarterly 13F filings from Berkshire Hathaway, Bill Ackman, Stanley Druckenmiller and 5 more famous investors.</div>
+    <div class="also"><b>Also tracked:</b> 13F filings from Berkshire Hathaway, Bill Ackman, Stanley Druckenmiller and 5 more famous investors.</div>
   </div>
 </div>
 
