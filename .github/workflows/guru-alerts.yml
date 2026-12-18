@@ -92,6 +92,8 @@ jobs:
       - name: Save what has been seen
         if: ${{ !inputs.test_message && !inputs.announcement && !cancelled() }}
         run: |
+          # Nothing to save if the checkout itself failed (e.g. a network blip).
+          [ -f state.json ] || exit 0
           if ! git diff --quiet state.json; then
             git config user.name "guru-alerts-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
