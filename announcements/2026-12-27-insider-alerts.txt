@@ -1,0 +1,17 @@
+<b>👔 New: alerts when insiders buy their own company's shares</b>
+
+Members of Congress can take 45 days to report a trade. Company insiders get two business days, and they have to give the date, the price and the number of shares.
+
+So from today, this channel also tells you when:
+
+🐋 one big investor buys $10 million or more
+👔 a CEO, finance chief, chairman or president buys $250,000 or more
+👥 three or more insiders buy within ten days, $250,000 or more between them
+
+For example, Berkshire Hathaway bought $308 million of Delta Air Lines this month. It was public the evening of the last purchase.
+
+Expect about two a day when markets are open. Share awards, purchases planned in advance and share offerings are left out.
+
+Insiders can be wrong too, so treat these as a reason to look closer, not a tip. Every alert links to the filing.
+
+Congress and fund alerts carry on as before. Still free.

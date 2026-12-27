@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Insider alerts reach the channel. Days are the median from trade to
+     public report: insiders, 1,480 market purchases reported to the SEC;
+     Congress, 723 trades reported by the House and Senate, leaving out one
+     report with 3,013 trades going back to 2019. The alert shown is the real
+     one for Berkshire Hathaway's filing of 18 December 2026. -->
+<link rel="stylesheet" href="house.css">
+<style>
+  .alert { background: #fbf6ee; border: 1.5px solid #2b2620; padding: 18px 22px; font-family: Inter, sans-serif;
+           font-size: 17px; line-height: 1.5; }
+  .alert b { font-size: 21px; }
+  .alert p { margin: 0 0 10px; }
+  .alert p:last-child { margin: 0; color: var(--muted); }
+  .bar { grid-template-columns: 84px 1fr; }
+  .axis { margin-left: 96px; }
+  .fill.short { width: 6.7%; padding: 0; }
+  .fill.long { width: 96.7%; }
+  .out { position: absolute; left: 6.7%; top: 0; height: 100%; display: flex; align-items: center; padding-left: 12px;
+         font-family: Inter, sans-serif; font-weight: 700; font-size: 19px; color: var(--teal); }
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="name">Guru Trades<i>Insider edition</i></div>
+  <div class="date">Sunday 27 December 2026<br>Price: free</div>
+</div>
+
+<div class="kicker">Company insiders &middot; Update</div>
+<h1>When the boss buys, you&rsquo;ll know in days, not weeks</h1>
+<p class="deck">New alerts when a company&rsquo;s own bosses, directors or biggest shareholders buy its shares. They have two business days to report it. Congress has 45 days.</p>
+
+<div class="cols">
+  <div class="col">
+    <div class="label">What an alert looks like</div>
+    <div class="sub">From a real filing. It came out the evening of the last purchase.</div>
+    <div class="alert">
+      <p><b>Berkshire Hathaway bought Delta Air Lines</b><br>$308.4 million from 16 to 18 Dec, at $79.40&ndash;$81.97 a share</p>
+      <p>Now holds 69.6 million shares, 10.6% of the company</p>
+      <p>Public 18 Dec, 8:54pm New York time</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="label">Days until a trade is public</div>
+    <div class="sub">For a typical trade, counting weekends</div>
+    <div class="bar"><div class="who">Insiders</div><div class="track"><div class="fill now short"></div><div class="out">2 days</div></div></div>
+    <div class="bar"><div class="who">Congress</div><div class="track"><div class="fill before long">29 days</div></div></div>
+    <div class="axis"><span>0</span><span>15</span><span>30</span></div>
+    <div class="source">Source: SEC, House and Senate filings, mid-November to 23 December 2026</div>
+  </div>
+</div>
+
+<div class="foot"><span><b>t.me/GuruTradeAlerts</b> &middot; free alerts when insiders, Congress and famous investors trade</span><span>Public filings only. Not financial advice.</span></div>
+</body>
+</html>
