@@ -1,5 +1,5 @@
-/* House style for Guru Trades update pictures. Every picture links this file;
- see STYLE.md. Canvas: 1200x840, rendered at 2x by render.js. */
+/* The old newspaper look, kept only for the pictures already posted with it.
+   New pictures use receipt.css; see STYLE.md. Canvas: 1200x840. */
 :root { --paper: #f4e8d8; --ink: #1e1a16; --muted: #5d544a; --rule: #1e1a16;
         --teal: #1f6c75; --stone: #b8ab9b; }
 * { box-sizing: border-box; }

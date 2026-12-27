@@ -1,0 +1,39 @@
+/* The channel's look: a till receipt, up close. Every new picture links this
+   file; see STYLE.md. Canvas: 1080x1080, rendered at 2x by render.js. */
+@font-face { font-family: Archivo; src: url(fonts/Archivo.woff2); font-weight: 100 900; }
+@font-face { font-family: Plex; src: url(fonts/PlexMono-500.woff2); font-weight: 500; }
+@font-face { font-family: Plex; src: url(fonts/PlexMono-700.woff2); font-weight: 700; }
+:root { --back: #ff5a36; --ink: #111; --light: #fff; --stamp: #1d3bd1; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1080px; height: 1080px; overflow: hidden; position: relative;
+       background: var(--back); color: var(--ink); font-family: Archivo, Arial, sans-serif; }
+
+/* The receipt runs off the top and sides on purpose (data-bleed tells
+   render.js so). Its torn edge is a zigzag clip-path. */
+.receipt { position: absolute; left: -40px; top: -60px; transform: rotate(-4deg);
+           filter: drop-shadow(0 22px 26px rgba(90, 20, 0, .35)); }
+.paper { width: 1190px; height: 790px; padding: 112px 110px 0 104px; background: #fff; font-family: Plex, monospace;
+         clip-path: polygon(0 0, 100% 0,
+           100% 97.6%, 97.5% 100%, 95% 97.6%, 92.5% 100%, 90% 97.6%, 87.5% 100%, 85% 97.6%, 82.5% 100%, 80% 97.6%,
+           77.5% 100%, 75% 97.6%, 72.5% 100%, 70% 97.6%, 67.5% 100%, 65% 97.6%, 62.5% 100%, 60% 97.6%, 57.5% 100%,
+           55% 97.6%, 52.5% 100%, 50% 97.6%, 47.5% 100%, 45% 97.6%, 42.5% 100%, 40% 97.6%, 37.5% 100%, 35% 97.6%,
+           32.5% 100%, 30% 97.6%, 27.5% 100%, 25% 97.6%, 22.5% 100%, 20% 97.6%, 17.5% 100%, 15% 97.6%, 12.5% 100%,
+           10% 97.6%, 7.5% 100%, 5% 97.6%, 2.5% 100%, 0 97.6%); }
+.item { font-weight: 700; font-size: 62px; line-height: 1.08; letter-spacing: -.045em; }
+.by { font-weight: 500; font-size: 42px; line-height: 1.2; letter-spacing: -.02em; margin-top: 6px; }
+.rule { border-top: 6px dashed var(--ink); margin: 24px 0 10px; }
+.total { font-weight: 700; font-size: 312px; line-height: 1; letter-spacing: -.035em; margin-left: -18px; }
+.total.long { font-size: 232px; margin-left: -10px; } /* six characters or more, like $308.4M */
+.fine { font-weight: 500; font-size: 40px; line-height: 1.25; letter-spacing: -.02em; }
+
+.stamp { position: absolute; right: 46px; top: 548px; transform: rotate(-11deg); padding: 10px 24px 14px;
+         border: 9px solid var(--stamp); border-radius: 20px; color: var(--stamp); background: rgba(255, 255, 255, .88);
+         font-weight: 850; font-size: 50px; line-height: .95; letter-spacing: -.02em; text-align: center; }
+.stamp small { display: block; font-size: 31px; font-weight: 700; letter-spacing: 0; }
+
+h1 { position: absolute; left: 56px; right: 40px; top: 766px; font-size: 95px; line-height: .97; font-weight: 850;
+     letter-spacing: -.035em; word-spacing: .05em; }
+h1 span { color: var(--light); }
+.foot { position: absolute; left: 56px; right: 56px; bottom: 40px; display: flex; justify-content: space-between;
+        align-items: baseline; font-size: 25px; font-weight: 550; }
+.foot b { font-weight: 800; font-size: 30px; }
