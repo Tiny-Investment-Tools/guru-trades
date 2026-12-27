@@ -3,9 +3,10 @@
 ## Every update post has a picture
 
 Every update posted to the Guru Trades channel must come with a picture in
-the house style described in `announcements/STYLE.md`: a financial newspaper
-look like the FT's, but not a copy of it (no salmon pink, FT fonts or logo).
-The bot refuses to post an update without its `.png`.
+the house style described in `announcements/STYLE.md`: a till receipt, up
+close, with one very large number. The user dropped the earlier FT-like
+newspaper look, so don't bring it back. The bot refuses to post an update
+without its `.png`.
 
 For a new post:
 

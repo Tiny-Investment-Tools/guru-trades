@@ -1,6 +1,6 @@
-// Render announcements/<name>.html to <name>.png (1200x840 at 2x) for a
-// channel post. A page can set another size with
-// <meta name="canvas" content="1200x675"> (16:9, for X).
+// Render announcements/<name>.html to <name>.png at 2x for a channel post. A
+// page sets its size with <meta name="canvas" content="1080x1080">, or
+// 1200x675 (16:9) for X. Without one it's 1200x840.
 // Needs Node and Playwright with Chromium.
 //   node announcements/render.js 2026-12-17-paper-filings
 // Stops without saving if anything spills off the canvas or into the footer.
@@ -27,13 +27,23 @@ let W = 1200, H = 840;
     const footTop = foot ? foot.getBoundingClientRect().top : H;
     for (const el of document.body.querySelectorAll("*")) {
       if (el === foot || (foot && foot.contains(el))) continue;
-      const r = el.getBoundingClientRect();
+      let r = el.getBoundingClientRect();
+      // Something marked data-bleed runs off the edge on purpose, but the
+      // words on it still have to fit.
+      const bleeds = el.closest("[data-bleed]");
+      if (bleeds) {
+        if (el.children.length || !el.textContent.trim()) continue;
+        const words = document.createRange();
+        words.selectNodeContents(el);
+        r = words.getBoundingClientRect();
+        if (r.left < 0 || r.top < 0) out.push(`"${el.textContent.trim().slice(0, 40)}" runs off the canvas`);
+      }
       if (!r.width && !r.height) continue;
       const what = `<${el.tagName.toLowerCase()}> "${(el.textContent || "").trim().slice(0, 40)}"`;
       if (r.right > W + 0.5 || r.bottom > H + 0.5) out.push(`${what} runs off the canvas`);
       else if (r.bottom > footTop + 0.5) out.push(`${what} runs into the footer`);
       const box = el.parentElement.getBoundingClientRect();
-      if (el.children.length === 0 && el.textContent.trim()
+      if (!bleeds && el.children.length === 0 && el.textContent.trim()
           && (r.left < box.left - 1 || r.right > box.right + 1)) out.push(`${what} spills out of its box`);
     }
     return out;

@@ -50,9 +50,9 @@ out share awards, purchases planned in advance, share offerings, funds and
 companies worth under $300 million. A smaller top-up by the same person within
 ten days isn't sent again.
 
-The amounts are in `insiders.json`. While `"channel"` there is `false`, these
-alerts go **only to your private chat**. Set it to `true` to post them to the
-public channel too.
+The amounts are in `insiders.json`. `"channel": true` there posts these alerts
+to the public channel as well as your private chat. Set it to `false` to send
+them **only to your private chat**.
 
 It needs the `SEC_CONTACT_EMAIL` secret, because the SEC refuses scripts that
 don't give an email. Company sizes come from the

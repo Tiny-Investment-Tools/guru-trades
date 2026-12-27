@@ -1,50 +1,50 @@
 # Update pictures
 
 Every update posted to the Guru Trades channel comes with a picture in this
-house style: a financial newspaper's front page, like the FT's, but plainly
-our own. The bot won't post an update without one.
+house style: a till receipt, up close. The bot won't post an update without one.
+
+Most people see it on a phone, about as wide as a playing card. So one idea,
+few words, and nothing that needs small print. The caption has the details.
 
 ## The look
 
-- **Paper:** warm beige newsprint, `#f4e8d8`. Never the FT's salmon pink.
-- **Ink:** near-black `#1e1a16` for text, warm grey `#5d544a` for secondary text.
-- **Accent:** teal `#1f6c75` for the kicker, the key bar and highlights.
-  Stone `#b8ab9b` is for "before" or secondary bars. Never claret or FT blue.
-- **Type:** a serif for the masthead, headline and deck (Bitstream Charter,
-  then Charter or Georgia); Inter for labels, charts and the footer. Never the
-  FT's own fonts (Financier, Metric) or anything made to look like them.
-- **Masthead:** "Guru Trades" in bold serif, then a short italic edition name
-  that fits the story ("Paper edition" for paper filings), a double rule
-  under it, and the date and "Price: free" on the right. No FT logo, wordmark
-  or "FT" lettering anywhere.
-- **Canvas:** 1200×840, rendered at 2x by `render.js`. Pictures for X are
-  16:9 so X doesn't crop them: add `<meta name="canvas" content="1200x675">`
-  and set the body height to 675px.
+- **The receipt:** white paper, tilted, running off the top and sides, with a
+  torn zigzag edge. Printed in IBM Plex Mono: what it is, who did it, a dashed
+  line, then one very large number, then one or two details.
+- **The number is the picture.** The biggest thing by far, five characters if
+  possible: `$4.0M`, `29`, `100%`.
+- **The stamp:** blue, at an angle, with the one fact that makes the number
+  news, such as "Public the same day".
+- **The headline:** Archivo, extra bold, two lines under the torn edge. The
+  first half in black, the point in white. Plain and a little cheeky.
+- **The background:** one flat colour, red-orange `#ff5a36` unless there's a
+  reason to change it (`--back` in the page's own `<style>`).
+- **The foot:** "Guru Trades", then the source with its date and "Not financial
+  advice."
+- **Canvas:** 1080x1080, rendered at 2x.
+
+Never the old newspaper look: no beige paper, serif masthead, columns or
+small charts. `house.css` is kept only for the pictures already posted with it.
 
 ## What goes on it
 
-Top to bottom: masthead, kicker ("SECTION · UPDATE"), headline, a one- or
-two-sentence deck, a rule, then one or two columns of evidence, and the
-footer with the channel link and "Public filings only. Not financial advice."
-
-The evidence is what makes it a picture worth posting rather than a headline
-on beige:
-
-- At least one real number from our own data, with a source line saying
-  where it comes from and over what dates. No made-up figures.
-- A simple chart (bars from `house.css`) or a small diagram of the thing that
-  changed, like the paper-form sketch in `2026-12-17-paper-filings.html`.
+- A real number from our own data, never a made-up one. Say where it comes
+  from in the comment at the top of the page.
+- "Insider" means management to most people, so show a boss's purchase rather
+  than a fund's when either would do.
+- Names only as they are in the filing, and never a home address.
 - Plain words. Say what changed for someone reading the alerts.
 
 ## Making one
 
 1. Copy `template.html` to `<yyyy-mm-dd>-<topic>.html` and fill in every
-   `[bracketed]` part. Styles shared by all pictures live in `house.css`;
-   put styles for this picture only in its own `<style>` block.
+   `[bracketed]` part. Shared styles live in `receipt.css`; put styles for this
+   picture only in its own `<style>` block.
 2. Run `node announcements/render.js <yyyy-mm-dd>-<topic>` (needs Node and
-   Playwright with Chromium). It refuses to save if anything runs off the
-   canvas, into the footer, or out of its box.
-3. Look at the `.png` before posting: alignment, spacing, nothing clipped.
+   Playwright with Chromium). It refuses to save if any words run off the
+   canvas, into the footer, or out of their box.
+3. Look at the `.png` before posting, also shrunk to phone size: alignment,
+   spacing, nothing clipped, nothing too small to read.
 4. Write the post's text in `<yyyy-mm-dd>-<topic>.txt` (Telegram HTML, up to
    1,024 visible characters so it fits as the picture's caption).
 5. Commit all three, then run the workflow with the `.txt` path.
