@@ -89,15 +89,45 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
         run: python senate_alerts.py
 
+      # What the insider alerts have read changes on most runs. It's kept in the
+      # cache, and only saved to the repo with an alert or once a day.
+      - name: Get what the insider alerts have read
+        if: ${{ !inputs.test_message && !inputs.announcement }}
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: insiders-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: insiders-
+
+      - name: Check insider purchases
+        id: insiders
+        if: ${{ !inputs.test_message && !inputs.announcement }}
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+        run: python insider_alerts.py
+
+      - name: Keep what the insider alerts have read
+        if: ${{ steps.insiders.outputs.changed == 'true' }}
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: insiders-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Save what has been seen
         if: ${{ !inputs.test_message && !inputs.announcement && !cancelled() }}
         run: |
           # Nothing to save if the checkout itself failed (e.g. a network blip).
           [ -f state.json ] || exit 0
-          if ! git diff --quiet state.json; then
+          if ! git diff --quiet state.json insiders_state.json; then
             git config user.name "guru-alerts-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add state.json
+            git add state.json insiders_state.json
             git commit -m "Update seen filings"
             git pull --rebase --quiet origin main
             git push

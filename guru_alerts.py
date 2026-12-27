@@ -78,12 +78,13 @@ def destinations():
     return out
 
 
-def send_telegram(text):
-    """Send to every destination. A failure for one destination is recorded
+def send_telegram(text, channel=True):
+    """Send to every destination, or with channel=False only to your private
+    chat, to try something out first. A failure for one destination is recorded
     in SEND_ERRORS and doesn't stop the others (or the run)."""
     text = text.rstrip("\n") + "\n\n" + DISCLAIMER
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
-    targets = destinations()
+    targets = [t for t in destinations() if channel or t[0] != "TELEGRAM_CHANNEL_ID"]
     if not token or not targets:
         print("[no Telegram secrets set, printing instead]\n" + text + "\n")
         return

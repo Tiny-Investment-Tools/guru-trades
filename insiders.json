@@ -1,0 +1,10 @@
+{
+  "_help": "When insider purchases make an alert. 'channel': true posts them to the public channel; false sends them only to your private chat. 'investor', 'boss' and 'group' are the smallest amounts in dollars for one large investor, for one chief executive, finance chief, chairman or president, and for several insiders together. A group is at least 'group_people' insiders within 'group_days' days. Companies worth less than 'smallest_company' dollars are left out.",
+  "channel": false,
+  "investor": 10000000,
+  "boss": 250000,
+  "group": 250000,
+  "group_people": 3,
+  "group_days": 10,
+  "smallest_company": 300000000
+}
