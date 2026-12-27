@@ -1,0 +1,6382 @@
+{
+ "purchases": [
+  {
+   "after": 3536430.0,
+   "folder": "edgar/data/1443035",
+   "from": "2026-12-10",
+   "high": 1.0,
+   "id": "0001213900-26-129083",
+   "job": "chief executive",
+   "low": 1.0,
+   "person": "Heshmatpour Amir F",
+   "rank": "boss",
+   "shares": 22430.0,
+   "ticker": "NTHI",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 22430 1"
+   ],
+   "value": 22430,
+   "when": "2026-12-14T06:05:05-05:00"
+  },
+  {
+   "after": 604626.0,
+   "folder": "edgar/data/1933088",
+   "from": "2026-12-10",
+   "high": 0.99,
+   "id": "0001628280-26-078717",
+   "job": "chief executive",
+   "low": 0.99,
+   "person": "Comora Adam",
+   "rank": "boss",
+   "shares": 12300.0,
+   "ticker": "OPAL",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 12300 0.99"
+   ],
+   "value": 12177,
+   "when": "2026-12-14T07:21:09-05:00"
+  },
+  {
+   "after": 938525.0,
+   "folder": "edgar/data/1827111",
+   "from": "2026-12-10",
+   "high": 1.06,
+   "id": "0001628280-26-078719",
+   "job": "director",
+   "low": 1.06,
+   "person": "Comora Mark S",
+   "rank": "insider",
+   "shares": 15000.0,
+   "ticker": "OPAL",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 15000 1.06"
+   ],
+   "value": 15900,
+   "when": "2026-12-14T07:22:06-05:00"
+  },
+  {
+   "after": 1855000.0,
+   "folder": "edgar/data/1534980",
+   "from": "2026-12-10",
+   "high": 0.982,
+   "id": "0001193125-26-495264",
+   "job": "director",
+   "low": 0.97,
+   "person": "Kummeth Charles R.",
+   "rank": "insider",
+   "shares": 1000000.0,
+   "ticker": "QSI",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-10 37842 0.97",
+    "2026-12-11 962158 0.982"
+   ],
+   "value": 981546,
+   "when": "2026-12-14T08:00:06-05:00"
+  },
+  {
+   "after": 43616503.0,
+   "folder": "edgar/data/1266806",
+   "from": "2026-12-10",
+   "high": 1.45,
+   "id": "0001753926-26-002406",
+   "job": "director",
+   "low": 1.42,
+   "person": "Williams Gregg",
+   "rank": "insider",
+   "shares": 58018.0,
+   "ticker": "VANI",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-10 38893 1.45",
+    "2026-12-11 19125 1.42"
+   ],
+   "value": 83552,
+   "when": "2026-12-14T08:03:06-05:00"
+  },
+  {
+   "after": 349050.0,
+   "folder": "edgar/data/2103581",
+   "from": "2026-12-11",
+   "high": 0.22,
+   "id": "0001493152-26-056603",
+   "job": "chief executive",
+   "low": 0.22,
+   "person": "Kelly Jared",
+   "rank": "boss",
+   "shares": 235000.0,
+   "ticker": "ONCY",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 235000 0.22"
+   ],
+   "value": 51700,
+   "when": "2026-12-14T09:00:04-05:00"
+  },
+  {
+   "after": 1167000.0,
+   "folder": "edgar/data/1559053",
+   "from": "2026-12-10",
+   "high": 8.065,
+   "id": "0001045463-26-000029",
+   "job": "large shareholder",
+   "low": 8.065,
+   "person": "SCULLY WILLIAM P",
+   "rank": "investor",
+   "shares": 50000.0,
+   "ticker": "PRTA",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 50000 8.065"
+   ],
+   "value": 403250,
+   "when": "2026-12-14T10:45:04-05:00"
+  },
+  {
+   "after": 222006.0,
+   "folder": "edgar/data/721994",
+   "from": "2026-12-11",
+   "high": 54.2897,
+   "id": "0001189422-26-000039",
+   "job": "director",
+   "low": 54.2897,
+   "person": "WELCH M SCOTT",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "LKFN",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 10000 54.2897"
+   ],
+   "value": 542897,
+   "when": "2026-12-14T12:45:29-05:00"
+  },
+  {
+   "after": 2587501.0,
+   "folder": "edgar/data/1928446",
+   "from": "2026-12-11",
+   "high": 4.73,
+   "id": "0001628280-26-078808",
+   "job": "director",
+   "low": 4.73,
+   "person": "Miller Matthew Reade",
+   "rank": "insider",
+   "shares": 10358.0,
+   "ticker": "GRNT",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 10358 4.73"
+   ],
+   "value": 48993,
+   "when": "2026-12-14T12:55:57-05:00"
+  },
+  {
+   "after": 115539.0,
+   "folder": "edgar/data/1108134",
+   "from": "2026-12-11",
+   "high": 27.55,
+   "id": "0001628280-26-078814",
+   "job": "director",
+   "low": 27.55,
+   "person": "NOWAK BOGDAN",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "BBT",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1000 27.55"
+   ],
+   "value": 27550,
+   "when": "2026-12-14T13:06:06-05:00"
+  },
+  {
+   "after": 15814.0,
+   "folder": "edgar/data/1732866",
+   "from": "2026-12-10",
+   "high": 17.87,
+   "id": "0001437749-26-039656",
+   "job": "director",
+   "low": 17.87,
+   "person": "Feinglass Howard",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "USCB",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 1000 17.87"
+   ],
+   "value": 17870,
+   "when": "2026-12-14T13:16:39-05:00"
+  },
+  {
+   "after": 3810419.0,
+   "folder": "edgar/data/1447258",
+   "from": "2026-12-10",
+   "high": 6.9605,
+   "id": "0000895345-26-000521",
+   "job": "director",
+   "low": 6.9605,
+   "person": "Cardinale Gerald J.",
+   "rank": "insider",
+   "shares": 597887.0,
+   "ticker": "SKYD",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 597887 6.9605"
+   ],
+   "value": 4161592,
+   "when": "2026-12-14T13:33:45-05:00"
+  },
+  {
+   "after": 456696.0,
+   "folder": "edgar/data/1063730",
+   "from": "2026-12-14",
+   "high": 21.9,
+   "id": "0001628280-26-078846",
+   "job": "director",
+   "low": 21.9,
+   "person": "BARTLEIN ROBERT",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "CWBC",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 2000 21.9"
+   ],
+   "value": 43800,
+   "when": "2026-12-14T13:49:01-05:00"
+  },
+  {
+   "after": 1885.0,
+   "folder": "edgar/data/1785665",
+   "from": "2026-12-11",
+   "high": 13.265,
+   "id": "0001785665-26-000010",
+   "job": "director",
+   "low": 13.265,
+   "person": "Kranich Charles E.",
+   "rank": "insider",
+   "shares": 1500.0,
+   "ticker": "NWBI",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1500 13.265"
+   ],
+   "value": 19898,
+   "when": "2026-12-14T14:11:46-05:00"
+  },
+  {
+   "after": 46024.0,
+   "folder": "edgar/data/1871118",
+   "from": "2026-12-11",
+   "high": 31.9,
+   "id": "0001193125-26-495838",
+   "job": "director",
+   "low": 31.71,
+   "person": "Carroll Joseph W",
+   "rank": "insider",
+   "shares": 4000.0,
+   "ticker": "NWFL",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 2537 31.9",
+    "2026-12-11 463 31.71",
+    "2026-12-11 500 31.71",
+    "2026-12-11 500 31.81"
+   ],
+   "value": 127372,
+   "when": "2026-12-14T15:14:21-05:00"
+  },
+  {
+   "after": 240129.0,
+   "folder": "edgar/data/1323979",
+   "from": "2026-12-10",
+   "high": 28.9,
+   "id": "0001437749-26-039685",
+   "job": "chief executive",
+   "low": 28.9,
+   "person": "PANTILIONE VITO S",
+   "rank": "boss",
+   "shares": 500.0,
+   "ticker": "PKBK",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 500 28.9"
+   ],
+   "value": 14450,
+   "when": "2026-12-14T15:22:50-05:00"
+  },
+  {
+   "after": 91440.0,
+   "folder": "edgar/data/1805385",
+   "from": "2026-12-10",
+   "high": 5.12,
+   "id": "0002066930-26-000006",
+   "job": "finance chief",
+   "low": 5.12,
+   "person": "Kutsor George C",
+   "rank": "boss",
+   "shares": 4000.0,
+   "ticker": "EVLV",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 4000 5.12"
+   ],
+   "value": 20480,
+   "when": "2026-12-14T16:04:35-05:00"
+  },
+  {
+   "after": 78342.0,
+   "folder": "edgar/data/2114591",
+   "from": "2026-12-04",
+   "high": 1.78,
+   "id": "0001178913-26-005698",
+   "job": "chief executive",
+   "low": 1.49,
+   "person": "Cohen-Arazi Efraim",
+   "rank": "boss",
+   "shares": 28342.0,
+   "ticker": "PRFX",
+   "to": "2026-12-08",
+   "trades": [
+    "2026-12-04 14200 1.49",
+    "2026-12-08 14142 1.78"
+   ],
+   "value": 46331,
+   "when": "2026-12-14T16:06:08-05:00"
+  },
+  {
+   "after": 4304312.0,
+   "folder": "edgar/data/1815776",
+   "from": "2026-12-11",
+   "high": 2.59,
+   "id": "0001373604-26-000091",
+   "job": "large shareholder",
+   "low": 2.5707,
+   "person": "Leonard Braden Michael",
+   "rank": "investor",
+   "shares": 975424.0,
+   "ticker": "LENZ",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 475424 2.5707",
+    "2026-12-11 500000 2.59"
+   ],
+   "value": 2517172,
+   "when": "2026-12-14T16:09:54-05:00"
+  },
+  {
+   "after": 32560.0,
+   "folder": "edgar/data/1640309",
+   "from": "2026-12-11",
+   "high": 3.22,
+   "id": "0001640309-26-000017",
+   "job": "director",
+   "low": 3.11,
+   "person": "Keenan Walter C",
+   "rank": "insider",
+   "shares": 5200.0,
+   "ticker": "LFT",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1000 3.15",
+    "2026-12-11 2000 3.11",
+    "2026-12-11 400 3.16",
+    "2026-12-11 400 3.22",
+    "2026-12-11 600 3.18",
+    "2026-12-11 800 3.17"
+   ],
+   "value": 16366,
+   "when": "2026-12-14T16:15:11-05:00"
+  },
+  {
+   "after": 2162.9793,
+   "folder": "edgar/data/1603454",
+   "from": "2026-12-10",
+   "high": 66.9302,
+   "id": "0001202335-26-000009",
+   "job": "director",
+   "low": 66.9302,
+   "person": "GRYSKA DAVID W",
+   "rank": "insider",
+   "shares": 1269.9793,
+   "ticker": "CELC",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 1269.98 66.9302"
+   ],
+   "value": 85000,
+   "when": "2026-12-14T16:16:25-05:00"
+  },
+  {
+   "after": 749933.0,
+   "folder": "edgar/data/1887311",
+   "from": "2026-12-10",
+   "high": 8.28,
+   "id": "0001772921-26-000086",
+   "job": "chairman",
+   "low": 8.28,
+   "person": "Singleton Philip Austin Jr.",
+   "rank": "boss",
+   "shares": 10887.0,
+   "ticker": "ONEW",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 10887 8.28"
+   ],
+   "value": 90144,
+   "when": "2026-12-14T16:20:54-05:00"
+  },
+  {
+   "after": 7111227.0,
+   "folder": "edgar/data/1708259",
+   "from": "2026-12-10",
+   "high": 0.787,
+   "id": "0001193125-26-496033",
+   "job": "chief executive",
+   "low": 0.713,
+   "person": "Xiao Wenjie",
+   "rank": "boss",
+   "shares": 260410.0,
+   "ticker": "LX",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-10 98505 0.713",
+    "2026-12-11 161905 0.787"
+   ],
+   "value": 197653,
+   "when": "2026-12-14T16:30:03-05:00"
+  },
+  {
+   "after": 166280.0,
+   "folder": "edgar/data/1891853",
+   "from": "2026-12-11",
+   "high": 33.58,
+   "id": "0001193125-26-496034",
+   "job": "executive",
+   "low": 33.58,
+   "person": "Caraway Bart",
+   "rank": "insider",
+   "shares": 1482.0,
+   "ticker": "TCBX",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1482 33.58"
+   ],
+   "value": 49766,
+   "when": "2026-12-14T16:30:04-05:00"
+  },
+  {
+   "after": 12012334.0,
+   "folder": "edgar/data/1094581",
+   "from": "2026-12-10",
+   "high": 14.32,
+   "id": "0001094581-26-000019",
+   "job": "director",
+   "low": 13.96,
+   "person": "CASE STEPHEN M",
+   "rank": "insider",
+   "shares": 4000.0,
+   "ticker": "MLP",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-10 2000 13.96",
+    "2026-12-11 2000 14.32"
+   ],
+   "value": 56560,
+   "when": "2026-12-14T16:30:06-05:00"
+  },
+  {
+   "after": 43106.0,
+   "folder": "edgar/data/1138723",
+   "from": "2026-12-10",
+   "high": 4.023,
+   "id": "0001214659-26-015425",
+   "job": "director",
+   "low": 4.023,
+   "person": "WHITTERS JOSEPH E",
+   "rank": "insider",
+   "shares": 25000.0,
+   "ticker": "ARAY",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 25000 4.023"
+   ],
+   "value": 100575,
+   "when": "2026-12-14T16:30:10-05:00"
+  },
+  {
+   "after": 10000.0,
+   "folder": "edgar/data/2051703",
+   "from": "2026-12-10",
+   "high": 16.468,
+   "id": "0002051703-26-000011",
+   "job": "director",
+   "low": 16.468,
+   "person": "Bernard Peter J",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "UPST",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 10000 16.468"
+   ],
+   "value": 164680,
+   "when": "2026-12-14T16:33:10-05:00"
+  },
+  {
+   "after": 450.0,
+   "folder": "edgar/data/912595",
+   "from": "2026-12-11",
+   "high": 116.31,
+   "id": "0000912595-26-000104",
+   "job": "director",
+   "low": 116.31,
+   "person": "McGrath Sheila K.",
+   "rank": "insider",
+   "shares": 450.0,
+   "ticker": "MAA",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 450 116.31"
+   ],
+   "value": 52340,
+   "when": "2026-12-14T16:36:08-05:00"
+  },
+  {
+   "after": 45015.0,
+   "folder": "edgar/data/1992837",
+   "from": "2026-12-14",
+   "high": 16.9762,
+   "id": "0001437749-26-039714",
+   "job": "director",
+   "low": 16.9762,
+   "person": "Lupo Thomas",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "SRBK",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 1000 16.9762"
+   ],
+   "value": 16976,
+   "when": "2026-12-14T16:40:28-05:00"
+  },
+  {
+   "after": 1009167.0,
+   "folder": "edgar/data/933897",
+   "from": "2026-12-10",
+   "high": 9.89,
+   "id": "0001013594-26-001271",
+   "job": "large shareholder",
+   "low": 9.34,
+   "person": "Equinox Partners Investment Management LLC",
+   "rank": "investor",
+   "shares": 94882.0,
+   "ticker": "SAMG",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-10 11619 9.89",
+    "2026-12-11 72899 9.55",
+    "2026-12-14 10364 9.34"
+   ],
+   "value": 907897,
+   "when": "2026-12-14T17:02:19-05:00"
+  },
+  {
+   "after": 519443.0,
+   "folder": "edgar/data/1413987",
+   "from": "2026-12-11",
+   "high": 1.4468,
+   "id": "0000912282-26-001658",
+   "job": "director",
+   "low": 1.4468,
+   "person": "FEBBO WILLIAM J",
+   "rank": "insider",
+   "shares": 69443.0,
+   "ticker": "LFMD",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 69443 1.4468"
+   ],
+   "value": 100470,
+   "when": "2026-12-14T17:04:58-05:00"
+  },
+  {
+   "after": 26288.0,
+   "folder": "edgar/data/1104038",
+   "from": "2026-12-11",
+   "high": 3.55,
+   "id": "0000891839-26-000545",
+   "job": "president",
+   "low": 3.45,
+   "person": "Stedham Adam H",
+   "rank": "boss",
+   "shares": 8950.0,
+   "ticker": "OPNW",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 2850 3.55",
+    "2026-12-14 149 3.45",
+    "2026-12-14 5951 3.48"
+   ],
+   "value": 31341,
+   "when": "2026-12-14T17:06:35-05:00"
+  },
+  {
+   "after": 961560.0,
+   "folder": "edgar/data/1324293",
+   "from": "2026-12-11",
+   "high": 0.1942,
+   "id": "0001628280-26-078953",
+   "job": "director",
+   "low": 0.1942,
+   "person": "Burdiek Michael J",
+   "rank": "insider",
+   "shares": 100000.0,
+   "ticker": "DCGO",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 100000 0.1942"
+   ],
+   "value": 19420,
+   "when": "2026-12-14T17:09:56-05:00"
+  },
+  {
+   "after": 30594.0,
+   "folder": "edgar/data/1567675",
+   "from": "2026-12-10",
+   "high": 82.2,
+   "id": "0001567675-26-000009",
+   "job": "director",
+   "low": 80.9,
+   "person": "Shepherd Brian A.",
+   "rank": "insider",
+   "shares": 7500.0,
+   "ticker": "LRN",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 1500 80.9",
+    "2026-12-10 6000 82.2"
+   ],
+   "value": 614550,
+   "when": "2026-12-14T17:14:26-05:00"
+  },
+  {
+   "after": 35140.0,
+   "folder": "edgar/data/1246206",
+   "from": "2026-12-10",
+   "high": 20.41,
+   "id": "0001104659-26-137012",
+   "job": "executive",
+   "low": 20.12,
+   "person": "EVANGELISTA PAUL A",
+   "rank": "insider",
+   "shares": 1200.0,
+   "ticker": "NBBK",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-10 700 20.41",
+    "2026-12-11 500 20.12"
+   ],
+   "value": 24347,
+   "when": "2026-12-14T17:20:02-05:00"
+  },
+  {
+   "after": 137583.0,
+   "folder": "edgar/data/1392380",
+   "from": "2026-12-11",
+   "high": 1.4996,
+   "id": "0001628280-26-078960",
+   "job": "director",
+   "low": 1.4996,
+   "person": "Werpy Todd Allen",
+   "rank": "insider",
+   "shares": 75000.0,
+   "ticker": "GEVO",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 75000 1.4996"
+   ],
+   "value": 112470,
+   "when": "2026-12-14T17:20:37-05:00"
+  },
+  {
+   "after": 795000.0,
+   "folder": "edgar/data/1841761",
+   "from": "2026-12-11",
+   "high": 0.51,
+   "id": "0001841761-26-000135",
+   "job": "director",
+   "low": 0.49,
+   "person": "Karp Jason H.",
+   "rank": "insider",
+   "shares": 40000.0,
+   "ticker": "GROV",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 20000 0.49",
+    "2026-12-11 20000 0.51"
+   ],
+   "value": 20000,
+   "when": "2026-12-14T17:21:35-05:00"
+  },
+  {
+   "after": 45832.0,
+   "folder": "edgar/data/1432461",
+   "from": "2026-12-10",
+   "high": 3.85,
+   "id": "0001683168-26-009514",
+   "job": "director",
+   "low": 3.85,
+   "person": "Chittipeddi Sailesh",
+   "rank": "insider",
+   "shares": 5000.0,
+   "ticker": "LTRX",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 5000 3.85"
+   ],
+   "value": 19250,
+   "when": "2026-12-14T17:22:28-05:00"
+  },
+  {
+   "after": 213062.0,
+   "folder": "edgar/data/1662684",
+   "from": "2026-12-10",
+   "high": 1.3089,
+   "id": "0001104659-26-137042",
+   "job": "finance chief",
+   "low": 1.3089,
+   "person": "Kimel Michael Philip",
+   "rank": "boss",
+   "shares": 13000.0,
+   "ticker": "KULR",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 13000 1.3089"
+   ],
+   "value": 17016,
+   "when": "2026-12-14T18:00:15-05:00"
+  },
+  {
+   "after": 183500.0,
+   "folder": "edgar/data/1662684",
+   "from": "2026-12-10",
+   "high": 1.3,
+   "id": "0001104659-26-137043",
+   "job": "executive",
+   "low": 1.3,
+   "person": "Yamamoto Jay Koichi",
+   "rank": "insider",
+   "shares": 15000.0,
+   "ticker": "KULR",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 15000 1.3"
+   ],
+   "value": 19500,
+   "when": "2026-12-14T18:01:01-05:00"
+  },
+  {
+   "after": 9302169.0,
+   "folder": "edgar/data/1370755",
+   "from": "2026-12-11",
+   "high": 3.94,
+   "id": "0001510281-26-000541",
+   "job": "large shareholder",
+   "low": 3.94,
+   "person": "Saba Capital Management, L.P.",
+   "rank": "investor",
+   "shares": 2568.0,
+   "ticker": "TCPC",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 2568 3.94"
+   ],
+   "value": 10118,
+   "when": "2026-12-14T18:23:50-05:00"
+  },
+  {
+   "after": 817341.0,
+   "folder": "edgar/data/744825",
+   "from": "2026-12-10",
+   "high": 0.91,
+   "id": "0001437749-26-039755",
+   "job": "chairman",
+   "low": 0.91,
+   "person": "Stachowiak Raymond C",
+   "rank": "boss",
+   "shares": 56782.0,
+   "ticker": "AMS",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-10 15807 0.91",
+    "2026-12-11 40975 0.91"
+   ],
+   "value": 51672,
+   "when": "2026-12-14T18:33:10-05:00"
+  },
+  {
+   "after": 11971999.0,
+   "folder": "edgar/data/887396",
+   "from": "2026-12-08",
+   "high": 3.016,
+   "id": "0001072613-26-000965",
+   "job": "large shareholder",
+   "low": 2.969,
+   "person": "Energy Evolution Master Fund, Ltd.",
+   "rank": "investor",
+   "shares": 13219.0,
+   "ticker": "EP",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-08 247 2.969",
+    "2026-12-09 11214 2.9983",
+    "2026-12-11 1758 3.016"
+   ],
+   "value": 39658,
+   "when": "2026-12-14T18:33:44-05:00"
+  },
+  {
+   "after": 2871610.0,
+   "folder": "edgar/data/1023009",
+   "from": "2026-12-11",
+   "high": 0.793,
+   "id": "0001062993-26-006524",
+   "job": "director",
+   "low": 0.784,
+   "person": "Isaac Paul J",
+   "rank": "insider",
+   "shares": 71753.0,
+   "ticker": "STXS",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 21753 0.793",
+    "2026-12-14 50000 0.784"
+   ],
+   "value": 56450,
+   "when": "2026-12-14T19:38:00-05:00"
+  },
+  {
+   "after": 30495.0,
+   "folder": "edgar/data/1476034",
+   "from": "2026-12-11",
+   "high": 82.1915,
+   "id": "0001720770-26-000004",
+   "job": "director",
+   "low": 82.1915,
+   "person": "Wolf George J Jr",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "MCB",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 2000 82.1915"
+   ],
+   "value": 164383,
+   "when": "2026-12-14T19:45:06-05:00"
+  },
+  {
+   "after": 100000.0,
+   "folder": "edgar/data/1240386",
+   "from": "2026-12-11",
+   "high": 32.4087,
+   "id": "0001628280-26-079062",
+   "job": "director",
+   "low": 31.7579,
+   "person": "PAGLIUCA STEPHEN G",
+   "rank": "insider",
+   "shares": 100000.0,
+   "ticker": "SYM",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 31748 32.4087",
+    "2026-12-11 68252 31.7579"
+   ],
+   "value": 3196452,
+   "when": "2026-12-14T21:23:29-05:00"
+  },
+  {
+   "after": 89593560.0,
+   "folder": "edgar/data/1501343",
+   "from": "2026-12-11",
+   "high": 0.1273,
+   "id": "0001193125-26-496653",
+   "job": "finance chief",
+   "low": 0.1265,
+   "person": "Yang Donghao",
+   "rank": "boss",
+   "shares": 1322300.0,
+   "ticker": "YSG",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 615660 0.1273",
+    "2026-12-14 706640 0.1265"
+   ],
+   "value": 167763,
+   "when": "2026-12-15T06:02:55-05:00"
+  },
+  {
+   "after": 330861.0,
+   "folder": "edgar/data/1842279",
+   "from": "2026-12-11",
+   "high": 0.94,
+   "id": "0001628280-26-079070",
+   "job": "executive",
+   "low": 0.94,
+   "person": "Unger David C",
+   "rank": "insider",
+   "shares": 100000.0,
+   "ticker": "OPAL",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 100000 0.94"
+   ],
+   "value": 94000,
+   "when": "2026-12-15T07:19:46-05:00"
+  },
+  {
+   "after": 963525.0,
+   "folder": "edgar/data/1827111",
+   "from": "2026-12-11",
+   "high": 0.91,
+   "id": "0001628280-26-079074",
+   "job": "director",
+   "low": 0.91,
+   "person": "Comora Mark S",
+   "rank": "insider",
+   "shares": 25000.0,
+   "ticker": "OPAL",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 25000 0.91"
+   ],
+   "value": 22750,
+   "when": "2026-12-15T07:24:46-05:00"
+  },
+  {
+   "after": 333413.0,
+   "folder": "edgar/data/1721836",
+   "from": "2026-12-11",
+   "high": 1.4,
+   "id": "0000912282-26-001667",
+   "job": "director",
+   "low": 1.4,
+   "person": "DiTrolio Joseph",
+   "rank": "insider",
+   "shares": 25000.0,
+   "ticker": "LFMD",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 25000 1.4"
+   ],
+   "value": 35000,
+   "when": "2026-12-15T07:42:12-05:00"
+  },
+  {
+   "after": 83865.0,
+   "folder": "edgar/data/948320",
+   "from": "2026-12-11",
+   "high": 1.46,
+   "id": "0000912282-26-001669",
+   "job": "director",
+   "low": 1.46,
+   "person": "MACRAE CALUM ARCHIBALD",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "LFMD",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 10000 1.46"
+   ],
+   "value": 14600,
+   "when": "2026-12-15T07:44:24-05:00"
+  },
+  {
+   "after": 633039.0,
+   "folder": "edgar/data/1432133",
+   "from": "2026-12-14",
+   "high": 1.1,
+   "id": "0001628280-26-079082",
+   "job": "director",
+   "low": 1.1,
+   "person": "Levandov Richard",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "KLTR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 10000 1.1"
+   ],
+   "value": 11000,
+   "when": "2026-12-15T08:30:17-05:00"
+  },
+  {
+   "after": 38659.0,
+   "folder": "edgar/data/803164",
+   "from": "2026-12-11",
+   "high": 32.2,
+   "id": "0001140361-26-048100",
+   "job": "director",
+   "low": 32.2,
+   "person": "McConnell Gregory A",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "COFS",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1000 32.2"
+   ],
+   "value": 32200,
+   "when": "2026-12-15T08:43:29-05:00"
+  },
+  {
+   "after": 218363.0,
+   "folder": "edgar/data/933972",
+   "from": "2026-12-11",
+   "high": 1.58,
+   "id": "0001654954-26-010547",
+   "job": "director",
+   "low": 1.41,
+   "person": "McKnight Stephen H.",
+   "rank": "insider",
+   "shares": 8250.0,
+   "ticker": "SCWO",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 4750 1.58",
+    "2026-12-14 3500 1.41"
+   ],
+   "value": 12440,
+   "when": "2026-12-15T08:52:44-05:00"
+  },
+  {
+   "after": 31285.852,
+   "folder": "edgar/data/712534",
+   "from": "2026-12-11",
+   "high": 34.525,
+   "id": "0001593260-26-000014",
+   "job": "director",
+   "low": 34.525,
+   "person": "Halderman Howard",
+   "rank": "insider",
+   "shares": 725.0,
+   "ticker": "FRME",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 725 34.525"
+   ],
+   "value": 25031,
+   "when": "2026-12-15T08:56:15-05:00"
+  },
+  {
+   "after": 239686.0,
+   "folder": "edgar/data/1589526",
+   "from": "2026-12-11",
+   "high": 39.5,
+   "id": "0002055903-26-000004",
+   "job": "chief executive",
+   "low": 39.5,
+   "person": "Wyskiel John",
+   "rank": "boss",
+   "shares": 500.0,
+   "ticker": "BLBD",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 500 39.5"
+   ],
+   "value": 19750,
+   "when": "2026-12-15T10:04:30-05:00"
+  },
+  {
+   "after": 8896.0,
+   "folder": "edgar/data/1589526",
+   "from": "2026-12-14",
+   "high": 38.11,
+   "id": "0001626076-26-000007",
+   "job": "director",
+   "low": 38.11,
+   "person": "Penn Kevin S.",
+   "rank": "insider",
+   "shares": 2500.0,
+   "ticker": "BLBD",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 2500 38.11"
+   ],
+   "value": 95275,
+   "when": "2026-12-15T10:05:33-05:00"
+  },
+  {
+   "after": 10582.0,
+   "folder": "edgar/data/796505",
+   "from": "2026-12-14",
+   "high": 26.18,
+   "id": "0000796505-26-000032",
+   "job": "director",
+   "low": 26.18,
+   "person": "Jones Walter Louis JR",
+   "rank": "insider",
+   "shares": 1900.0,
+   "ticker": "CLFD",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 1900 26.18"
+   ],
+   "value": 49742,
+   "when": "2026-12-15T10:15:33-05:00"
+  },
+  {
+   "after": 1400.0,
+   "folder": "edgar/data/915779",
+   "from": "2026-12-14",
+   "high": 14.55,
+   "id": "0001628280-26-079097",
+   "job": "finance chief",
+   "low": 14.55,
+   "person": "Sriram Vandana",
+   "rank": "boss",
+   "shares": 1400.0,
+   "ticker": "DAKT",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 1400 14.55"
+   ],
+   "value": 20370,
+   "when": "2026-12-15T10:24:35-05:00"
+  },
+  {
+   "after": 8864.0,
+   "folder": "edgar/data/915779",
+   "from": "2026-12-14",
+   "high": 14.68,
+   "id": "0001628280-26-079098",
+   "job": "chief executive",
+   "low": 14.605,
+   "person": "Jayaraman Ramesh",
+   "rank": "boss",
+   "shares": 3500.0,
+   "ticker": "DAKT",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 1000 14.605",
+    "2026-12-14 1000 14.68",
+    "2026-12-14 1500 14.61"
+   ],
+   "value": 51200,
+   "when": "2026-12-15T10:25:29-05:00"
+  },
+  {
+   "after": 17440.0,
+   "folder": "edgar/data/7789",
+   "from": "2026-12-11",
+   "high": 26.285,
+   "id": "0000007789-26-000273",
+   "job": "director",
+   "low": 26.285,
+   "person": "Jones-Tyson Rodney",
+   "rank": "insider",
+   "shares": 3500.0,
+   "ticker": "ASB",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 3500 26.285"
+   ],
+   "value": 91998,
+   "when": "2026-12-15T10:44:29-05:00"
+  },
+  {
+   "after": 8460.0,
+   "folder": "edgar/data/2066224",
+   "from": "2026-12-11",
+   "high": 14.22,
+   "id": "0001193125-26-496949",
+   "job": "director",
+   "low": 14.19,
+   "person": "Snow John Ingalls III",
+   "rank": "insider",
+   "shares": 1880.0,
+   "ticker": "WSBK",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 940 14.22",
+    "2026-12-14 940 14.19"
+   ],
+   "value": 26705,
+   "when": "2026-12-15T10:57:44-05:00"
+  },
+  {
+   "after": 6642.2,
+   "folder": "edgar/data/1227500",
+   "from": "2026-12-15",
+   "high": 44.0,
+   "id": "0002133572-26-000005",
+   "job": "director",
+   "low": 43.98,
+   "person": "Schlehuber Lisa Ann",
+   "rank": "insider",
+   "shares": 4550.0,
+   "ticker": "EQBK",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 200 43.98",
+    "2026-12-15 4350 44"
+   ],
+   "value": 200196,
+   "when": "2026-12-15T11:00:10-05:00"
+  },
+  {
+   "after": 4444873.0,
+   "folder": "edgar/data/1691421",
+   "from": "2026-12-14",
+   "high": 36.08,
+   "id": "0001803365-26-000011",
+   "job": "president",
+   "low": 36.08,
+   "person": "Wininger Shai",
+   "rank": "boss",
+   "shares": 28000.0,
+   "ticker": "LMND",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 28000 36.08"
+   ],
+   "value": 1010240,
+   "when": "2026-12-15T11:22:37-05:00"
+  },
+  {
+   "after": 64963.0,
+   "folder": "edgar/data/2141866",
+   "from": "2026-12-11",
+   "high": 26.75,
+   "id": "0002141866-26-000012",
+   "job": "finance chief",
+   "low": 26.75,
+   "person": "Roeder Clinton William",
+   "rank": "boss",
+   "shares": 3578.0,
+   "ticker": "TISI",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 3578 26.75"
+   ],
+   "value": 95712,
+   "when": "2026-12-15T11:34:56-05:00"
+  },
+  {
+   "after": 257972.0,
+   "folder": "edgar/data/1653242",
+   "from": "2026-12-14",
+   "high": 51.0,
+   "id": "0001653242-26-000189",
+   "job": "director",
+   "low": 51.0,
+   "person": "Lynch Mark T",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "NTB",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 2000 51"
+   ],
+   "value": 102000,
+   "when": "2026-12-15T12:22:57-05:00"
+  },
+  {
+   "after": 186991.0,
+   "folder": "edgar/data/1788993",
+   "from": "2026-12-11",
+   "high": 32.14,
+   "id": "0001140361-26-048128",
+   "job": "director",
+   "low": 32.12,
+   "person": "Burrough Eric E",
+   "rank": "insider",
+   "shares": 5000.0,
+   "ticker": "COFS",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 2315 32.12",
+    "2026-12-14 2685 32.14"
+   ],
+   "value": 160654,
+   "when": "2026-12-15T12:24:06-05:00"
+  },
+  {
+   "after": 1025779.0,
+   "folder": "edgar/data/1986694",
+   "from": "2026-12-08",
+   "high": 4.85,
+   "id": "0001493152-26-056804",
+   "job": "chief executive",
+   "low": 4.3,
+   "person": "LOO SEE YUEN",
+   "rank": "boss",
+   "shares": 33545.0,
+   "ticker": "BBCI",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-08 8000 4.3",
+    "2026-12-09 7367 4.85",
+    "2026-12-11 7000 4.73",
+    "2026-12-14 11178 4.55"
+   ],
+   "value": 154100,
+   "when": "2026-12-15T12:26:34-05:00"
+  },
+  {
+   "after": 20000.0,
+   "folder": "edgar/data/1711947",
+   "from": "2026-12-14",
+   "high": 0.85,
+   "id": "0001493152-26-056820",
+   "job": "director",
+   "low": 0.69,
+   "person": "Atzmon Gil",
+   "rank": "insider",
+   "shares": 20000.0,
+   "ticker": "COPR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 10000 0.69",
+    "2026-12-14 10000 0.85"
+   ],
+   "value": 15400,
+   "when": "2026-12-15T13:33:02-05:00"
+  },
+  {
+   "after": 9258.0,
+   "folder": "edgar/data/1762252",
+   "from": "2026-12-11",
+   "high": 22.52,
+   "id": "0001654954-26-010558",
+   "job": "director",
+   "low": 22.52,
+   "person": "Bruner James Russell",
+   "rank": "insider",
+   "shares": 1100.0,
+   "ticker": "SMID",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1100 22.52"
+   ],
+   "value": 24772,
+   "when": "2026-12-15T13:33:06-05:00"
+  },
+  {
+   "after": 920000.0,
+   "folder": "edgar/data/1841761",
+   "from": "2026-12-14",
+   "high": 0.3995,
+   "id": "0001841761-26-000137",
+   "job": "director",
+   "low": 0.3941,
+   "person": "Karp Jason H.",
+   "rank": "insider",
+   "shares": 125000.0,
+   "ticker": "GROV",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 25000 0.3941",
+    "2026-12-14 25000 0.3989",
+    "2026-12-14 25000 0.399",
+    "2026-12-14 50000 0.3995"
+   ],
+   "value": 49775,
+   "when": "2026-12-15T15:11:51-05:00"
+  },
+  {
+   "after": 3012290.0,
+   "folder": "edgar/data/1660879",
+   "from": "2026-12-14",
+   "high": 3.146,
+   "id": "0001437749-26-039856",
+   "job": "executive",
+   "low": 3.146,
+   "person": "Conlin Matthew",
+   "rank": "insider",
+   "shares": 3333.0,
+   "ticker": "FLNT",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 3333 3.146"
+   ],
+   "value": 10486,
+   "when": "2026-12-15T15:34:55-05:00"
+  },
+  {
+   "after": 1376163.0,
+   "folder": "edgar/data/1582409",
+   "from": "2026-12-15",
+   "high": 7.3396,
+   "id": "0001193125-26-497439",
+   "job": "chief executive",
+   "low": 7.3396,
+   "person": "Justh Mark B",
+   "rank": "boss",
+   "shares": 17000.0,
+   "ticker": "AOMC",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 17000 7.3396"
+   ],
+   "value": 124773,
+   "when": "2026-12-15T15:55:47-05:00"
+  },
+  {
+   "after": 486085.0,
+   "folder": "edgar/data/1844069",
+   "from": "2026-12-14",
+   "high": 0.81,
+   "id": "0001493152-26-056841",
+   "job": "director",
+   "low": 0.81,
+   "person": "Carlson Steven J.",
+   "rank": "insider",
+   "shares": 23000.0,
+   "ticker": "RDZN",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 23000 0.81"
+   ],
+   "value": 18630,
+   "when": "2026-12-15T16:00:09-05:00"
+  },
+  {
+   "after": 10000.0,
+   "folder": "edgar/data/2155582",
+   "from": "2026-12-15",
+   "high": 14.0,
+   "id": "0001185185-26-006051",
+   "job": "director",
+   "low": 14.0,
+   "person": "Toombs Kenneth John",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "VOGX",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 14"
+   ],
+   "value": 140000,
+   "when": "2026-12-15T16:00:19-05:00"
+  },
+  {
+   "after": 46982314.0,
+   "folder": "edgar/data/1507678",
+   "from": "2026-12-11",
+   "high": 1.18,
+   "id": "0001193125-26-497465",
+   "job": "director",
+   "low": 1.18,
+   "person": "Legorreta Pablo G.",
+   "rank": "insider",
+   "shares": 24364405.0,
+   "ticker": "PROK",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 2.43644e+07 1.18"
+   ],
+   "value": 28749998,
+   "when": "2026-12-15T16:05:06-05:00"
+  },
+  {
+   "after": 1250.0,
+   "folder": "edgar/data/2140696",
+   "from": "2026-12-15",
+   "high": 13.37,
+   "id": "0002140696-26-000006",
+   "job": "director",
+   "low": 13.37,
+   "person": "Hood Rodney E.",
+   "rank": "insider",
+   "shares": 1250.0,
+   "ticker": "NPB",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 1250 13.37"
+   ],
+   "value": 16712,
+   "when": "2026-12-15T16:05:13-05:00"
+  },
+  {
+   "after": 382940.0,
+   "folder": "edgar/data/1405703",
+   "from": "2026-12-11",
+   "high": 49.91,
+   "id": "0001628280-26-079293",
+   "job": "director",
+   "low": 49.91,
+   "person": "Sepulveda Carlos M",
+   "rank": "insider",
+   "shares": 30000.0,
+   "ticker": "TFIN",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 30000 49.91"
+   ],
+   "value": 1497300,
+   "when": "2026-12-15T16:08:23-05:00"
+  },
+  {
+   "after": 3279.0,
+   "folder": "edgar/data/1829802",
+   "from": "2026-12-11",
+   "high": 6.87,
+   "id": "0001843508-26-000004",
+   "job": "director",
+   "low": 6.87,
+   "person": "Holmen Bob",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "FTH",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 2000 6.87"
+   ],
+   "value": 13740,
+   "when": "2026-12-15T16:10:06-05:00"
+  },
+  {
+   "after": 6700796.0,
+   "folder": "edgar/data/2112540",
+   "from": "2026-12-14",
+   "high": 2.63,
+   "id": "0001104659-26-137337",
+   "job": "director",
+   "low": 2.63,
+   "person": "Feidakis Georgios",
+   "rank": "insider",
+   "shares": 32163.0,
+   "ticker": "GLBS",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 32163 2.63"
+   ],
+   "value": 84589,
+   "when": "2026-12-15T16:15:15-05:00"
+  },
+  {
+   "after": 271093.0,
+   "folder": "edgar/data/1331626",
+   "from": "2026-12-14",
+   "high": 61.78,
+   "id": "0001628280-26-079299",
+   "job": "executive",
+   "low": 61.78,
+   "person": "GIBBONS DALE",
+   "rank": "insider",
+   "shares": 4000.0,
+   "ticker": "WAL",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 4000 61.78"
+   ],
+   "value": 247120,
+   "when": "2026-12-15T16:15:19-05:00"
+  },
+  {
+   "after": 10000.0,
+   "folder": "edgar/data/1062154",
+   "from": "2026-12-14",
+   "high": 3.5,
+   "id": "0001437749-26-039885",
+   "job": "director",
+   "low": 3.45,
+   "person": "BLUM PETER H",
+   "rank": "insider",
+   "shares": 10953.0,
+   "ticker": "MIND",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 10000 3.5",
+    "2026-12-14 953 3.45"
+   ],
+   "value": 38288,
+   "when": "2026-12-15T16:15:35-05:00"
+  },
+  {
+   "after": 31632.0,
+   "folder": "edgar/data/1306830",
+   "from": "2026-12-14",
+   "high": 41.545,
+   "id": "0001800013-26-000005",
+   "job": "executive",
+   "low": 41.545,
+   "person": "Murray Mark Christopher",
+   "rank": "insider",
+   "shares": 1200.0,
+   "ticker": "CE",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 1200 41.545"
+   ],
+   "value": 49854,
+   "when": "2026-12-15T16:15:46-05:00"
+  },
+  {
+   "after": 4386927.0,
+   "folder": "edgar/data/1571355",
+   "from": "2026-12-11",
+   "high": 67.3053,
+   "id": "0001104659-26-137350",
+   "job": "director",
+   "low": 67.3053,
+   "person": "Malka Meyer",
+   "rank": "insider",
+   "shares": 222000.0,
+   "ticker": "HOOD",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 222000 67.3053"
+   ],
+   "value": 14941777,
+   "when": "2026-12-15T16:23:39-05:00"
+  },
+  {
+   "after": 3150559.0,
+   "folder": "edgar/data/1460329",
+   "from": "2026-12-11",
+   "high": 3.15,
+   "id": "0001193125-26-497574",
+   "job": "director",
+   "low": 2.97,
+   "person": "GEYGAN JAMES",
+   "rank": "insider",
+   "shares": 12791.0,
+   "ticker": "FLNT",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 3605 2.97",
+    "2026-12-14 9186 3.15"
+   ],
+   "value": 39643,
+   "when": "2026-12-15T16:30:04-05:00"
+  },
+  {
+   "after": 3242226.0,
+   "folder": "edgar/data/1460329",
+   "from": "2026-12-11",
+   "high": 3.15,
+   "id": "0001193125-26-497575",
+   "job": "large shareholder",
+   "low": 2.97,
+   "person": "GLOBAL VALUE INVESTMENT CORP.",
+   "rank": "insider",
+   "shares": 12791.0,
+   "ticker": "FLNT",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 3605 2.97",
+    "2026-12-14 9186 3.15"
+   ],
+   "value": 39643,
+   "when": "2026-12-15T16:30:06-05:00"
+  },
+  {
+   "after": 20224.0,
+   "folder": "edgar/data/2097855",
+   "from": "2026-12-14",
+   "high": 17.41,
+   "id": "0001104659-26-137369",
+   "job": "chief executive",
+   "low": 17.41,
+   "person": "Healy Walter F",
+   "rank": "boss",
+   "shares": 2855.0,
+   "ticker": "HYNE",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 2855 17.41"
+   ],
+   "value": 49706,
+   "when": "2026-12-15T16:30:49-05:00"
+  },
+  {
+   "after": 689927.0,
+   "folder": "edgar/data/1877939",
+   "from": "2026-12-14",
+   "high": 0.3884,
+   "id": "0001877939-26-000106",
+   "job": "executive",
+   "low": 0.3884,
+   "person": "Merriman Andrew",
+   "rank": "insider",
+   "shares": 50000.0,
+   "ticker": "CTM",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 50000 0.3884"
+   ],
+   "value": 19420,
+   "when": "2026-12-15T16:33:33-05:00"
+  },
+  {
+   "after": 73173.0,
+   "folder": "edgar/data/1981193",
+   "from": "2026-12-14",
+   "high": 43.2,
+   "id": "0001981193-26-000009",
+   "job": "director",
+   "low": 42.65,
+   "person": "Appel Shelley F",
+   "rank": "insider",
+   "shares": 1021.0,
+   "ticker": "MTDR",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 88 43.2",
+    "2026-12-14 883 43",
+    "2026-12-15 50 42.65"
+   ],
+   "value": 43903,
+   "when": "2026-12-15T16:37:12-05:00"
+  },
+  {
+   "after": 47201.88,
+   "folder": "edgar/data/711669",
+   "from": "2026-12-14",
+   "high": 17.4,
+   "id": "0002051327-26-000026",
+   "job": "executive",
+   "low": 17.1,
+   "person": "Canup Edward G",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "CBAN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 500 17.4",
+    "2026-12-15 500 17.1"
+   ],
+   "value": 17250,
+   "when": "2026-12-15T16:42:51-05:00"
+  },
+  {
+   "after": 22385.0,
+   "folder": "edgar/data/1485478",
+   "from": "2026-12-11",
+   "high": 8.76,
+   "id": "0001485478-26-000004",
+   "job": "director",
+   "low": 8.76,
+   "person": "Blake Lynn Larson",
+   "rank": "insider",
+   "shares": 2250.0,
+   "ticker": "MAMA",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 2250 8.76"
+   ],
+   "value": 19710,
+   "when": "2026-12-15T16:43:12-05:00"
+  },
+  {
+   "after": 1000.0,
+   "folder": "edgar/data/882508",
+   "from": "2026-12-14",
+   "high": 11.025,
+   "id": "0001254117-26-000004",
+   "job": "finance chief",
+   "low": 11.025,
+   "person": "SULLIVAN JAMES",
+   "rank": "boss",
+   "shares": 1000.0,
+   "ticker": "QUIK",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 1000 11.025"
+   ],
+   "value": 11025,
+   "when": "2026-12-15T16:50:24-05:00"
+  },
+  {
+   "after": 5463.0,
+   "folder": "edgar/data/1190775",
+   "from": "2026-12-11",
+   "high": 696.25,
+   "id": "0001628280-26-079346",
+   "job": "director",
+   "low": 690.56,
+   "person": "ANGEL STEPHEN F",
+   "rank": "insider",
+   "shares": 1500.0,
+   "ticker": "GEV",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1008 696.25",
+    "2026-12-11 412 694.25",
+    "2026-12-11 80 690.56"
+   ],
+   "value": 1043096,
+   "when": "2026-12-15T16:50:40-05:00"
+  },
+  {
+   "after": 109473.0,
+   "folder": "edgar/data/1835385",
+   "from": "2026-12-11",
+   "high": 14.8843,
+   "id": "0001437749-26-039931",
+   "job": "chief executive",
+   "low": 14.675,
+   "person": "Zillges Nicholas W",
+   "rank": "boss",
+   "shares": 2377.0,
+   "ticker": "MBBC",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1777 14.8843",
+    "2026-12-11 600 14.675"
+   ],
+   "value": 35254,
+   "when": "2026-12-15T16:56:59-05:00"
+  },
+  {
+   "after": 762093.0,
+   "folder": "edgar/data/1282224",
+   "from": "2026-12-15",
+   "high": 0.837,
+   "id": "0001079973-26-001624",
+   "job": "chief executive",
+   "low": 0.837,
+   "person": "O'Dowd William IV",
+   "rank": "boss",
+   "shares": 29762.0,
+   "ticker": "DLPN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 29762 0.837"
+   ],
+   "value": 24911,
+   "when": "2026-12-15T16:58:35-05:00"
+  },
+  {
+   "after": 94000.0,
+   "folder": "edgar/data/1734713",
+   "from": "2026-12-15",
+   "high": 9.2,
+   "id": "0001193125-26-497674",
+   "job": "director",
+   "low": 9.19,
+   "person": "Cornog William L",
+   "rank": "insider",
+   "shares": 9000.0,
+   "ticker": "BV",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 3000 9.2",
+    "2026-12-15 6000 9.19"
+   ],
+   "value": 82740,
+   "when": "2026-12-15T17:00:03-05:00"
+  },
+  {
+   "after": 172956.0,
+   "folder": "edgar/data/1598784",
+   "from": "2026-12-11",
+   "high": 8.86,
+   "id": "0001104659-26-137398",
+   "job": "director",
+   "low": 8.65,
+   "person": "Durst Douglas",
+   "rank": "insider",
+   "shares": 100000.0,
+   "ticker": "LADR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 10000 8.65",
+    "2026-12-14 90000 8.86"
+   ],
+   "value": 883900,
+   "when": "2026-12-15T17:00:17-05:00"
+  },
+  {
+   "after": 196682.0,
+   "folder": "edgar/data/1134115",
+   "from": "2026-12-11",
+   "high": 1.25,
+   "id": "0001123292-26-001690",
+   "job": "chief executive",
+   "low": 1.25,
+   "person": "Wiens David Victor",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "THM",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 10000 1.25"
+   ],
+   "value": 12500,
+   "when": "2026-12-15T17:18:58-05:00"
+  },
+  {
+   "after": 19528.0,
+   "folder": "edgar/data/2030954",
+   "from": "2026-12-15",
+   "high": 1.06,
+   "id": "0001493152-26-056894",
+   "job": "chief executive",
+   "low": 1.03,
+   "person": "Torres Virgilio Davincy",
+   "rank": "boss",
+   "shares": 19528.0,
+   "ticker": "XHLD",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 17500 1.06",
+    "2026-12-15 2028 1.03"
+   ],
+   "value": 20639,
+   "when": "2026-12-15T17:19:51-05:00"
+  },
+  {
+   "after": 829220.0,
+   "folder": "edgar/data/1433607",
+   "from": "2026-12-11",
+   "high": 0.4742,
+   "id": "0001493152-26-056898",
+   "job": "director",
+   "low": 0.4307,
+   "person": "Stuka Paul",
+   "rank": "insider",
+   "shares": 131349.0,
+   "ticker": "NSPR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 69590 0.4742",
+    "2026-12-14 61759 0.4307"
+   ],
+   "value": 59599,
+   "when": "2026-12-15T17:24:01-05:00"
+  },
+  {
+   "after": 6899.0,
+   "folder": "edgar/data/2141858",
+   "from": "2026-12-14",
+   "high": 6.015,
+   "id": "0001628280-26-079374",
+   "job": "finance chief",
+   "low": 6.015,
+   "person": "Farag Andrew",
+   "rank": "boss",
+   "shares": 6899.0,
+   "ticker": "LOVE",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 6899 6.015"
+   ],
+   "value": 41497,
+   "when": "2026-12-15T17:28:30-05:00"
+  },
+  {
+   "after": 207344.0,
+   "folder": "edgar/data/1701758",
+   "from": "2026-12-15",
+   "high": 5.98,
+   "id": "0001628280-26-079376",
+   "job": "chief executive",
+   "low": 5.98,
+   "person": "Nelson Shawn David",
+   "rank": "boss",
+   "shares": 1700.0,
+   "ticker": "LOVE",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 1700 5.98"
+   ],
+   "value": 10166,
+   "when": "2026-12-15T17:29:09-05:00"
+  },
+  {
+   "after": 313175.0,
+   "folder": "edgar/data/948320",
+   "from": "2026-12-11",
+   "high": 1.48,
+   "id": "0000912282-26-001674",
+   "job": "director",
+   "low": 1.48,
+   "person": "Simon Roberto",
+   "rank": "insider",
+   "shares": 25000.0,
+   "ticker": "LFMD",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 25000 1.48"
+   ],
+   "value": 37000,
+   "when": "2026-12-15T17:50:35-05:00"
+  },
+  {
+   "after": 658647.0,
+   "folder": "edgar/data/1376669",
+   "from": "2026-12-14",
+   "high": 0.3419,
+   "id": "0001213900-26-129807",
+   "job": "finance chief",
+   "low": 0.3419,
+   "person": "ROESCHLEIN BILL",
+   "rank": "boss",
+   "shares": 100000.0,
+   "ticker": "TYGO",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 100000 0.3419"
+   ],
+   "value": 34190,
+   "when": "2026-12-15T17:51:35-05:00"
+  },
+  {
+   "after": 96353.0,
+   "folder": "edgar/data/1744764",
+   "from": "2026-12-14",
+   "high": 10.06,
+   "id": "0001628280-26-079386",
+   "job": "finance chief",
+   "low": 10.06,
+   "person": "Cougle Melissa",
+   "rank": "boss",
+   "shares": 9852.0,
+   "ticker": "RNGR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 9852 10.06"
+   ],
+   "value": 99111,
+   "when": "2026-12-15T18:03:20-05:00"
+  },
+  {
+   "after": 8856.0,
+   "folder": "edgar/data/1686759",
+   "from": "2026-12-11",
+   "high": 23.0,
+   "id": "0001654954-26-010566",
+   "job": "director",
+   "low": 23.0,
+   "person": "Gerhardt Richard",
+   "rank": "insider",
+   "shares": 500.0,
+   "ticker": "SMID",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 500 23"
+   ],
+   "value": 11500,
+   "when": "2026-12-15T18:03:49-05:00"
+  },
+  {
+   "after": 506085.0,
+   "folder": "edgar/data/1844069",
+   "from": "2026-12-15",
+   "high": 0.81,
+   "id": "0001493152-26-056911",
+   "job": "director",
+   "low": 0.81,
+   "person": "Carlson Steven J.",
+   "rank": "insider",
+   "shares": 20000.0,
+   "ticker": "RDZN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 20000 0.81"
+   ],
+   "value": 16200,
+   "when": "2026-12-15T18:08:15-05:00"
+  },
+  {
+   "after": 87907.0,
+   "folder": "edgar/data/351998",
+   "from": "2026-12-11",
+   "high": 2.7201,
+   "id": "0000351998-26-000022",
+   "job": "president",
+   "low": 2.7201,
+   "person": "Wentworth William O.",
+   "rank": "boss",
+   "shares": 18115.0,
+   "ticker": "DAIO",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 18115 2.7201"
+   ],
+   "value": 49275,
+   "when": "2026-12-15T18:08:44-05:00"
+  },
+  {
+   "after": 457696.0,
+   "folder": "edgar/data/1063730",
+   "from": "2026-12-15",
+   "high": 21.4,
+   "id": "0001628280-26-079388",
+   "job": "director",
+   "low": 21.4,
+   "person": "BARTLEIN ROBERT",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "CWBC",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 1000 21.4"
+   ],
+   "value": 21400,
+   "when": "2026-12-15T18:13:28-05:00"
+  },
+  {
+   "after": 3295752.0,
+   "folder": "edgar/data/1290900",
+   "from": "2026-12-11",
+   "high": 2.47,
+   "id": "0000921895-26-003341",
+   "job": "director",
+   "low": 2.47,
+   "person": "Levy Ari B.",
+   "rank": "insider",
+   "shares": 30000.0,
+   "ticker": "CVGI",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 30000 2.47"
+   ],
+   "value": 74100,
+   "when": "2026-12-15T18:17:53-05:00"
+  },
+  {
+   "after": 32455.03,
+   "folder": "edgar/data/1899348",
+   "from": "2026-12-11",
+   "high": 16.26,
+   "id": "0001193125-26-497926",
+   "job": "director",
+   "low": 16.24,
+   "person": "Lockridge Irma",
+   "rank": "insider",
+   "shares": 6153.03,
+   "ticker": "TRIN",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-11 4181.03 16.24",
+    "2026-12-14 1972 16.26"
+   ],
+   "value": 99965,
+   "when": "2026-12-15T18:30:03-05:00"
+  },
+  {
+   "after": 47176.94,
+   "folder": "edgar/data/1796067",
+   "from": "2026-12-11",
+   "high": 16.63,
+   "id": "0001193125-26-497927",
+   "job": "director",
+   "low": 16.63,
+   "person": "Estes Ronald E.",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "TRIN",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 1000 16.63"
+   ],
+   "value": 16630,
+   "when": "2026-12-15T18:30:04-05:00"
+  },
+  {
+   "after": 18979.2053,
+   "folder": "edgar/data/1436425",
+   "from": "2026-12-15",
+   "high": 54.06,
+   "id": "0001436425-26-000082",
+   "job": "director",
+   "low": 54.06,
+   "person": "RADER CHRIS P",
+   "rank": "insider",
+   "shares": 500.0,
+   "ticker": "HBCP",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 500 54.06"
+   ],
+   "value": 27030,
+   "when": "2026-12-15T18:36:12-05:00"
+  },
+  {
+   "after": 82317299.0,
+   "folder": "edgar/data/1273693",
+   "from": "2026-12-11",
+   "high": 1.18,
+   "id": "0001140361-26-048197",
+   "job": "large shareholder",
+   "low": 1.18,
+   "person": "Control Empresarial de Capitales S.A. de C.V.",
+   "rank": "investor",
+   "shares": 8474576.0,
+   "ticker": "PROK",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 8.47458e+06 1.18"
+   ],
+   "value": 10000000,
+   "when": "2026-12-15T18:39:17-05:00"
+  },
+  {
+   "after": 63867.0,
+   "folder": "edgar/data/1711622",
+   "from": "2026-12-14",
+   "high": 24.0,
+   "id": "0001104659-26-137453",
+   "job": "director",
+   "low": 21.24,
+   "person": "Cohen David Seth",
+   "rank": "insider",
+   "shares": 8086.0,
+   "ticker": "PRPO",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 120 22.5",
+    "2026-12-14 2500 21.24",
+    "2026-12-14 2500 21.54",
+    "2026-12-15 2500 23.51",
+    "2026-12-15 466 24"
+   ],
+   "value": 179609,
+   "when": "2026-12-15T18:41:56-05:00"
+  },
+  {
+   "after": 20430.0,
+   "folder": "edgar/data/1446381",
+   "from": "2026-12-15",
+   "high": 54.0258,
+   "id": "0001436425-26-000084",
+   "job": "president",
+   "low": 54.0258,
+   "person": "GUIDRY DARREN E.",
+   "rank": "boss",
+   "shares": 500.0,
+   "ticker": "HBCP",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 500 54.0258"
+   ],
+   "value": 27013,
+   "when": "2026-12-15T18:46:31-05:00"
+  },
+  {
+   "after": 9805.0,
+   "folder": "edgar/data/1942815",
+   "from": "2026-12-11",
+   "high": 5.0987,
+   "id": "0001104659-26-137460",
+   "job": "director",
+   "low": 5.0987,
+   "person": "Falu Ricardo Manuel",
+   "rank": "insider",
+   "shares": 9805.0,
+   "ticker": "FLNC",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 9805 5.0987"
+   ],
+   "value": 49993,
+   "when": "2026-12-15T19:00:10-05:00"
+  },
+  {
+   "after": 4831323.0,
+   "folder": "edgar/data/1273871",
+   "from": "2026-12-14",
+   "high": 6.826,
+   "id": "0001104659-26-137462",
+   "job": "director",
+   "low": 6.647,
+   "person": "PORTNOY ADAM D.",
+   "rank": "insider",
+   "shares": 75000.0,
+   "ticker": "SEVN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 34976 6.826",
+    "2026-12-15 40024 6.647"
+   ],
+   "value": 504786,
+   "when": "2026-12-15T19:10:21-05:00"
+  },
+  {
+   "after": 895672.0,
+   "folder": "edgar/data/1717307",
+   "from": "2026-12-11",
+   "high": 6.172,
+   "id": "0001104659-26-137464",
+   "job": "director",
+   "low": 5.518,
+   "person": "PORTNOY ADAM D.",
+   "rank": "insider",
+   "shares": 150000.0,
+   "ticker": "ILPT",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-11 28044 5.518",
+    "2026-12-14 94217 5.955",
+    "2026-12-15 27739 6.172"
+   ],
+   "value": 887014,
+   "when": "2026-12-15T19:17:23-05:00"
+  },
+  {
+   "after": 80449994.0,
+   "folder": "edgar/data/910073",
+   "from": "2026-12-11",
+   "high": 9.2103,
+   "id": "0000950142-26-003295",
+   "job": "director",
+   "low": 9.1523,
+   "person": "Liberty 77 Capital L.P.",
+   "rank": "insider",
+   "shares": 5450000.0,
+   "ticker": "FLG",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-11 1e+06 9.1523",
+    "2026-12-14 1e+06 9.1541",
+    "2026-12-15 3.45e+06 9.2103"
+   ],
+   "value": 50081935,
+   "when": "2026-12-15T19:18:28-05:00"
+  },
+  {
+   "after": 774528.0,
+   "folder": "edgar/data/1887311",
+   "from": "2026-12-11",
+   "high": 8.4,
+   "id": "0001772921-26-000088",
+   "job": "chairman",
+   "low": 8.4,
+   "person": "Singleton Philip Austin Jr.",
+   "rank": "boss",
+   "shares": 24595.0,
+   "ticker": "ONEW",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 24595 8.4"
+   ],
+   "value": 206598,
+   "when": "2026-12-15T20:29:58-05:00"
+  },
+  {
+   "after": 168768.0,
+   "folder": "edgar/data/1290900",
+   "from": "2026-12-14",
+   "high": 2.45,
+   "id": "0001628280-26-079425",
+   "job": "director",
+   "low": 2.45,
+   "person": "Niew Jeffrey",
+   "rank": "insider",
+   "shares": 20000.0,
+   "ticker": "CVGI",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 20000 2.45"
+   ],
+   "value": 49000,
+   "when": "2026-12-15T20:42:34-05:00"
+  },
+  {
+   "after": 20000.0,
+   "folder": "edgar/data/1861657",
+   "from": "2026-12-14",
+   "high": 1.1983,
+   "id": "0001493152-26-056932",
+   "job": "executive",
+   "low": 1.1983,
+   "person": "Radkowski Angela Dominy",
+   "rank": "insider",
+   "shares": 20000.0,
+   "ticker": "CNTN",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 20000 1.1983"
+   ],
+   "value": 23966,
+   "when": "2026-12-15T21:15:02-05:00"
+  },
+  {
+   "after": 382760.865,
+   "folder": "edgar/data/1861657",
+   "from": "2026-12-11",
+   "high": 1.241,
+   "id": "0001493152-26-056933",
+   "job": "chief executive and chairman",
+   "low": 1.15,
+   "person": "Wendland Mark Paul",
+   "rank": "boss",
+   "shares": 74805.985,
+   "ticker": "CNTN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-11 41437 1.15",
+    "2026-12-14 10000 1.175",
+    "2026-12-15 23369 1.241"
+   ],
+   "value": 88403,
+   "when": "2026-12-15T21:15:03-05:00"
+  },
+  {
+   "after": 991806.0,
+   "folder": "edgar/data/1827111",
+   "from": "2026-12-14",
+   "high": 0.69,
+   "id": "0001628280-26-079454",
+   "job": "director",
+   "low": 0.69,
+   "person": "Comora Mark S",
+   "rank": "insider",
+   "shares": 28281.0,
+   "ticker": "OPAL",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 28281 0.69"
+   ],
+   "value": 19514,
+   "when": "2026-12-16T07:13:26-05:00"
+  },
+  {
+   "after": 450000.0,
+   "folder": "edgar/data/1619762",
+   "from": "2026-12-15",
+   "high": 8.764,
+   "id": "0001619762-26-000087",
+   "job": "director",
+   "low": 8.764,
+   "person": "Drago Enrico",
+   "rank": "insider",
+   "shares": 450000.0,
+   "ticker": "BRSL",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 450000 8.764"
+   ],
+   "value": 3943800,
+   "when": "2026-12-16T07:16:51-05:00"
+  },
+  {
+   "after": 503532.0,
+   "folder": "edgar/data/1540655",
+   "from": "2026-12-14",
+   "high": 42.59,
+   "id": "0001540655-26-000047",
+   "job": "chief executive and chairman",
+   "low": 42.0,
+   "person": "Foran Joseph Wm",
+   "rank": "boss",
+   "shares": 4500.0,
+   "ticker": "MTDR",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 2500 42.59",
+    "2026-12-15 2000 42"
+   ],
+   "value": 190475,
+   "when": "2026-12-16T07:33:09-05:00"
+  },
+  {
+   "after": 46231.0,
+   "folder": "edgar/data/1786877",
+   "from": "2026-12-14",
+   "high": 42.93,
+   "id": "0001786877-26-000009",
+   "job": "director",
+   "low": 42.93,
+   "person": "Ehrman Monika U",
+   "rank": "insider",
+   "shares": 425.0,
+   "ticker": "MTDR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 425 42.93"
+   ],
+   "value": 18245,
+   "when": "2026-12-16T07:33:52-05:00"
+  },
+  {
+   "after": 43863232.0,
+   "folder": "edgar/data/1266806",
+   "from": "2026-12-14",
+   "high": 1.43,
+   "id": "0001753926-26-002433",
+   "job": "director",
+   "low": 1.43,
+   "person": "Williams Gregg",
+   "rank": "insider",
+   "shares": 246729.0,
+   "ticker": "VANI",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 38412 1.43",
+    "2026-12-15 208317 1.43"
+   ],
+   "value": 352822,
+   "when": "2026-12-16T08:00:14-05:00"
+  },
+  {
+   "after": 334541.613,
+   "folder": "edgar/data/764065",
+   "from": "2026-12-15",
+   "high": 10.2175,
+   "id": "0000764065-26-000127",
+   "job": "finance chief",
+   "low": 10.2175,
+   "person": "Goncalves Celso L Jr",
+   "rank": "boss",
+   "shares": 50000.0,
+   "ticker": "CLF",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 50000 10.2175"
+   ],
+   "value": 510875,
+   "when": "2026-12-16T09:17:46-05:00"
+  },
+  {
+   "after": 222848.0,
+   "folder": "edgar/data/1937891",
+   "from": "2026-12-10",
+   "high": 1.08,
+   "id": "0001094891-26-000344",
+   "job": "chief executive",
+   "low": 1.07,
+   "person": "Da Shengwei (Sean)",
+   "rank": "boss",
+   "shares": 19598.0,
+   "ticker": "AMCI",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-10 5000 1.07",
+    "2026-12-10 9598 1.08"
+   ],
+   "value": 21066,
+   "when": "2026-12-16T09:18:43-05:00"
+  },
+  {
+   "after": 79513.0,
+   "folder": "edgar/data/1731388",
+   "from": "2026-12-14",
+   "high": 35.12,
+   "id": "0002127484-26-000028",
+   "job": "director",
+   "low": 35.12,
+   "person": "Pittas Aristeidis P",
+   "rank": "insider",
+   "shares": 900.0,
+   "ticker": "EDRY",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 450 35.12"
+   ],
+   "value": 31608,
+   "when": "2026-12-16T09:48:48-05:00"
+  },
+  {
+   "after": 200000.0,
+   "folder": "edgar/data/1845216",
+   "from": "2026-12-15",
+   "high": 0.83,
+   "id": "0001845216-26-000012",
+   "job": "director",
+   "low": 0.83,
+   "person": "Edmonds Franklin S. Jr.",
+   "rank": "insider",
+   "shares": 200000.0,
+   "ticker": "KLXE",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 200000 0.83"
+   ],
+   "value": 166000,
+   "when": "2026-12-16T10:39:47-05:00"
+  },
+  {
+   "after": 20571.0,
+   "folder": "edgar/data/1661721",
+   "from": "2026-12-14",
+   "high": 25.91,
+   "id": "0001193125-26-498888",
+   "job": "director",
+   "low": 25.91,
+   "person": "Ludwig Helmuth",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "MYE",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 2000 25.91"
+   ],
+   "value": 51820,
+   "when": "2026-12-16T11:01:18-05:00"
+  },
+  {
+   "after": 7898.0,
+   "folder": "edgar/data/1438327",
+   "from": "2026-12-15",
+   "high": 149.185,
+   "id": "0001438327-26-000005",
+   "job": "president",
+   "low": 149.185,
+   "person": "Hosseinion Warren",
+   "rank": "boss",
+   "shares": 133.0,
+   "ticker": "NUTX",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 133 149.185"
+   ],
+   "value": 19842,
+   "when": "2026-12-16T11:23:48-05:00"
+  },
+  {
+   "after": 2550721.0,
+   "folder": "edgar/data/948320",
+   "from": "2026-12-15",
+   "high": 1.5136,
+   "id": "0000912282-26-001676",
+   "job": "chief executive and chairman",
+   "low": 1.5136,
+   "person": "Schreiber Justin",
+   "rank": "boss",
+   "shares": 75000.0,
+   "ticker": "LFMD",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 75000 1.5136"
+   ],
+   "value": 113520,
+   "when": "2026-12-16T13:53:57-05:00"
+  },
+  {
+   "after": 5000.0,
+   "folder": "edgar/data/1922066",
+   "from": "2026-12-16",
+   "high": 16.56,
+   "id": "0001437749-26-040019",
+   "job": "director",
+   "low": 16.56,
+   "person": "ALONSO MARIA C.",
+   "rank": "insider",
+   "shares": 843.0,
+   "ticker": "USCB",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 843 16.56"
+   ],
+   "value": 13960,
+   "when": "2026-12-16T15:13:59-05:00"
+  },
+  {
+   "after": 9377.793,
+   "folder": "edgar/data/2066224",
+   "from": "2026-12-15",
+   "high": 14.16,
+   "id": "0001193125-26-499270",
+   "job": "director",
+   "low": 14.16,
+   "person": "Snow John Ingalls III",
+   "rank": "insider",
+   "shares": 917.793,
+   "ticker": "WSBK",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 917.793 14.16"
+   ],
+   "value": 12996,
+   "when": "2026-12-16T15:20:11-05:00"
+  },
+  {
+   "after": 66595.0,
+   "folder": "edgar/data/785557",
+   "from": "2026-12-14",
+   "high": 1.59,
+   "id": "0001628280-26-079654",
+   "job": "finance chief",
+   "low": 1.59,
+   "person": "Oroho Steven Vincent Jr",
+   "rank": "boss",
+   "shares": 24000.0,
+   "ticker": "DLHC",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 24000 1.59"
+   ],
+   "value": 38160,
+   "when": "2026-12-16T15:49:36-05:00"
+  },
+  {
+   "after": 730333.0,
+   "folder": "edgar/data/785557",
+   "from": "2026-12-14",
+   "high": 1.78,
+   "id": "0001628280-26-079656",
+   "job": "chief executive",
+   "low": 1.589,
+   "person": "JohnBull Kathryn M.",
+   "rank": "boss",
+   "shares": 35000.0,
+   "ticker": "DLHC",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 10000 1.589",
+    "2026-12-15 25000 1.78"
+   ],
+   "value": 60390,
+   "when": "2026-12-16T15:50:43-05:00"
+  },
+  {
+   "after": 43028.0,
+   "folder": "edgar/data/723603",
+   "from": "2026-12-15",
+   "high": 3.56,
+   "id": "0002032661-26-000004",
+   "job": "finance chief",
+   "low": 3.56,
+   "person": "Hunsberger Mary Elizabeth",
+   "rank": "boss",
+   "shares": 5000.0,
+   "ticker": "CULP",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 5000 3.56"
+   ],
+   "value": 17800,
+   "when": "2026-12-16T15:57:03-05:00"
+  },
+  {
+   "after": 5843.0,
+   "folder": "edgar/data/1996862",
+   "from": "2026-12-14",
+   "high": 87.75,
+   "id": "0001628280-26-079705",
+   "job": "director",
+   "low": 87.75,
+   "person": "Isman Adrian",
+   "rank": "insider",
+   "shares": 800.0,
+   "ticker": "BG",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 800 87.75"
+   ],
+   "value": 70200,
+   "when": "2026-12-16T16:04:29-05:00"
+  },
+  {
+   "after": 4143.0,
+   "folder": "edgar/data/862831",
+   "from": "2026-12-16",
+   "high": 34.2748,
+   "id": "0001193125-26-499326",
+   "job": "director",
+   "low": 34.2748,
+   "person": "Schrader Robert L.",
+   "rank": "insider",
+   "shares": 1500.0,
+   "ticker": "FISI",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 1500 34.2748"
+   ],
+   "value": 51412,
+   "when": "2026-12-16T16:05:04-05:00"
+  },
+  {
+   "after": 118022.0,
+   "folder": "edgar/data/1187953",
+   "from": "2026-12-14",
+   "high": 0.5396,
+   "id": "0001477932-26-007595",
+   "job": "chief executive",
+   "low": 0.5154,
+   "person": "Warbington Timothy",
+   "rank": "boss",
+   "shares": 20000.0,
+   "ticker": "CELZ",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 5000 0.5336",
+    "2026-12-14 5000 0.5396",
+    "2026-12-15 1200 0.5154",
+    "2026-12-15 1300 0.5167",
+    "2026-12-15 2500 0.52",
+    "2026-12-15 5000 0.5264"
+   ],
+   "value": 10588,
+   "when": "2026-12-16T16:05:20-05:00"
+  },
+  {
+   "after": 6800.0,
+   "folder": "edgar/data/1446159",
+   "from": "2026-12-15",
+   "high": 4.89,
+   "id": "0001171843-26-008110",
+   "job": "chief executive",
+   "low": 4.89,
+   "person": "MIGLINO CHRISTOPHER",
+   "rank": "boss",
+   "shares": 5000.0,
+   "ticker": "AGPU",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 5000 4.89"
+   ],
+   "value": 24450,
+   "when": "2026-12-16T16:05:29-05:00"
+  },
+  {
+   "after": 1797.0,
+   "folder": "edgar/data/811589",
+   "from": "2026-12-16",
+   "high": 53.46,
+   "id": "0000811589-26-000169",
+   "job": "director",
+   "low": 53.46,
+   "person": "Hans Peter",
+   "rank": "insider",
+   "shares": 934.0,
+   "ticker": "FBNC",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 934 53.46"
+   ],
+   "value": 49932,
+   "when": "2026-12-16T16:05:38-05:00"
+  },
+  {
+   "after": 229886.0,
+   "folder": "edgar/data/1962729",
+   "from": "2026-12-15",
+   "high": 0.884,
+   "id": "0001962729-26-000010",
+   "job": "chief executive",
+   "low": 0.884,
+   "person": "Nejatian Kasra",
+   "rank": "boss",
+   "shares": 229886.0,
+   "ticker": "OPEN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 229886 0.884"
+   ],
+   "value": 203219,
+   "when": "2026-12-16T16:06:09-05:00"
+  },
+  {
+   "after": 61400.0,
+   "folder": "edgar/data/2042392",
+   "from": "2026-12-14",
+   "high": 0.8966,
+   "id": "0001213900-26-130141",
+   "job": "director",
+   "low": 0.8966,
+   "person": "McKean-Dieser Avril Suzette",
+   "rank": "insider",
+   "shares": 56400.0,
+   "ticker": "OSTX",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 56400 0.8966"
+   ],
+   "value": 50568,
+   "when": "2026-12-16T16:13:26-05:00"
+  },
+  {
+   "after": 1590000.0,
+   "folder": "edgar/data/1166663",
+   "from": "2026-12-14",
+   "high": 42.5808,
+   "id": "0001193125-26-499381",
+   "job": "chief executive",
+   "low": 42.5808,
+   "person": "TSAKOS NIKOLAOS",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "TEN",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 10000 42.5808"
+   ],
+   "value": 425808,
+   "when": "2026-12-16T16:15:03-05:00"
+  },
+  {
+   "after": 30000.0,
+   "folder": "edgar/data/1841666",
+   "from": "2026-12-16",
+   "high": 38.09,
+   "id": "0001355799-26-000010",
+   "job": "director",
+   "low": 38.09,
+   "person": "Joung Chansoo",
+   "rank": "insider",
+   "shares": 30000.0,
+   "ticker": "APA",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 30000 38.09"
+   ],
+   "value": 1142700,
+   "when": "2026-12-16T16:15:18-05:00"
+  },
+  {
+   "after": 143628.0,
+   "folder": "edgar/data/1609406",
+   "from": "2026-12-14",
+   "high": 48.77,
+   "id": "0001628280-26-079735",
+   "job": "director",
+   "low": 48.77,
+   "person": "Anderson Charles Albert",
+   "rank": "insider",
+   "shares": 14400.0,
+   "ticker": "TFIN",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 14400 48.77"
+   ],
+   "value": 702288,
+   "when": "2026-12-16T16:15:22-05:00"
+  },
+  {
+   "after": 253684.0,
+   "folder": "edgar/data/1362190",
+   "from": "2026-12-16",
+   "high": 12.7,
+   "id": "0000898243-26-000042",
+   "job": "director",
+   "low": 12.7,
+   "person": "HAWKINS JAMES B",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "AEYE",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 2000 12.7"
+   ],
+   "value": 25400,
+   "when": "2026-12-16T16:15:23-05:00"
+  },
+  {
+   "after": 359940.0,
+   "folder": "edgar/data/1405703",
+   "from": "2026-12-15",
+   "high": 47.375,
+   "id": "0001628280-26-079736",
+   "job": "director",
+   "low": 47.375,
+   "person": "Sepulveda Carlos M",
+   "rank": "insider",
+   "shares": 2000.0,
+   "ticker": "TFIN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 2000 47.375"
+   ],
+   "value": 94750,
+   "when": "2026-12-16T16:15:33-05:00"
+  },
+  {
+   "after": 15000.0,
+   "folder": "edgar/data/1062154",
+   "from": "2026-12-15",
+   "high": 3.48,
+   "id": "0001437749-26-040034",
+   "job": "director",
+   "low": 3.47,
+   "person": "BLUM PETER H",
+   "rank": "insider",
+   "shares": 25000.0,
+   "ticker": "MIND",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 3.47",
+    "2026-12-15 15000 3.48"
+   ],
+   "value": 86900,
+   "when": "2026-12-16T16:16:04-05:00"
+  },
+  {
+   "after": 123770.0,
+   "folder": "edgar/data/1695295",
+   "from": "2026-12-15",
+   "high": 0.3301,
+   "id": "0001437749-26-040036",
+   "job": "finance chief",
+   "low": 0.3301,
+   "person": "O'Brien Kevin Patrick",
+   "rank": "boss",
+   "shares": 30300.0,
+   "ticker": "HYFM",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 30300 0.3301"
+   ],
+   "value": 10002,
+   "when": "2026-12-16T16:16:34-05:00"
+  },
+  {
+   "after": 541028.0,
+   "folder": "edgar/data/1822359",
+   "from": "2026-12-14",
+   "high": 0.19,
+   "id": "0001628280-26-079749",
+   "job": "director",
+   "low": 0.19,
+   "person": "TRAVERS JAMES M",
+   "rank": "insider",
+   "shares": 150000.0,
+   "ticker": "DCGO",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 150000 0.19"
+   ],
+   "value": 28500,
+   "when": "2026-12-16T16:21:11-05:00"
+  },
+  {
+   "after": 36362.0,
+   "folder": "edgar/data/1296939",
+   "from": "2026-12-15",
+   "high": 24.17,
+   "id": "0000075288-26-000110",
+   "job": "chief executive",
+   "low": 24.17,
+   "person": "Chubb Thomas Caldecot III",
+   "rank": "boss",
+   "shares": 2500.0,
+   "ticker": "OXM",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 2500 24.17"
+   ],
+   "value": 60425,
+   "when": "2026-12-16T16:28:08-05:00"
+  },
+  {
+   "after": 12016334.0,
+   "folder": "edgar/data/1094581",
+   "from": "2026-12-14",
+   "high": 14.83,
+   "id": "0001094581-26-000021",
+   "job": "director",
+   "low": 14.65,
+   "person": "CASE STEPHEN M",
+   "rank": "insider",
+   "shares": 4000.0,
+   "ticker": "MLP",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 2000 14.83",
+    "2026-12-15 2000 14.65"
+   ],
+   "value": 58960,
+   "when": "2026-12-16T16:30:19-05:00"
+  },
+  {
+   "after": 75113.0,
+   "folder": "edgar/data/1212502",
+   "from": "2026-12-14",
+   "high": 3.8745,
+   "id": "0001214659-26-015519",
+   "job": "director",
+   "low": 3.8419,
+   "person": "AULT MILTON C III",
+   "rank": "insider",
+   "shares": 10614.0,
+   "ticker": "DCM",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 4114 3.8745",
+    "2026-12-15 6500 3.8419"
+   ],
+   "value": 40912,
+   "when": "2026-12-16T16:30:21-05:00"
+  },
+  {
+   "after": 12514.0,
+   "folder": "edgar/data/868671",
+   "from": "2026-12-16",
+   "high": 38.39,
+   "id": "0001839672-26-000004",
+   "job": "director",
+   "low": 38.39,
+   "person": "Heck Kristen Lee",
+   "rank": "insider",
+   "shares": 515.0,
+   "ticker": "GBCI",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 515 38.39"
+   ],
+   "value": 19771,
+   "when": "2026-12-16T16:30:59-05:00"
+  },
+  {
+   "after": 4866.0,
+   "folder": "edgar/data/720858",
+   "from": "2026-12-15",
+   "high": 225.0,
+   "id": "0001804353-26-000015",
+   "job": "director",
+   "low": 225.0,
+   "person": "Parker, Jr. Elton C.",
+   "rank": "insider",
+   "shares": 212.0,
+   "ticker": "ITIC",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 212 225"
+   ],
+   "value": 47700,
+   "when": "2026-12-16T16:46:32-05:00"
+  },
+  {
+   "after": 838647.0,
+   "folder": "edgar/data/1376669",
+   "from": "2026-12-15",
+   "high": 0.3435,
+   "id": "0001213900-26-130158",
+   "job": "finance chief",
+   "low": 0.3435,
+   "person": "ROESCHLEIN BILL",
+   "rank": "boss",
+   "shares": 180000.0,
+   "ticker": "TYGO",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 180000 0.3435"
+   ],
+   "value": 61830,
+   "when": "2026-12-16T16:48:24-05:00"
+  },
+  {
+   "after": 887837.0,
+   "folder": "edgar/data/744825",
+   "from": "2026-12-14",
+   "high": 1.0,
+   "id": "0001437749-26-040049",
+   "job": "chairman",
+   "low": 0.95,
+   "person": "Stachowiak Raymond C",
+   "rank": "boss",
+   "shares": 70496.0,
+   "ticker": "AMS",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 57594 0.95",
+    "2026-12-15 12902 1"
+   ],
+   "value": 67616,
+   "when": "2026-12-16T16:51:58-05:00"
+  },
+  {
+   "after": 818665.0,
+   "folder": "edgar/data/1792547",
+   "from": "2026-12-15",
+   "high": 18.77,
+   "id": "0001792549-26-000041",
+   "job": "large shareholder",
+   "low": 17.8,
+   "person": "Topline Capital Management, LLC",
+   "rank": "investor",
+   "shares": 114362.0,
+   "ticker": "SIF",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 72915 18.77",
+    "2026-12-16 41447 17.8"
+   ],
+   "value": 2106371,
+   "when": "2026-12-16T17:07:32-05:00"
+  },
+  {
+   "after": 354531.0,
+   "folder": "edgar/data/1703619",
+   "from": "2026-12-14",
+   "high": 1.4699,
+   "id": "0000912282-26-001682",
+   "job": "finance chief",
+   "low": 1.4699,
+   "person": "Kavthekar Atul",
+   "rank": "boss",
+   "shares": 17031.0,
+   "ticker": "LFMD",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 17031 1.4699"
+   ],
+   "value": 25034,
+   "when": "2026-12-16T17:08:44-05:00"
+  },
+  {
+   "after": 65000.0,
+   "folder": "edgar/data/2115119",
+   "from": "2026-12-14",
+   "high": 10.09,
+   "id": "0001764337-26-000008",
+   "job": "director",
+   "low": 10.09,
+   "person": "Stahlin Paul",
+   "rank": "insider",
+   "shares": 8000.0,
+   "ticker": "CLBK",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 8000 10.09"
+   ],
+   "value": 80720,
+   "when": "2026-12-16T17:21:35-05:00"
+  },
+  {
+   "after": 103528.0,
+   "folder": "edgar/data/2035070",
+   "from": "2026-12-15",
+   "high": 1.25,
+   "id": "0001213900-26-130188",
+   "job": "director",
+   "low": 1.25,
+   "person": "Adams Timothy P.",
+   "rank": "insider",
+   "shares": 10032.0,
+   "ticker": "SSII",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 993 1.25",
+    "2026-12-16 9039 1.25"
+   ],
+   "value": 12540,
+   "when": "2026-12-16T17:21:49-05:00"
+  },
+  {
+   "after": 818665.0,
+   "folder": "edgar/data/90168",
+   "from": "2026-12-15",
+   "high": 18.77,
+   "id": "0001754074-26-000004",
+   "job": "large shareholder",
+   "low": 17.8,
+   "person": "Topline Capital Partners, LP",
+   "rank": "investor",
+   "shares": 114362.0,
+   "ticker": "SIF",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 72915 18.77",
+    "2026-12-16 41447 17.8"
+   ],
+   "value": 2106371,
+   "when": "2026-12-16T17:23:13-05:00"
+  },
+  {
+   "after": 406151.0,
+   "folder": "edgar/data/2010543",
+   "from": "2026-12-15",
+   "high": 2.5,
+   "id": "0000892712-26-000401",
+   "job": "finance chief",
+   "low": 2.5,
+   "person": "AGRAWAL HEENA",
+   "rank": "boss",
+   "shares": 9999.0,
+   "ticker": "DLTH",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 9788 2.5",
+    "2026-12-16 211 2.5"
+   ],
+   "value": 24998,
+   "when": "2026-12-16T17:26:11-05:00"
+  },
+  {
+   "after": 8737530.0,
+   "folder": "edgar/data/2077938",
+   "from": "2026-12-16",
+   "high": 1.8947,
+   "id": "0001628280-26-079828",
+   "job": "director",
+   "low": 1.8947,
+   "person": "Hess Michael Bernard",
+   "rank": "insider",
+   "shares": 1000000.0,
+   "ticker": "TMC",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 1e+06 1.8947"
+   ],
+   "value": 1894700,
+   "when": "2026-12-16T17:27:25-05:00"
+  },
+  {
+   "after": 413839.0,
+   "folder": "edgar/data/1350653",
+   "from": "2026-12-15",
+   "high": 7.31,
+   "id": "0001719217-26-000004",
+   "job": "director",
+   "low": 7.31,
+   "person": "Pelizzon David R",
+   "rank": "insider",
+   "shares": 35000.0,
+   "ticker": "ATEC",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 35000 7.31"
+   ],
+   "value": 255850,
+   "when": "2026-12-16T17:30:07-05:00"
+  },
+  {
+   "after": 10000.0,
+   "folder": "edgar/data/1418135",
+   "from": "2026-12-15",
+   "high": 32.33,
+   "id": "0001531376-26-000015",
+   "job": "director",
+   "low": 32.33,
+   "person": "Newlands William A",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "KDP",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 32.33"
+   ],
+   "value": 323300,
+   "when": "2026-12-16T17:30:36-05:00"
+  },
+  {
+   "after": 37939.0,
+   "folder": "edgar/data/1999388",
+   "from": "2026-12-14",
+   "high": 3.9753,
+   "id": "0002070979-26-000314",
+   "job": "finance chief",
+   "low": 3.9753,
+   "person": "Horacio Stel Santiago",
+   "rank": "boss",
+   "shares": 37939.0,
+   "ticker": "INTR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 37939 3.9753"
+   ],
+   "value": 150819,
+   "when": "2026-12-16T17:35:09-05:00"
+  },
+  {
+   "after": 88317.0,
+   "folder": "edgar/data/73124",
+   "from": "2026-12-14",
+   "high": 155.85,
+   "id": "0001478669-26-000024",
+   "job": "director",
+   "low": 155.85,
+   "person": "SMITH DAVID BYRON JR",
+   "rank": "insider",
+   "shares": 3230.0,
+   "ticker": "NTRS",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 3230 155.85"
+   ],
+   "value": 503396,
+   "when": "2026-12-16T17:36:37-05:00"
+  },
+  {
+   "after": 18519.0,
+   "folder": "edgar/data/2168137",
+   "from": "2026-12-16",
+   "high": 7.2,
+   "id": "0001193125-26-499643",
+   "job": "director",
+   "low": 7.2,
+   "person": "Albanese Tom",
+   "rank": "insider",
+   "shares": 6950.0,
+   "ticker": "AOMC",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 6950 7.2"
+   ],
+   "value": 50040,
+   "when": "2026-12-16T17:37:52-05:00"
+  },
+  {
+   "after": 10650.0,
+   "folder": "edgar/data/75288",
+   "from": "2026-12-11",
+   "high": 25.34,
+   "id": "0000075288-26-000119",
+   "job": "executive",
+   "low": 25.1,
+   "person": "Ruperto Frank A",
+   "rank": "insider",
+   "shares": 10650.0,
+   "ticker": "OXM",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 10000 25.1",
+    "2026-12-11 650 25.34"
+   ],
+   "value": 267471,
+   "when": "2026-12-16T17:42:13-05:00"
+  },
+  {
+   "after": 95940.0,
+   "folder": "edgar/data/314489",
+   "from": "2026-12-15",
+   "high": 24.2,
+   "id": "0000314489-26-000090",
+   "job": "director",
+   "low": 24.2,
+   "person": "Jensen Karen M",
+   "rank": "insider",
+   "shares": 5000.0,
+   "ticker": "BUSE",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 5000 24.2"
+   ],
+   "value": 121000,
+   "when": "2026-12-16T17:45:23-05:00"
+  },
+  {
+   "after": 123420.0,
+   "folder": "edgar/data/1672688",
+   "from": "2026-12-16",
+   "high": 7.13,
+   "id": "0001672688-26-000160",
+   "job": "director",
+   "low": 7.13,
+   "person": "VAN HOUTEN FRANS",
+   "rank": "insider",
+   "shares": 50000.0,
+   "ticker": "ABSI",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 50000 7.13"
+   ],
+   "value": 356500,
+   "when": "2026-12-16T17:54:13-05:00"
+  },
+  {
+   "after": 9317279.0,
+   "folder": "edgar/data/1370755",
+   "from": "2026-12-15",
+   "high": 3.95,
+   "id": "0001510281-26-000548",
+   "job": "large shareholder",
+   "low": 3.95,
+   "person": "Saba Capital Management, L.P.",
+   "rank": "investor",
+   "shares": 15110.0,
+   "ticker": "TCPC",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 15110 3.95"
+   ],
+   "value": 59684,
+   "when": "2026-12-16T17:57:47-05:00"
+  },
+  {
+   "after": 765.0,
+   "folder": "edgar/data/1979330",
+   "from": "2026-12-16",
+   "high": 19.5999,
+   "id": "0001104659-26-137955",
+   "job": "executive",
+   "low": 19.5999,
+   "person": "Roberts Christine",
+   "rank": "insider",
+   "shares": 765.0,
+   "ticker": "NBBK",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 765 19.5999"
+   ],
+   "value": 14994,
+   "when": "2026-12-16T17:58:50-05:00"
+  },
+  {
+   "after": 48208000.0,
+   "folder": "edgar/data/2093188",
+   "from": "2026-12-09",
+   "high": 1.2398,
+   "id": "0001213900-26-130211",
+   "job": "director",
+   "low": 1.1406,
+   "person": "NINENG S.R.L.",
+   "rank": "insider",
+   "shares": 608000.0,
+   "ticker": "NKLR",
+   "to": "2026-12-10",
+   "trades": [
+    "2026-12-09 133216 1.1406",
+    "2026-12-10 474784 1.2398"
+   ],
+   "value": 740583,
+   "when": "2026-12-16T18:14:51-05:00"
+  },
+  {
+   "after": 48221631.0,
+   "folder": "edgar/data/2089064",
+   "from": "2026-12-14",
+   "high": 1.34,
+   "id": "0001213900-26-130212",
+   "job": "chief executive",
+   "low": 1.34,
+   "person": "NINENG S.R.L.",
+   "rank": "boss",
+   "shares": 13631.0,
+   "ticker": "NKLR",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 13631 1.34"
+   ],
+   "value": 18266,
+   "when": "2026-12-16T18:15:20-05:00"
+  },
+  {
+   "after": 45232.0,
+   "folder": "edgar/data/1056313",
+   "from": "2026-12-15",
+   "high": 85.86,
+   "id": "0001056313-26-000003",
+   "job": "director",
+   "low": 85.67,
+   "person": "SMITH G STACY",
+   "rank": "insider",
+   "shares": 3500.0,
+   "ticker": "SSB",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 2500 85.86",
+    "2026-12-16 1000 85.67"
+   ],
+   "value": 300320,
+   "when": "2026-12-16T18:28:32-05:00"
+  },
+  {
+   "after": 19000.0,
+   "folder": "edgar/data/1222352",
+   "from": "2026-12-14",
+   "high": 14.3185,
+   "id": "0001628280-26-079857",
+   "job": "director",
+   "low": 14.3185,
+   "person": "HUSS BEVERLY A",
+   "rank": "insider",
+   "shares": 14700.0,
+   "ticker": "INFU",
+   "to": "2026-12-14",
+   "trades": [
+    "2026-12-14 14700 14.3185"
+   ],
+   "value": 210482,
+   "when": "2026-12-16T18:31:23-05:00"
+  },
+  {
+   "after": 340544.0,
+   "folder": "edgar/data/1636187",
+   "from": "2026-12-15",
+   "high": 9.0,
+   "id": "0001437749-26-040073",
+   "job": "executive",
+   "low": 8.99,
+   "person": "McGraner Matt",
+   "rank": "insider",
+   "shares": 22500.0,
+   "ticker": "NREF",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 12500 8.99",
+    "2026-12-16 10000 9"
+   ],
+   "value": 202375,
+   "when": "2026-12-16T19:18:18-05:00"
+  },
+  {
+   "after": 32114.476,
+   "folder": "edgar/data/1306830",
+   "from": "2026-12-15",
+   "high": 41.505,
+   "id": "0002000660-26-000006",
+   "job": "finance chief",
+   "low": 41.505,
+   "person": "Kyrish Chuck",
+   "rank": "boss",
+   "shares": 3000.0,
+   "ticker": "CE",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 3000 41.505"
+   ],
+   "value": 124515,
+   "when": "2026-12-16T20:31:34-05:00"
+  },
+  {
+   "after": 1028500.0,
+   "folder": "edgar/data/1281253",
+   "from": "2026-12-14",
+   "high": 0.1997,
+   "id": "0001213900-26-130234",
+   "job": "chief executive",
+   "low": 0.1888,
+   "person": "BRIDGEWATER TIMOTHY A",
+   "rank": "boss",
+   "shares": 108000.0,
+   "ticker": "ZEO",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-14 60000 0.1997",
+    "2026-12-15 48000 0.1888"
+   ],
+   "value": 21044,
+   "when": "2026-12-16T21:16:03-05:00"
+  },
+  {
+   "after": 4258463.0,
+   "folder": "edgar/data/1622419",
+   "from": "2026-12-16",
+   "high": 0.9127,
+   "id": "0001628280-26-079897",
+   "job": "chief executive and chairman",
+   "low": 0.9127,
+   "person": "McKinney Paul D.",
+   "rank": "boss",
+   "shares": 50000.0,
+   "ticker": "REI",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 50000 0.9127"
+   ],
+   "value": 45635,
+   "when": "2026-12-16T21:35:24-05:00"
+  },
+  {
+   "after": 200000.0,
+   "folder": "edgar/data/1840143",
+   "from": "2026-12-16",
+   "high": 0.62,
+   "id": "0001213900-26-130243",
+   "job": "director",
+   "low": 0.62,
+   "person": "Evans Allan Thomas",
+   "rank": "insider",
+   "shares": 100000.0,
+   "ticker": "XTIA",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 100000 0.62"
+   ],
+   "value": 62000,
+   "when": "2026-12-17T06:05:30-05:00"
+  },
+  {
+   "after": 91006840.0,
+   "folder": "edgar/data/1501343",
+   "from": "2026-12-15",
+   "high": 0.127,
+   "id": "0001193125-26-500273",
+   "job": "finance chief",
+   "low": 0.1254,
+   "person": "Yang Donghao",
+   "rank": "boss",
+   "shares": 1413280.0,
+   "ticker": "YSG",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 706640 0.1254",
+    "2026-12-16 706640 0.127"
+   ],
+   "value": 178356,
+   "when": "2026-12-17T06:37:51-05:00"
+  },
+  {
+   "after": 859608.0,
+   "folder": "edgar/data/1913253",
+   "from": "2026-12-15",
+   "high": 1.08,
+   "id": "0001878313-26-000109",
+   "job": "director",
+   "low": 1.08,
+   "person": "Guerrero Ramiro",
+   "rank": "insider",
+   "shares": 93342.0,
+   "ticker": "MAIA",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 93342 1.08"
+   ],
+   "value": 100809,
+   "when": "2026-12-17T08:31:59-05:00"
+  },
+  {
+   "after": 62392.0,
+   "folder": "edgar/data/2060188",
+   "from": "2026-12-16",
+   "high": 4.4,
+   "id": "0002060188-26-000011",
+   "job": "finance chief",
+   "low": 4.4,
+   "person": "Steele William Robert Jr",
+   "rank": "boss",
+   "shares": 5000.0,
+   "ticker": "USAR",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 5000 4.4"
+   ],
+   "value": 22000,
+   "when": "2026-12-17T09:16:35-05:00"
+  },
+  {
+   "after": 69000.0,
+   "folder": "edgar/data/721994",
+   "from": "2026-12-16",
+   "high": 51.96,
+   "id": "0001189422-26-000041",
+   "job": "director",
+   "low": 51.96,
+   "person": "WELCH M SCOTT",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "LKFN",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 10000 51.96"
+   ],
+   "value": 519600,
+   "when": "2026-12-17T09:56:22-05:00"
+  },
+  {
+   "after": 30985.0,
+   "folder": "edgar/data/766011",
+   "from": "2026-12-15",
+   "high": 18.2,
+   "id": "0002112450-26-000003",
+   "job": "executive",
+   "low": 18.2,
+   "person": "Chester Adam David Mark",
+   "rank": "insider",
+   "shares": 1719.0,
+   "ticker": "CMCL",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 1719 18.2"
+   ],
+   "value": 31286,
+   "when": "2026-12-17T10:27:41-05:00"
+  },
+  {
+   "after": 2469616.0,
+   "folder": "edgar/data/766011",
+   "from": "2026-12-16",
+   "high": 17.2484,
+   "id": "0002118983-26-000003",
+   "job": "director",
+   "low": 17.2484,
+   "person": "Gapare Victor",
+   "rank": "insider",
+   "shares": 14494.0,
+   "ticker": "CMCL",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 14494 17.2484"
+   ],
+   "value": 249998,
+   "when": "2026-12-17T10:36:06-05:00"
+  },
+  {
+   "after": 259154.0,
+   "folder": "edgar/data/1653242",
+   "from": "2026-12-15",
+   "high": 50.375,
+   "id": "0001653242-26-000190",
+   "job": "director",
+   "low": 50.375,
+   "person": "Lynch Mark T",
+   "rank": "insider",
+   "shares": 1182.0,
+   "ticker": "NTB",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 1182 50.375"
+   ],
+   "value": 59543,
+   "when": "2026-12-17T10:46:25-05:00"
+  },
+  {
+   "after": 7659.0,
+   "folder": "edgar/data/720500",
+   "from": "2026-12-15",
+   "high": 12.98,
+   "id": "0002136935-26-000010",
+   "job": "chief executive",
+   "low": 12.98,
+   "person": "Shechter Guy",
+   "rank": "boss",
+   "shares": 2310.0,
+   "ticker": "ASYS",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 2310 12.98"
+   ],
+   "value": 29984,
+   "when": "2026-12-17T11:31:51-05:00"
+  },
+  {
+   "after": 5977.0,
+   "folder": "edgar/data/720500",
+   "from": "2026-12-15",
+   "high": 12.7767,
+   "id": "0001223192-26-000008",
+   "job": "finance chief",
+   "low": 12.7767,
+   "person": "SABOL THOMAS B",
+   "rank": "boss",
+   "shares": 2500.0,
+   "ticker": "ASYS",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 2500 12.7767"
+   ],
+   "value": 31942,
+   "when": "2026-12-17T11:32:48-05:00"
+  },
+  {
+   "after": 66443.0,
+   "folder": "edgar/data/1381668",
+   "from": "2026-12-15",
+   "high": 14.01,
+   "id": "0001936663-26-000012",
+   "job": "director",
+   "low": 14.01,
+   "person": "Weir Daniel F",
+   "rank": "insider",
+   "shares": 16500.0,
+   "ticker": "TFSL",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 16500 14.01"
+   ],
+   "value": 231165,
+   "when": "2026-12-17T12:54:07-05:00"
+  },
+  {
+   "after": 11800.0,
+   "folder": "edgar/data/1446159",
+   "from": "2026-12-16",
+   "high": 4.77,
+   "id": "0001171843-26-008131",
+   "job": "chief executive",
+   "low": 4.77,
+   "person": "MIGLINO CHRISTOPHER",
+   "rank": "boss",
+   "shares": 5000.0,
+   "ticker": "AGPU",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 5000 4.77"
+   ],
+   "value": 23850,
+   "when": "2026-12-17T12:59:20-05:00"
+  },
+  {
+   "after": 30900.0,
+   "folder": "edgar/data/1306488",
+   "from": "2026-12-15",
+   "high": 30.755,
+   "id": "0001193125-26-500974",
+   "job": "director",
+   "low": 30.49,
+   "person": "Matergia Ralph A",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "NWFL",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 100 30.5",
+    "2026-12-15 20 30.49",
+    "2026-12-15 20 30.5",
+    "2026-12-15 20 30.51",
+    "2026-12-15 225 30.755",
+    "2026-12-15 275 30.5386",
+    "2026-12-15 40 30.49",
+    "2026-12-15 40 30.5",
+    "2026-12-15 40 30.55",
+    "2026-12-15 80 30.5"
+   ],
+   "value": 30570,
+   "when": "2026-12-17T14:13:28-05:00"
+  },
+  {
+   "after": 11603.0,
+   "folder": "edgar/data/1227500",
+   "from": "2026-12-16",
+   "high": 41.41,
+   "id": "0002133000-26-000009",
+   "job": "director",
+   "low": 41.41,
+   "person": "Rogerson Donald Scott",
+   "rank": "insider",
+   "shares": 1500.0,
+   "ticker": "EQBK",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 1500 41.41"
+   ],
+   "value": 62115,
+   "when": "2026-12-17T15:16:44-05:00"
+  },
+  {
+   "after": 28032.0,
+   "folder": "edgar/data/31107",
+   "from": "2026-12-16",
+   "high": 32.51,
+   "id": "0000031107-26-000052",
+   "job": "director",
+   "low": 32.51,
+   "person": "Scott Peggy",
+   "rank": "insider",
+   "shares": 774.0,
+   "ticker": "EML",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 774 32.51"
+   ],
+   "value": 25163,
+   "when": "2026-12-17T15:48:38-05:00"
+  },
+  {
+   "after": 2202899.0,
+   "folder": "edgar/data/1218683",
+   "from": "2026-12-15",
+   "high": 1.7937,
+   "id": "0000912282-26-001687",
+   "job": "executive",
+   "low": 1.69,
+   "person": "Endeavor Blockchain, LLC",
+   "rank": "insider",
+   "shares": 78625.0,
+   "ticker": "BGDE",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-15 10000 1.7285",
+    "2026-12-16 13000 1.7937",
+    "2026-12-16 25625 1.69",
+    "2026-12-16 30000 1.77"
+   ],
+   "value": 137009,
+   "when": "2026-12-17T15:53:00-05:00"
+  },
+  {
+   "after": 48719.0,
+   "folder": "edgar/data/31107",
+   "from": "2026-12-16",
+   "high": 32.51,
+   "id": "0000031107-26-000054",
+   "job": "director",
+   "low": 32.51,
+   "person": "MITAROTONDA JAMES A",
+   "rank": "insider",
+   "shares": 1106.0,
+   "ticker": "EML",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 1106 32.51"
+   ],
+   "value": 35956,
+   "when": "2026-12-17T15:54:09-05:00"
+  },
+  {
+   "after": 6387.0,
+   "folder": "edgar/data/31107",
+   "from": "2026-12-16",
+   "high": 32.51,
+   "id": "0000031107-26-000056",
+   "job": "director",
+   "low": 32.51,
+   "person": "Galbato Chan",
+   "rank": "insider",
+   "shares": 1003.0,
+   "ticker": "EML",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 1003 32.51"
+   ],
+   "value": 32608,
+   "when": "2026-12-17T15:58:56-05:00"
+  },
+  {
+   "after": 190314.0,
+   "folder": "edgar/data/1284386",
+   "from": "2026-12-15",
+   "high": 1.25,
+   "id": "0001178913-26-005769",
+   "job": "chairman",
+   "low": 1.25,
+   "person": "GELLER EHUD",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "PRFX",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 1.25"
+   ],
+   "value": 12500,
+   "when": "2026-12-17T16:05:02-05:00"
+  },
+  {
+   "after": 263357.0,
+   "folder": "edgar/data/1672688",
+   "from": "2026-12-16",
+   "high": 7.2,
+   "id": "0001672688-26-000162",
+   "job": "director",
+   "low": 7.2,
+   "person": "Pangalos Menelas N",
+   "rank": "insider",
+   "shares": 20949.0,
+   "ticker": "ABSI",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 20949 7.2"
+   ],
+   "value": 150833,
+   "when": "2026-12-17T16:05:23-05:00"
+  },
+  {
+   "after": 2073.0,
+   "folder": "edgar/data/1991206",
+   "from": "2026-12-17",
+   "high": 34.91,
+   "id": "0001193125-26-501304",
+   "job": "director",
+   "low": 34.91,
+   "person": "Bovenzi David",
+   "rank": "insider",
+   "shares": 400.0,
+   "ticker": "FISI",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 400 34.91"
+   ],
+   "value": 13964,
+   "when": "2026-12-17T16:05:24-05:00"
+  },
+  {
+   "after": 41641.0,
+   "folder": "edgar/data/1221249",
+   "from": "2026-12-17",
+   "high": 34.94,
+   "id": "0001193125-26-501306",
+   "job": "director",
+   "low": 34.94,
+   "person": "DORN ANDREW W JR",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "FISI",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 1000 34.94"
+   ],
+   "value": 34940,
+   "when": "2026-12-17T16:05:44-05:00"
+  },
+  {
+   "after": 1600000.0,
+   "folder": "edgar/data/1166663",
+   "from": "2026-12-15",
+   "high": 41.4621,
+   "id": "0001193125-26-501350",
+   "job": "chief executive",
+   "low": 41.4621,
+   "person": "TSAKOS NIKOLAOS",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "TEN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 41.4621"
+   ],
+   "value": 414621,
+   "when": "2026-12-17T16:15:07-05:00"
+  },
+  {
+   "after": 1870144.0,
+   "folder": "edgar/data/1006655",
+   "from": "2026-12-15",
+   "high": 3.25,
+   "id": "0001293397-26-000004",
+   "job": "director",
+   "low": 3.25,
+   "person": "Herlin Robert S",
+   "rank": "insider",
+   "shares": 5259.0,
+   "ticker": "EPM",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 5259 3.25"
+   ],
+   "value": 17092,
+   "when": "2026-12-17T16:15:42-05:00"
+  },
+  {
+   "after": 207031.0,
+   "folder": "edgar/data/1062154",
+   "from": "2026-12-16",
+   "high": 3.5,
+   "id": "0001437749-26-040168",
+   "job": "director",
+   "low": 3.5,
+   "person": "BLUM PETER H",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "MIND",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 10000 3.5"
+   ],
+   "value": 35000,
+   "when": "2026-12-17T16:15:49-05:00"
+  },
+  {
+   "after": 2189282.0,
+   "folder": "edgar/data/1320760",
+   "from": "2026-12-15",
+   "high": 4.16,
+   "id": "0001654954-26-010638",
+   "job": "director",
+   "low": 4.11,
+   "person": "Woodward Peter H",
+   "rank": "insider",
+   "shares": 70000.0,
+   "ticker": "TSSI",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 4.14",
+    "2026-12-15 10000 4.16",
+    "2026-12-15 50000 4.11"
+   ],
+   "value": 288500,
+   "when": "2026-12-17T16:19:37-05:00"
+  },
+  {
+   "after": 291069.0,
+   "folder": "edgar/data/1942029",
+   "from": "2026-12-16",
+   "high": 34.38,
+   "id": "0001581760-26-000219",
+   "job": "chief executive",
+   "low": 34.38,
+   "person": "Antonoff Lauren",
+   "rank": "boss",
+   "shares": 15000.0,
+   "ticker": "LIF",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 15000 34.38"
+   ],
+   "value": 515700,
+   "when": "2026-12-17T16:29:59-05:00"
+  },
+  {
+   "after": 154877.0,
+   "folder": "edgar/data/1890874",
+   "from": "2026-12-17",
+   "high": 33.47,
+   "id": "0001193125-26-501389",
+   "job": "director",
+   "low": 33.47,
+   "person": "Bonnen Dennis",
+   "rank": "insider",
+   "shares": 1500.0,
+   "ticker": "TCBX",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 1500 33.47"
+   ],
+   "value": 50205,
+   "when": "2026-12-17T16:30:07-05:00"
+  },
+  {
+   "after": 582642.0,
+   "folder": "edgar/data/2126198",
+   "from": "2026-12-17",
+   "high": 10.305,
+   "id": "0001437749-26-040179",
+   "job": "chief executive",
+   "low": 10.305,
+   "person": "Jardon Michael",
+   "rank": "boss",
+   "shares": 25000.0,
+   "ticker": "XPRO",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 25000 10.305"
+   ],
+   "value": 257625,
+   "when": "2026-12-17T16:50:55-05:00"
+  },
+  {
+   "after": 35161189.0,
+   "folder": "edgar/data/1562668",
+   "from": "2026-12-15",
+   "high": 3.75,
+   "id": "0002152866-26-000001",
+   "job": "large shareholder",
+   "low": 3.75,
+   "person": "JS Capital Management LLC",
+   "rank": "investor",
+   "shares": 4630292.0,
+   "ticker": "PACK",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 4.63029e+06 3.75"
+   ],
+   "value": 17363595,
+   "when": "2026-12-17T16:58:48-05:00"
+  },
+  {
+   "after": 277724.0,
+   "folder": "edgar/data/2129332",
+   "from": "2026-12-16",
+   "high": 0.4556,
+   "id": "0001493152-26-057231",
+   "job": "director",
+   "low": 0.4556,
+   "person": "Braverman Alan M",
+   "rank": "insider",
+   "shares": 23000.0,
+   "ticker": "VIDA",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 23000 0.4556"
+   ],
+   "value": 10479,
+   "when": "2026-12-17T17:00:02-05:00"
+  },
+  {
+   "after": 306500.0,
+   "folder": "edgar/data/2023153",
+   "from": "2026-12-15",
+   "high": 0.88,
+   "id": "0001493152-26-057232",
+   "job": "director",
+   "low": 0.88,
+   "person": "Phua Yong Pin",
+   "rank": "insider",
+   "shares": 66500.0,
+   "ticker": "HTLM",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 66500 0.88"
+   ],
+   "value": 58520,
+   "when": "2026-12-17T17:00:02-05:00"
+  },
+  {
+   "after": 309000.0,
+   "folder": "edgar/data/2023153",
+   "from": "2026-12-15",
+   "high": 0.88,
+   "id": "0001493152-26-057233",
+   "job": "director",
+   "low": 0.88,
+   "person": "Phua Yong Tat",
+   "rank": "insider",
+   "shares": 68000.0,
+   "ticker": "HTLM",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 68000 0.88"
+   ],
+   "value": 59840,
+   "when": "2026-12-17T17:00:04-05:00"
+  },
+  {
+   "after": 45000.0,
+   "folder": "edgar/data/1818776",
+   "from": "2026-12-17",
+   "high": 1.03,
+   "id": "0001818776-26-000007",
+   "job": "director",
+   "low": 1.03,
+   "person": "Colpman David",
+   "rank": "insider",
+   "shares": 17000.0,
+   "ticker": "ELUT",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 17000 1.03"
+   ],
+   "value": 17510,
+   "when": "2026-12-17T17:00:07-05:00"
+  },
+  {
+   "after": 5000.0,
+   "folder": "edgar/data/1409510",
+   "from": "2026-12-15",
+   "high": 2.68,
+   "id": "0000914190-26-000220",
+   "job": "director",
+   "low": 2.68,
+   "person": "Doft David B.",
+   "rank": "insider",
+   "shares": 5000.0,
+   "ticker": "NEPH",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 5000 2.68"
+   ],
+   "value": 13400,
+   "when": "2026-12-17T17:03:47-05:00"
+  },
+  {
+   "after": 105192.0,
+   "folder": "edgar/data/1645511",
+   "from": "2026-12-17",
+   "high": 10.2089,
+   "id": "0001437749-26-040180",
+   "job": "director",
+   "low": 10.2089,
+   "person": "Drummond Robert Wayne Jr",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "XPRO",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 10000 10.2089"
+   ],
+   "value": 102089,
+   "when": "2026-12-17T17:05:21-05:00"
+  },
+  {
+   "after": 11325.0,
+   "folder": "edgar/data/1872564",
+   "from": "2026-12-15",
+   "high": 44.5,
+   "id": "0001872564-26-000016",
+   "job": "director",
+   "low": 44.5,
+   "person": "Burroughs Amy L.",
+   "rank": "insider",
+   "shares": 11325.0,
+   "ticker": "LYCA",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 11325 44.5"
+   ],
+   "value": 503962,
+   "when": "2026-12-17T17:18:45-05:00"
+  },
+  {
+   "after": 118334.0,
+   "folder": "edgar/data/1875240",
+   "from": "2026-12-15",
+   "high": 0.3433,
+   "id": "0001213900-26-130577",
+   "job": "chief executive",
+   "low": 0.3433,
+   "person": "Marques Tiago",
+   "rank": "boss",
+   "shares": 45000.0,
+   "ticker": "KTTA",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 45000 0.3433"
+   ],
+   "value": 15448,
+   "when": "2026-12-17T17:20:16-05:00"
+  },
+  {
+   "after": 66667.0,
+   "folder": "edgar/data/1841330",
+   "from": "2026-12-16",
+   "high": 0.3364,
+   "id": "0001213900-26-130578",
+   "job": "finance chief",
+   "low": 0.3364,
+   "person": "Schneiderman Daniel H",
+   "rank": "boss",
+   "shares": 40000.0,
+   "ticker": "KTTA",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 40000 0.3364"
+   ],
+   "value": 13456,
+   "when": "2026-12-17T17:20:39-05:00"
+  },
+  {
+   "after": 119264.0,
+   "folder": "edgar/data/1865107",
+   "from": "2026-12-15",
+   "high": 9.64,
+   "id": "0001628280-26-080122",
+   "job": "chief executive",
+   "low": 9.62,
+   "person": "LONG CIARAN JOSEPH",
+   "rank": "boss",
+   "shares": 5187.0,
+   "ticker": "AKA",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 2500 9.62",
+    "2026-12-15 2687 9.64"
+   ],
+   "value": 49953,
+   "when": "2026-12-17T17:29:37-05:00"
+  },
+  {
+   "after": 2218397.0,
+   "folder": "edgar/data/1391437",
+   "from": "2026-12-16",
+   "high": 9.88,
+   "id": "0001510281-26-000549",
+   "job": "large shareholder",
+   "low": 9.88,
+   "person": "Saba Capital Management, L.P.",
+   "rank": "investor",
+   "shares": 2894.0,
+   "ticker": "GRX",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 2894 9.88"
+   ],
+   "value": 28593,
+   "when": "2026-12-17T17:36:21-05:00"
+  },
+  {
+   "after": 621795.0,
+   "folder": "edgar/data/1568194",
+   "from": "2026-12-15",
+   "high": 4.65,
+   "id": "0001104659-26-138589",
+   "job": "executive",
+   "low": 4.65,
+   "person": "Forman Michael C.",
+   "rank": "insider",
+   "shares": 137288.0,
+   "ticker": "FSCO",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 44739 4.65",
+    "2026-12-15 44789 4.65",
+    "2026-12-15 47760 4.65"
+   ],
+   "value": 638389,
+   "when": "2026-12-17T17:59:35-05:00"
+  },
+  {
+   "after": 63946.0,
+   "folder": "edgar/data/1866175",
+   "from": "2026-12-15",
+   "high": 8.899,
+   "id": "0001866175-26-000151",
+   "job": "director",
+   "low": 8.899,
+   "person": "ROWLAND MARCUS C",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "CRGY",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 10000 8.899"
+   ],
+   "value": 88990,
+   "when": "2026-12-17T18:00:11-05:00"
+  },
+  {
+   "after": 144337.0,
+   "folder": "edgar/data/31107",
+   "from": "2026-12-16",
+   "high": 32.51,
+   "id": "0000031107-26-000058",
+   "job": "director",
+   "low": 32.51,
+   "person": "EVERETS JOHN",
+   "rank": "insider",
+   "shares": 796.0,
+   "ticker": "EML",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 796 32.51"
+   ],
+   "value": 25878,
+   "when": "2026-12-17T18:18:12-05:00"
+  },
+  {
+   "after": 669067.1,
+   "folder": "edgar/data/1796795",
+   "from": "2026-12-15",
+   "high": 16.0,
+   "id": "0001193125-26-501656",
+   "job": "chief executive",
+   "low": 16.0,
+   "person": "Brown Kyle Steven",
+   "rank": "boss",
+   "shares": 3445.0,
+   "ticker": "TRIN",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 3445 16"
+   ],
+   "value": 55120,
+   "when": "2026-12-17T18:30:06-05:00"
+  },
+  {
+   "after": 209129077.0,
+   "folder": "edgar/data/23194",
+   "from": "2026-12-15",
+   "high": 10.0658,
+   "id": "0002033484-26-000001",
+   "job": "large shareholder",
+   "low": 9.909,
+   "person": "JWJ BES, LLC",
+   "rank": "investor",
+   "shares": 828993.0,
+   "ticker": "CRK",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-15 398090 9.909",
+    "2026-12-16 424278 10.0658",
+    "2026-12-17 6625 9.99"
+   ],
+   "value": 8281555,
+   "when": "2026-12-17T18:51:46-05:00"
+  },
+  {
+   "after": 9541838.0,
+   "folder": "edgar/data/1370755",
+   "from": "2026-12-16",
+   "high": 3.92,
+   "id": "0001510281-26-000554",
+   "job": "large shareholder",
+   "low": 3.92,
+   "person": "Saba Capital Management, L.P.",
+   "rank": "investor",
+   "shares": 224559.0,
+   "ticker": "TCPC",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 224559 3.92"
+   ],
+   "value": 880271,
+   "when": "2026-12-17T19:07:06-05:00"
+  },
+  {
+   "after": 698807.0,
+   "folder": "edgar/data/1879016",
+   "from": "2026-12-17",
+   "high": 5.5673,
+   "id": "0001104659-26-138625",
+   "job": "chief executive",
+   "low": 5.5673,
+   "person": "Melvin Joseph Taylor",
+   "rank": "boss",
+   "shares": 27000.0,
+   "ticker": "IE",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 27000 5.5673"
+   ],
+   "value": 150317,
+   "when": "2026-12-17T19:22:10-05:00"
+  },
+  {
+   "after": 100410.0,
+   "folder": "edgar/data/2087398",
+   "from": "2026-12-16",
+   "high": 2.6992,
+   "id": "0001104659-26-138682",
+   "job": "chief executive and chairman",
+   "low": 1.4943,
+   "person": "Paes-Braga Brian",
+   "rank": "boss",
+   "shares": 100410.0,
+   "ticker": "TMCR",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-16 50019 1.4943",
+    "2026-12-17 50391 2.6992"
+   ],
+   "value": 210759,
+   "when": "2026-12-17T21:12:22-05:00"
+  },
+  {
+   "after": 382164.0,
+   "folder": "edgar/data/2087398",
+   "from": "2026-12-16",
+   "high": 1.8202,
+   "id": "0001104659-26-138684",
+   "job": "director",
+   "low": 1.8202,
+   "person": "O'Neill Brian Thomas",
+   "rank": "insider",
+   "shares": 30000.0,
+   "ticker": "TMCR",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 30000 1.8202"
+   ],
+   "value": 54606,
+   "when": "2026-12-17T21:13:44-05:00"
+  },
+  {
+   "after": 27984.0,
+   "folder": "edgar/data/1835654",
+   "from": "2026-12-16",
+   "high": 1.8374,
+   "id": "0001178913-26-005781",
+   "job": "executive",
+   "low": 1.8374,
+   "person": "Luski Ido",
+   "rank": "insider",
+   "shares": 8300.0,
+   "ticker": "INVZ",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 8300 1.8374"
+   ],
+   "value": 15250,
+   "when": "2026-12-18T07:06:36-05:00"
+  },
+  {
+   "after": 5100.0,
+   "folder": "edgar/data/2117249",
+   "from": "2026-12-17",
+   "high": 3.67,
+   "id": "0001213900-26-130687",
+   "job": "chief executive",
+   "low": 3.67,
+   "person": "Akselbrad Dikla Czaczkes",
+   "rank": "boss",
+   "shares": 4166.0,
+   "ticker": "PYPD",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 4166 3.67"
+   ],
+   "value": 15289,
+   "when": "2026-12-18T08:02:26-05:00"
+  },
+  {
+   "after": 567917.0,
+   "folder": "edgar/data/1708527",
+   "from": "2026-12-17",
+   "high": 1.02,
+   "id": "0001304079-26-000016",
+   "job": "finance chief",
+   "low": 1.02,
+   "person": "Ferguson Matthew",
+   "rank": "boss",
+   "shares": 70000.0,
+   "ticker": "ELUT",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 70000 1.02"
+   ],
+   "value": 71400,
+   "when": "2026-12-18T08:45:05-05:00"
+  },
+  {
+   "after": 15662753.0,
+   "folder": "edgar/data/2103811",
+   "from": "2026-12-16",
+   "high": 2.027,
+   "id": "0000919574-26-008500",
+   "job": "large shareholder",
+   "low": 2.0,
+   "person": "GordonMD Global Investments LP",
+   "rank": "investor",
+   "shares": 120844.0,
+   "ticker": "PYXS",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-16 120000 2.027",
+    "2026-12-17 844 2"
+   ],
+   "value": 244928,
+   "when": "2026-12-18T09:50:45-05:00"
+  },
+  {
+   "after": 1425021.0,
+   "folder": "edgar/data/1368265",
+   "from": "2026-12-18",
+   "high": 1.14,
+   "id": "0001411833-26-000016",
+   "job": "chief executive",
+   "low": 1.1391,
+   "person": "Corbus Barclay",
+   "rank": "boss",
+   "shares": 50000.0,
+   "ticker": "CLNE",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 10000 1.1391",
+    "2026-12-18 20000 1.1393",
+    "2026-12-18 20000 1.14"
+   ],
+   "value": 56977,
+   "when": "2026-12-18T10:54:02-05:00"
+  },
+  {
+   "after": 1158000.0,
+   "folder": "edgar/data/1559053",
+   "from": "2026-12-16",
+   "high": 7.8429,
+   "id": "0001045463-26-000031",
+   "job": "large shareholder",
+   "low": 7.8429,
+   "person": "SCULLY WILLIAM P",
+   "rank": "investor",
+   "shares": 131000.0,
+   "ticker": "PRTA",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 131000 7.8429"
+   ],
+   "value": 1027420,
+   "when": "2026-12-18T12:32:49-05:00"
+  },
+  {
+   "after": 527886.0,
+   "folder": "edgar/data/1368265",
+   "from": "2026-12-18",
+   "high": 1.1299,
+   "id": "0002138285-26-000006",
+   "job": "executive",
+   "low": 1.1299,
+   "person": "Frabotta Bartolomeo A.",
+   "rank": "insider",
+   "shares": 15000.0,
+   "ticker": "CLNE",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 15000 1.1299"
+   ],
+   "value": 16948,
+   "when": "2026-12-18T12:45:46-05:00"
+  },
+  {
+   "after": 364061.0,
+   "folder": "edgar/data/2156859",
+   "from": "2026-12-18",
+   "high": 1.16,
+   "id": "0002156859-26-000006",
+   "job": "finance chief",
+   "low": 1.16,
+   "person": "Armstrong Jason J.",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "CLNE",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 10000 1.16"
+   ],
+   "value": 11600,
+   "when": "2026-12-18T12:46:31-05:00"
+  },
+  {
+   "after": 27833.0,
+   "folder": "edgar/data/723646",
+   "from": "2026-12-18",
+   "high": 64.08,
+   "id": "0001370014-26-000006",
+   "job": "director",
+   "low": 64.08,
+   "person": "Kerlin Stanley J",
+   "rank": "insider",
+   "shares": 200.0,
+   "ticker": "FRAF",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 200 64.08"
+   ],
+   "value": 12816,
+   "when": "2026-12-18T14:00:22-05:00"
+  },
+  {
+   "after": 2100.0,
+   "folder": "edgar/data/1569187",
+   "from": "2026-12-16",
+   "high": 5.93,
+   "id": "0001569187-26-000190",
+   "job": "director",
+   "low": 5.93,
+   "person": "Hirsh David Z.",
+   "rank": "insider",
+   "shares": 2100.0,
+   "ticker": "AHRT",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 2100 5.93"
+   ],
+   "value": 12453,
+   "when": "2026-12-18T16:01:25-05:00"
+  },
+  {
+   "after": 1790420.0,
+   "folder": "edgar/data/1424204",
+   "from": "2026-12-16",
+   "high": 2.15,
+   "id": "0001628280-26-080377",
+   "job": "director",
+   "low": 2.14,
+   "person": "Stansky Michael P",
+   "rank": "insider",
+   "shares": 150000.0,
+   "ticker": "TLSI",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-16 100000 2.14",
+    "2026-12-18 50000 2.15"
+   ],
+   "value": 321500,
+   "when": "2026-12-18T16:03:35-05:00"
+  },
+  {
+   "after": 206682.0,
+   "folder": "edgar/data/1134115",
+   "from": "2026-12-16",
+   "high": 1.17,
+   "id": "0001123292-26-001707",
+   "job": "chief executive",
+   "low": 1.17,
+   "person": "Wiens David Victor",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "THM",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 10000 1.17"
+   ],
+   "value": 11700,
+   "when": "2026-12-18T16:12:11-05:00"
+  },
+  {
+   "after": 100000.345,
+   "folder": "edgar/data/1287032",
+   "from": "2026-12-16",
+   "high": 1.07,
+   "id": "0001315319-26-000004",
+   "job": "director",
+   "low": 1.07,
+   "person": "Stark Eugene S",
+   "rank": "insider",
+   "shares": 25000.0,
+   "ticker": "PSEC",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 25000 1.07"
+   ],
+   "value": 26750,
+   "when": "2026-12-18T16:13:11-05:00"
+  },
+  {
+   "after": 18271.0,
+   "folder": "edgar/data/2124732",
+   "from": "2026-12-11",
+   "high": 1.21,
+   "id": "0001140361-26-048858",
+   "job": "executive",
+   "low": 1.21,
+   "person": "Canning John Charles",
+   "rank": "insider",
+   "shares": 12396.0,
+   "ticker": "FEMY",
+   "to": "2026-12-11",
+   "trades": [
+    "2026-12-11 12396 1.21"
+   ],
+   "value": 14999,
+   "when": "2026-12-18T16:15:14-05:00"
+  },
+  {
+   "after": 97113.0,
+   "folder": "edgar/data/1212502",
+   "from": "2026-12-16",
+   "high": 4.0273,
+   "id": "0001214659-26-015640",
+   "job": "director",
+   "low": 3.7013,
+   "person": "AULT MILTON C III",
+   "rank": "insider",
+   "shares": 7600.0,
+   "ticker": "DCM",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-16 100 4.015",
+    "2026-12-16 4100 4.0273",
+    "2026-12-17 3000 3.8941",
+    "2026-12-17 400 3.7013"
+   ],
+   "value": 30076,
+   "when": "2026-12-18T16:30:14-05:00"
+  },
+  {
+   "after": 9179243.0,
+   "folder": "edgar/data/1792547",
+   "from": "2026-12-17",
+   "high": 0.79,
+   "id": "0001792549-26-000043",
+   "job": "large shareholder",
+   "low": 0.76,
+   "person": "Topline Capital Management, LLC",
+   "rank": "investor",
+   "shares": 1490423.0,
+   "ticker": "ZVIA",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 699734 0.76",
+    "2026-12-18 790689 0.79"
+   ],
+   "value": 1156442,
+   "when": "2026-12-18T16:39:31-05:00"
+  },
+  {
+   "after": 33228.0,
+   "folder": "edgar/data/1825088",
+   "from": "2026-12-18",
+   "high": 6.73,
+   "id": "0000897069-26-002064",
+   "job": "director",
+   "low": 6.73,
+   "person": "Sturm Len",
+   "rank": "insider",
+   "shares": 1500.0,
+   "ticker": "DFH",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 1500 6.73"
+   ],
+   "value": 10095,
+   "when": "2026-12-18T16:40:00-05:00"
+  },
+  {
+   "after": 942106.0,
+   "folder": "edgar/data/744825",
+   "from": "2026-12-16",
+   "high": 1.05,
+   "id": "0001437749-26-040306",
+   "job": "chairman",
+   "low": 1.03,
+   "person": "Stachowiak Raymond C",
+   "rank": "boss",
+   "shares": 54269.0,
+   "ticker": "AMS",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-16 34474 1.03",
+    "2026-12-17 19795 1.05"
+   ],
+   "value": 56293,
+   "when": "2026-12-18T16:44:46-05:00"
+  },
+  {
+   "after": 9179243.0,
+   "folder": "edgar/data/1754074",
+   "from": "2026-12-17",
+   "high": 0.79,
+   "id": "0001754074-26-000006",
+   "job": "large shareholder",
+   "low": 0.76,
+   "person": "Topline Capital Partners, LP",
+   "rank": "investor",
+   "shares": 1490423.0,
+   "ticker": "ZVIA",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 699734 0.76",
+    "2026-12-18 790689 0.79"
+   ],
+   "value": 1156442,
+   "when": "2026-12-18T16:51:46-05:00"
+  },
+  {
+   "after": 1085907.0,
+   "folder": "edgar/data/887396",
+   "from": "2026-12-14",
+   "high": 3.0429,
+   "id": "0001072613-26-000974",
+   "job": "director",
+   "low": 2.9237,
+   "person": "Mulacek Phil E",
+   "rank": "insider",
+   "shares": 25072.0,
+   "ticker": "EP",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-14 20179 2.9237",
+    "2026-12-15 882 2.9665",
+    "2026-12-16 3192 3.0429",
+    "2026-12-17 819 3.0281"
+   ],
+   "value": 73807,
+   "when": "2026-12-18T17:00:26-05:00"
+  },
+  {
+   "after": 572419.0,
+   "folder": "edgar/data/1708527",
+   "from": "2026-12-17",
+   "high": 1.07,
+   "id": "0001104659-26-139192",
+   "job": "director",
+   "low": 1.07,
+   "person": "RAKIN KEVIN",
+   "rank": "insider",
+   "shares": 300000.0,
+   "ticker": "ELUT",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 300000 1.07"
+   ],
+   "value": 321000,
+   "when": "2026-12-18T17:00:47-05:00"
+  },
+  {
+   "after": 1433.0,
+   "folder": "edgar/data/1242645",
+   "from": "2026-12-17",
+   "high": 30.83,
+   "id": "0001193125-26-503415",
+   "job": "director",
+   "low": 30.83,
+   "person": "ALLEN GREGORY R",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "FMAO",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 1000 30.83"
+   ],
+   "value": 30830,
+   "when": "2026-12-18T17:08:26-05:00"
+  },
+  {
+   "after": 7500.0,
+   "folder": "edgar/data/2039454",
+   "from": "2026-12-16",
+   "high": 177.98,
+   "id": "0002039454-26-000009",
+   "job": "director",
+   "low": 177.98,
+   "person": "Fouts John Louis",
+   "rank": "insider",
+   "shares": 2500.0,
+   "ticker": "IESC",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 2500 177.98"
+   ],
+   "value": 444950,
+   "when": "2026-12-18T17:25:34-05:00"
+  },
+  {
+   "after": 782394.0,
+   "folder": "edgar/data/1568194",
+   "from": "2026-12-16",
+   "high": 4.54,
+   "id": "0001104659-26-139213",
+   "job": "executive",
+   "low": 4.54,
+   "person": "Forman Michael C.",
+   "rank": "insider",
+   "shares": 160599.0,
+   "ticker": "FSCO",
+   "to": "2026-12-16",
+   "trades": [
+    "2026-12-16 53533 4.54"
+   ],
+   "value": 729119,
+   "when": "2026-12-18T17:29:12-05:00"
+  },
+  {
+   "after": 51956.51,
+   "folder": "edgar/data/792966",
+   "from": "2026-12-17",
+   "high": 30.96,
+   "id": "0001193125-26-503467",
+   "job": "director",
+   "low": 30.9,
+   "person": "Vernon David P",
+   "rank": "insider",
+   "shares": 808.0,
+   "ticker": "FMAO",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 134 30.91",
+    "2026-12-17 20 30.9",
+    "2026-12-17 654 30.96"
+   ],
+   "value": 25008,
+   "when": "2026-12-18T17:32:20-05:00"
+  },
+  {
+   "after": 2954773.0,
+   "folder": "edgar/data/1865200",
+   "from": "2026-12-16",
+   "high": 4.427,
+   "id": "0001865200-26-000116",
+   "job": "director",
+   "low": 4.065,
+   "person": "Sarowitz Steven I",
+   "rank": "insider",
+   "shares": 622636.0,
+   "ticker": "ANGX",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-16 228330 4.065",
+    "2026-12-17 394306 4.427"
+   ],
+   "value": 2673754,
+   "when": "2026-12-18T17:46:18-05:00"
+  },
+  {
+   "after": 258301.0,
+   "folder": "edgar/data/1358538",
+   "from": "2026-12-16",
+   "high": 45.55,
+   "id": "0001213900-26-131061",
+   "job": "chief executive and chairman",
+   "low": 42.99,
+   "person": "Lorber David A",
+   "rank": "boss",
+   "shares": 4447.0,
+   "ticker": "PFX",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-16 101 42.99",
+    "2026-12-16 30 43.02",
+    "2026-12-16 665 45.34",
+    "2026-12-17 223 43",
+    "2026-12-17 256 44.34",
+    "2026-12-17 300 43.74",
+    "2026-12-18 1772 44.54",
+    "2026-12-18 300 45.55",
+    "2026-12-18 800 43"
+   ],
+   "value": 196836,
+   "when": "2026-12-18T18:52:57-05:00"
+  },
+  {
+   "after": 9846074.0,
+   "folder": "edgar/data/1370755",
+   "from": "2026-12-17",
+   "high": 3.71,
+   "id": "0001510281-26-000558",
+   "job": "large shareholder",
+   "low": 3.71,
+   "person": "Saba Capital Management, L.P.",
+   "rank": "investor",
+   "shares": 304236.0,
+   "ticker": "TCPC",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 304236 3.71"
+   ],
+   "value": 1128716,
+   "when": "2026-12-18T19:57:25-05:00"
+  },
+  {
+   "after": 69607000.0,
+   "folder": "edgar/data/1067983",
+   "from": "2026-12-16",
+   "high": 81.9691,
+   "id": "0001193125-26-503585",
+   "job": "large shareholder",
+   "low": 79.3953,
+   "person": "BERKSHIRE HATHAWAY INC",
+   "rank": "investor",
+   "shares": 3815762.0,
+   "ticker": "DAL",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-16 740290 79.3953",
+    "2026-12-17 288396 79.3968",
+    "2026-12-17 377258 79.9921",
+    "2026-12-18 1.96106e+06 81.6324",
+    "2026-12-18 174381 80.2218",
+    "2026-12-18 274376 81.9691"
+   ],
+   "value": 308416553,
+   "when": "2026-12-18T20:54:04-05:00"
+  },
+  {
+   "after": 300000.0,
+   "folder": "edgar/data/1840143",
+   "from": "2026-12-18",
+   "high": 0.99,
+   "id": "0001213900-26-131091",
+   "job": "director",
+   "low": 0.99,
+   "person": "Evans Allan Thomas",
+   "rank": "insider",
+   "shares": 100000.0,
+   "ticker": "XTIA",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 100000 0.99"
+   ],
+   "value": 99000,
+   "when": "2026-12-21T06:04:03-05:00"
+  },
+  {
+   "after": 92420120.0,
+   "folder": "edgar/data/1501343",
+   "from": "2026-12-17",
+   "high": 0.1253,
+   "id": "0001193125-26-503770",
+   "job": "finance chief",
+   "low": 0.1236,
+   "person": "Yang Donghao",
+   "rank": "boss",
+   "shares": 1413280.0,
+   "ticker": "YSG",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 706640 0.1253",
+    "2026-12-18 706640 0.1236"
+   ],
+   "value": 175883,
+   "when": "2026-12-21T06:15:14-05:00"
+  },
+  {
+   "after": 751659.0,
+   "folder": "edgar/data/1326633",
+   "from": "2026-12-17",
+   "high": 5.2696,
+   "id": "0001437749-26-040376",
+   "job": "director",
+   "low": 5.2696,
+   "person": "Abraham Spencer",
+   "rank": "insider",
+   "shares": 19000.0,
+   "ticker": "UEC",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 19000 5.2696"
+   ],
+   "value": 100122,
+   "when": "2026-12-21T06:30:14-05:00"
+  },
+  {
+   "after": 43887420.0,
+   "folder": "edgar/data/1266806",
+   "from": "2026-12-17",
+   "high": 1.39,
+   "id": "0001753926-26-002460",
+   "job": "director",
+   "low": 1.35,
+   "person": "Williams Gregg",
+   "rank": "insider",
+   "shares": 24188.0,
+   "ticker": "VANI",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 22420 1.39",
+    "2026-12-18 1768 1.35"
+   ],
+   "value": 33551,
+   "when": "2026-12-21T08:00:07-05:00"
+  },
+  {
+   "after": 9131.0,
+   "folder": "edgar/data/1108134",
+   "from": "2026-12-18",
+   "high": 27.075,
+   "id": "0001628280-26-080546",
+   "job": "director",
+   "low": 27.075,
+   "person": "Rosengren Eric S",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "BBT",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 1000 27.075"
+   ],
+   "value": 27075,
+   "when": "2026-12-21T08:38:07-05:00"
+  },
+  {
+   "after": 482377.0,
+   "folder": "edgar/data/1583731",
+   "from": "2026-12-18",
+   "high": 1.7455,
+   "id": "0001140361-26-048942",
+   "job": "finance chief",
+   "low": 1.7455,
+   "person": "Srivisal John",
+   "rank": "boss",
+   "shares": 170000.0,
+   "ticker": "TROX",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 170000 1.7455"
+   ],
+   "value": 296735,
+   "when": "2026-12-21T08:45:06-05:00"
+  },
+  {
+   "after": 128787.363,
+   "folder": "edgar/data/1156041",
+   "from": "2026-12-17",
+   "high": 0.5302,
+   "id": "0001493152-26-057583",
+   "job": "director",
+   "low": 0.5097,
+   "person": "Bailey Robert J.",
+   "rank": "insider",
+   "shares": 22912.363,
+   "ticker": "AGIG",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 14700 0.5302",
+    "2026-12-17 3912.36 0.5112",
+    "2026-12-17 4300 0.5097"
+   ],
+   "value": 11986,
+   "when": "2026-12-21T08:59:59-05:00"
+  },
+  {
+   "after": 133520.0,
+   "folder": "edgar/data/1156041",
+   "from": "2026-12-17",
+   "high": 0.51,
+   "id": "0001493152-26-057584",
+   "job": "director",
+   "low": 0.505,
+   "person": "LONGO PETER F.",
+   "rank": "insider",
+   "shares": 24604.0,
+   "ticker": "AGIG",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 9604 0.505",
+    "2026-12-18 15000 0.51"
+   ],
+   "value": 12500,
+   "when": "2026-12-21T09:00:01-05:00"
+  },
+  {
+   "after": 11783.0,
+   "folder": "edgar/data/944745",
+   "from": "2026-12-21",
+   "high": 24.565,
+   "id": "0001193125-26-504574",
+   "job": "large shareholder",
+   "low": 24.565,
+   "person": "Weaks Nathan E",
+   "rank": "investor",
+   "shares": 500.0,
+   "ticker": "CIVB",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 500 24.565"
+   ],
+   "value": 12282,
+   "when": "2026-12-21T10:12:44-05:00"
+  },
+  {
+   "after": 36140.0,
+   "folder": "edgar/data/1246206",
+   "from": "2026-12-18",
+   "high": 19.885,
+   "id": "0001104659-26-139499",
+   "job": "executive",
+   "low": 19.885,
+   "person": "EVANGELISTA PAUL A",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "NBBK",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 1000 19.885"
+   ],
+   "value": 19885,
+   "when": "2026-12-21T11:43:13-05:00"
+  },
+  {
+   "after": 1375.0,
+   "folder": "edgar/data/811589",
+   "from": "2026-12-18",
+   "high": 55.2328,
+   "id": "0000811589-26-000171",
+   "job": "director",
+   "low": 55.2328,
+   "person": "Nevin Katharine Caldwell",
+   "rank": "insider",
+   "shares": 281.0,
+   "ticker": "FBNC",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 281 55.2328"
+   ],
+   "value": 15520,
+   "when": "2026-12-21T14:21:49-05:00"
+  },
+  {
+   "after": 40956.0,
+   "folder": "edgar/data/1284509",
+   "from": "2026-12-18",
+   "high": 17.31,
+   "id": "0001193125-26-505192",
+   "job": "director",
+   "low": 17.31,
+   "person": "MELCHER PATRICIA B",
+   "rank": "insider",
+   "shares": 6000.0,
+   "ticker": "NOV",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 6000 17.31"
+   ],
+   "value": 103860,
+   "when": "2026-12-21T15:48:07-05:00"
+  },
+  {
+   "after": 227248.0,
+   "folder": "edgar/data/1156041",
+   "from": "2026-12-17",
+   "high": 0.56,
+   "id": "0001493152-26-057654",
+   "job": "chief executive",
+   "low": 0.55,
+   "person": "Gillespie Edward Oliver",
+   "rank": "boss",
+   "shares": 25000.0,
+   "ticker": "AGIG",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 10000 0.55",
+    "2026-12-18 15000 0.56"
+   ],
+   "value": 13900,
+   "when": "2026-12-21T16:05:21-05:00"
+  },
+  {
+   "after": 3701421.0,
+   "folder": "edgar/data/785557",
+   "from": "2026-12-17",
+   "high": 1.9498,
+   "id": "0001104659-26-139612",
+   "job": "large shareholder",
+   "low": 1.9498,
+   "person": "WYNNEFIELD PARTNERS SMALL CAP VALUE LP",
+   "rank": "investor",
+   "shares": 15000.0,
+   "ticker": "DLHC",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 6000 1.9498",
+    "2026-12-17 9000 1.9498"
+   ],
+   "value": 29247,
+   "when": "2026-12-21T16:15:17-05:00"
+  },
+  {
+   "after": 1307.0,
+   "folder": "edgar/data/1108134",
+   "from": "2026-12-17",
+   "high": 27.1,
+   "id": "0001628280-26-080674",
+   "job": "director",
+   "low": 26.86,
+   "person": "Hill Willard I JR",
+   "rank": "insider",
+   "shares": 1000.0,
+   "ticker": "BBT",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 500 27.1",
+    "2026-12-18 500 26.86"
+   ],
+   "value": 26980,
+   "when": "2026-12-21T16:16:01-05:00"
+  },
+  {
+   "after": 18935.0,
+   "folder": "edgar/data/2144356",
+   "from": "2026-12-17",
+   "high": 5.965,
+   "id": "0001819810-26-000149",
+   "job": "director",
+   "low": 5.965,
+   "person": "Heston Gregory L",
+   "rank": "insider",
+   "shares": 4000.0,
+   "ticker": "RDW",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 4000 5.965"
+   ],
+   "value": 23860,
+   "when": "2026-12-21T16:25:11-05:00"
+  },
+  {
+   "after": 169673.0,
+   "folder": "edgar/data/2040319",
+   "from": "2026-12-17",
+   "high": 85.01,
+   "id": "0001193125-26-505334",
+   "job": "executive",
+   "low": 85.01,
+   "person": "Buckley Peter J.",
+   "rank": "insider",
+   "shares": 62799.0,
+   "ticker": "CRH",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 62799 85.01"
+   ],
+   "value": 5338543,
+   "when": "2026-12-21T16:30:04-05:00"
+  },
+  {
+   "after": 3143736.0,
+   "folder": "edgar/data/1865200",
+   "from": "2026-12-18",
+   "high": 4.447,
+   "id": "0001865200-26-000123",
+   "job": "director",
+   "low": 4.447,
+   "person": "Sarowitz Steven I",
+   "rank": "insider",
+   "shares": 188963.0,
+   "ticker": "ANGX",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 188963 4.447"
+   ],
+   "value": 840318,
+   "when": "2026-12-21T16:49:29-05:00"
+  },
+  {
+   "after": 9491504.0,
+   "folder": "edgar/data/827054",
+   "from": "2026-12-18",
+   "high": 63.8,
+   "id": "0001181928-26-000044",
+   "job": "chief executive and chairman",
+   "low": 63.6,
+   "person": "Sanghi Steve",
+   "rank": "boss",
+   "shares": 31000.0,
+   "ticker": "MCHP",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 1000 63.6",
+    "2026-12-18 30000 63.8"
+   ],
+   "value": 1977600,
+   "when": "2026-12-21T16:53:06-05:00"
+  },
+  {
+   "after": 20000.0,
+   "folder": "edgar/data/2152526",
+   "from": "2026-12-17",
+   "high": 2.1798,
+   "id": "0001628280-26-080714",
+   "job": "finance chief",
+   "low": 2.1798,
+   "person": "Greer Dustin Yoshio",
+   "rank": "boss",
+   "shares": 20000.0,
+   "ticker": "SATL",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 20000 2.1798"
+   ],
+   "value": 43596,
+   "when": "2026-12-21T17:03:04-05:00"
+  },
+  {
+   "after": 665000.0,
+   "folder": "edgar/data/1812044",
+   "from": "2026-12-18",
+   "high": 5.45,
+   "id": "0001812044-26-000007",
+   "job": "director",
+   "low": 4.99,
+   "person": "Meslow Andrew",
+   "rank": "insider",
+   "shares": 15000.0,
+   "ticker": "VRA",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-18 5000 5.45",
+    "2026-12-21 5000 4.99",
+    "2026-12-21 5000 5.39"
+   ],
+   "value": 79150,
+   "when": "2026-12-21T17:14:21-05:00"
+  },
+  {
+   "after": 2586149.0,
+   "folder": "edgar/data/1356974",
+   "from": "2026-12-17",
+   "high": 25.1925,
+   "id": "0001193125-26-505619",
+   "job": "director",
+   "low": 25.1925,
+   "person": "Coliseum Capital Management, LLC",
+   "rank": "insider",
+   "shares": 67163.0,
+   "ticker": "UTI",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 67163 25.1925"
+   ],
+   "value": 1692004,
+   "when": "2026-12-21T17:23:28-05:00"
+  },
+  {
+   "after": 74241.0,
+   "folder": "edgar/data/1103016",
+   "from": "2026-12-18",
+   "high": 0.6971,
+   "id": "0001582328-26-000019",
+   "job": "chief executive",
+   "low": 0.6499,
+   "person": "DIXON ROBERT E",
+   "rank": "boss",
+   "shares": 20000.0,
+   "ticker": "MKZR",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-18 1029 0.6499",
+    "2026-12-21 18971 0.6971"
+   ],
+   "value": 13893,
+   "when": "2026-12-21T17:31:26-05:00"
+  },
+  {
+   "after": 648379.0,
+   "folder": "edgar/data/2141914",
+   "from": "2026-12-17",
+   "high": 2.77,
+   "id": "0001536588-26-000057",
+   "job": "large shareholder",
+   "low": 2.69,
+   "person": "AJB Investment Fund II, LP",
+   "rank": "investor",
+   "shares": 5531.0,
+   "ticker": "JCTC",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-17 1690 2.7",
+    "2026-12-17 2000 2.69",
+    "2026-12-18 844 2.75",
+    "2026-12-21 898 2.77",
+    "2026-12-21 99 2.75"
+   ],
+   "value": 15024,
+   "when": "2026-12-21T17:36:11-05:00"
+  },
+  {
+   "after": 2242899.0,
+   "folder": "edgar/data/1218683",
+   "from": "2026-12-17",
+   "high": 2.7,
+   "id": "0000912282-26-001711",
+   "job": "executive",
+   "low": 1.8644,
+   "person": "Endeavor Blockchain, LLC",
+   "rank": "insider",
+   "shares": 49100.0,
+   "ticker": "BGDE",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-17 1000 1.8644",
+    "2026-12-18 40000 2.7",
+    "2026-12-18 8100 2.2129"
+   ],
+   "value": 127789,
+   "when": "2026-12-21T18:17:26-05:00"
+  },
+  {
+   "after": 288888.0,
+   "folder": "edgar/data/1829608",
+   "from": "2026-12-21",
+   "high": 3.4992,
+   "id": "0000912282-26-001712",
+   "job": "executive",
+   "low": 3.4992,
+   "person": "ROBERTS BRIAN KENNETH",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "RZLT",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 10000 3.4992"
+   ],
+   "value": 34992,
+   "when": "2026-12-21T18:26:03-05:00"
+  },
+  {
+   "after": 27044621.0,
+   "folder": "edgar/data/2023628",
+   "from": "2026-12-17",
+   "high": 0.5,
+   "id": "0001213900-26-131509",
+   "job": "large shareholder",
+   "low": 0.5,
+   "person": "SUBIN NEIL S",
+   "rank": "investor",
+   "shares": 5000000.0,
+   "ticker": "OPTU",
+   "to": "2026-12-17",
+   "trades": [
+    "2026-12-17 5e+06 0.5"
+   ],
+   "value": 2500000,
+   "when": "2026-12-21T18:57:29-05:00"
+  },
+  {
+   "after": 4213068.0,
+   "folder": "edgar/data/1714043",
+   "from": "2026-12-17",
+   "high": 2.8993,
+   "id": "0000902664-26-004924",
+   "job": "large shareholder",
+   "low": 2.8499,
+   "person": "Gates Capital Management, Inc.",
+   "rank": "investor",
+   "shares": 504869.0,
+   "ticker": "XBP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-17 154869 2.8499",
+    "2026-12-21 350000 2.8993"
+   ],
+   "value": 1456116,
+   "when": "2026-12-21T19:05:28-05:00"
+  },
+  {
+   "after": 75651.0,
+   "folder": "edgar/data/1199012",
+   "from": "2026-12-21",
+   "high": 14.75,
+   "id": "0001199012-26-000015",
+   "job": "finance chief",
+   "low": 14.75,
+   "person": "GREENWOOD RANDALL M",
+   "rank": "boss",
+   "shares": 949.0,
+   "ticker": "UBCP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 949 14.75"
+   ],
+   "value": 13998,
+   "when": "2026-12-22T08:52:10-05:00"
+  },
+  {
+   "after": 53307.0,
+   "folder": "edgar/data/1203247",
+   "from": "2026-12-21",
+   "high": 14.75,
+   "id": "0001199012-26-000016",
+   "job": "executive",
+   "low": 14.75,
+   "person": "HOOPINGARNER JOHN M",
+   "rank": "insider",
+   "shares": 698.0,
+   "ticker": "UBCP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 698 14.75"
+   ],
+   "value": 10296,
+   "when": "2026-12-22T08:58:27-05:00"
+  },
+  {
+   "after": 51117808.0,
+   "folder": "edgar/data/1715497",
+   "from": "2026-12-21",
+   "high": 4.9985,
+   "id": "0001628280-26-080780",
+   "job": "director",
+   "low": 4.9985,
+   "person": "Troim Tor Olav",
+   "rank": "insider",
+   "shares": 500000.0,
+   "ticker": "BORR",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 500000 4.9985"
+   ],
+   "value": 2499250,
+   "when": "2026-12-22T08:59:22-05:00"
+  },
+  {
+   "after": 111955.0,
+   "folder": "edgar/data/1355961",
+   "from": "2026-12-21",
+   "high": 14.75,
+   "id": "0001199012-26-000017",
+   "job": "director",
+   "low": 14.75,
+   "person": "Glessner Gary W",
+   "rank": "insider",
+   "shares": 3953.0,
+   "ticker": "UBCP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 3953 14.75"
+   ],
+   "value": 58307,
+   "when": "2026-12-22T09:01:48-05:00"
+  },
+  {
+   "after": 145570.0,
+   "folder": "edgar/data/1199051",
+   "from": "2026-12-21",
+   "high": 14.75,
+   "id": "0001199012-26-000019",
+   "job": "chief executive and chairman",
+   "low": 14.75,
+   "person": "EVERSON SCOTT A",
+   "rank": "boss",
+   "shares": 1659.0,
+   "ticker": "UBCP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 1659 14.75"
+   ],
+   "value": 24470,
+   "when": "2026-12-22T09:13:38-05:00"
+  },
+  {
+   "after": 18761.0,
+   "folder": "edgar/data/2131458",
+   "from": "2026-12-21",
+   "high": 14.75,
+   "id": "0001199012-26-000020",
+   "job": "director",
+   "low": 14.75,
+   "person": "Ball Erin S",
+   "rank": "insider",
+   "shares": 950.0,
+   "ticker": "UBCP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 950 14.75"
+   ],
+   "value": 14012,
+   "when": "2026-12-22T09:16:49-05:00"
+  },
+  {
+   "after": 55638.0,
+   "folder": "edgar/data/2133795",
+   "from": "2026-12-21",
+   "high": 14.75,
+   "id": "0001199012-26-000021",
+   "job": "director",
+   "low": 14.75,
+   "person": "Clark Jonathan CHASE",
+   "rank": "insider",
+   "shares": 2171.0,
+   "ticker": "UBCP",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 2171 14.75"
+   ],
+   "value": 32022,
+   "when": "2026-12-22T09:20:55-05:00"
+  },
+  {
+   "after": 15934.0,
+   "folder": "edgar/data/1357971",
+   "from": "2026-12-18",
+   "high": 8.17,
+   "id": "0001104659-26-139953",
+   "job": "director",
+   "low": 8.17,
+   "person": "Farrell Patrick J",
+   "rank": "insider",
+   "shares": 3475.0,
+   "ticker": "ESOA",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 3475 8.17"
+   ],
+   "value": 28391,
+   "when": "2026-12-22T10:25:26-05:00"
+  },
+  {
+   "after": 20227.494,
+   "folder": "edgar/data/712534",
+   "from": "2026-12-21",
+   "high": 32.64,
+   "id": "0001698638-26-000012",
+   "job": "director",
+   "low": 32.64,
+   "person": "FISHER MICHAEL J",
+   "rank": "insider",
+   "shares": 460.0,
+   "ticker": "FRME",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 460 32.64"
+   ],
+   "value": 15014,
+   "when": "2026-12-22T12:03:13-05:00"
+  },
+  {
+   "after": 7267698.0,
+   "folder": "edgar/data/2068530",
+   "from": "2026-12-18",
+   "high": 0.3976,
+   "id": "0001104659-26-140009",
+   "job": "large shareholder",
+   "low": 0.3785,
+   "person": "Coastlands Capital LP",
+   "rank": "investor",
+   "shares": 1765149.0,
+   "ticker": "KTTA",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-18 1.64015e+06 0.3785",
+    "2026-12-21 125000 0.3976"
+   ],
+   "value": 670496,
+   "when": "2026-12-22T12:46:38-05:00"
+  },
+  {
+   "after": 36630.0,
+   "folder": "edgar/data/1482541",
+   "from": "2026-12-22",
+   "high": 2.7293,
+   "id": "0001482541-26-000105",
+   "job": "director",
+   "low": 2.7293,
+   "person": "Scaramucci Anthony",
+   "rank": "insider",
+   "shares": 36630.0,
+   "ticker": "BNC",
+   "to": "2026-12-22",
+   "trades": [
+    "2026-12-22 36630 2.7293"
+   ],
+   "value": 99974,
+   "when": "2026-12-22T16:01:55-05:00"
+  },
+  {
+   "after": 103148.0,
+   "folder": "edgar/data/1808997",
+   "from": "2026-12-21",
+   "high": 16.74,
+   "id": "0001645593-26-000004",
+   "job": "director",
+   "low": 16.74,
+   "person": "Gluchowski Gregory J. Jr.",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "AOUT",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 10000 16.74"
+   ],
+   "value": 167400,
+   "when": "2026-12-22T16:10:44-05:00"
+  },
+  {
+   "after": 726004.0,
+   "folder": "edgar/data/1873951",
+   "from": "2026-12-18",
+   "high": 13.94,
+   "id": "0001193125-26-506871",
+   "job": "president",
+   "low": 13.94,
+   "person": "Mitchell Kevin Andrew",
+   "rank": "boss",
+   "shares": 12510.0,
+   "ticker": "XZO",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 12510 13.94"
+   ],
+   "value": 174389,
+   "when": "2026-12-22T16:16:04-05:00"
+  },
+  {
+   "after": 317283.0,
+   "folder": "edgar/data/2093975",
+   "from": "2026-12-18",
+   "high": 13.94,
+   "id": "0001193125-26-506877",
+   "job": "finance chief",
+   "low": 13.94,
+   "person": "Bulku Suela",
+   "rank": "boss",
+   "shares": 10020.0,
+   "ticker": "XZO",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 10020 13.94"
+   ],
+   "value": 139679,
+   "when": "2026-12-22T16:17:26-05:00"
+  },
+  {
+   "after": 250435.0,
+   "folder": "edgar/data/2094018",
+   "from": "2026-12-18",
+   "high": 13.94,
+   "id": "0001193125-26-506881",
+   "job": "executive",
+   "low": 13.94,
+   "person": "Baker Brook Armstrong",
+   "rank": "insider",
+   "shares": 10020.0,
+   "ticker": "XZO",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 10020 13.94"
+   ],
+   "value": 139679,
+   "when": "2026-12-22T16:18:39-05:00"
+  },
+  {
+   "after": 94213.0,
+   "folder": "edgar/data/1212502",
+   "from": "2026-12-18",
+   "high": 4.2415,
+   "id": "0001214659-26-015707",
+   "job": "director",
+   "low": 4.0197,
+   "person": "AULT MILTON C III",
+   "rank": "insider",
+   "shares": 12000.0,
+   "ticker": "DCM",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-18 2000 4.0197",
+    "2026-12-21 10000 4.2415"
+   ],
+   "value": 50454,
+   "when": "2026-12-22T16:30:11-05:00"
+  },
+  {
+   "after": 6142333.0,
+   "folder": "edgar/data/1800315",
+   "from": "2026-12-18",
+   "high": 30.0,
+   "id": "0001104659-26-140122",
+   "job": "director",
+   "low": 30.0,
+   "person": "Fairmount Funds Management LLC",
+   "rank": "insider",
+   "shares": 333333.0,
+   "ticker": "DMRA",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 333333 30"
+   ],
+   "value": 9999990,
+   "when": "2026-12-22T16:30:16-05:00"
+  },
+  {
+   "after": 0.0,
+   "folder": "edgar/data/1526113",
+   "from": "2026-12-15",
+   "high": 6.002,
+   "id": "0001999371-26-028330",
+   "job": "director",
+   "low": 6.002,
+   "person": "KAUFFMAN ROBERT I",
+   "rank": "insider",
+   "shares": 3110.0,
+   "ticker": "GNL",
+   "to": "2026-12-15",
+   "trades": [
+    "2026-12-15 3110 6.002"
+   ],
+   "value": 18666,
+   "when": "2026-12-22T16:58:55-05:00"
+  },
+  {
+   "after": 7000000.0,
+   "folder": "edgar/data/2127731",
+   "from": "2026-12-21",
+   "high": 6.98,
+   "id": "0000919574-26-008572",
+   "job": "director",
+   "low": 6.98,
+   "person": "Hansson Alexander",
+   "rank": "insider",
+   "shares": 500000.0,
+   "ticker": "NAT",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 500000 6.98"
+   ],
+   "value": 3490000,
+   "when": "2026-12-22T17:12:06-05:00"
+  },
+  {
+   "after": 22500.0,
+   "folder": "edgar/data/1853943",
+   "from": "2026-12-22",
+   "high": 5.219,
+   "id": "0001853943-26-000010",
+   "job": "director",
+   "low": 5.205,
+   "person": "Brockman Ivan",
+   "rank": "insider",
+   "shares": 10000.0,
+   "ticker": "VRA",
+   "to": "2026-12-22",
+   "trades": [
+    "2026-12-22 1630 5.205",
+    "2026-12-22 8370 5.219"
+   ],
+   "value": 52167,
+   "when": "2026-12-22T17:20:06-05:00"
+  },
+  {
+   "after": 118595.0,
+   "folder": "edgar/data/1879016",
+   "from": "2026-12-18",
+   "high": 5.75,
+   "id": "0001654954-26-010797",
+   "job": "finance chief",
+   "low": 5.75,
+   "person": "Neeser Jordan",
+   "rank": "boss",
+   "shares": 11500.0,
+   "ticker": "IE",
+   "to": "2026-12-18",
+   "trades": [
+    "2026-12-18 11500 5.75"
+   ],
+   "value": 66125,
+   "when": "2026-12-22T17:43:28-05:00"
+  },
+  {
+   "after": 45501.0,
+   "folder": "edgar/data/744825",
+   "from": "2026-12-22",
+   "high": 1.08,
+   "id": "0001437749-26-040605",
+   "job": "chief executive",
+   "low": 1.08,
+   "person": "Tagawa Craig Kenji",
+   "rank": "boss",
+   "shares": 10000.0,
+   "ticker": "AMS",
+   "to": "2026-12-22",
+   "trades": [
+    "2026-12-22 10000 1.08"
+   ],
+   "value": 10800,
+   "when": "2026-12-22T17:48:02-05:00"
+  },
+  {
+   "after": 15816514.0,
+   "folder": "edgar/data/2103811",
+   "from": "2026-12-18",
+   "high": 2.1058,
+   "id": "0000919574-26-008574",
+   "job": "large shareholder",
+   "low": 1.9976,
+   "person": "GordonMD Global Investments LP",
+   "rank": "investor",
+   "shares": 153761.0,
+   "ticker": "PYXS",
+   "to": "2026-12-22",
+   "trades": [
+    "2026-12-18 115000 2.1058",
+    "2026-12-21 7661 2",
+    "2026-12-22 31100 1.9976"
+   ],
+   "value": 319614,
+   "when": "2026-12-22T18:33:53-05:00"
+  },
+  {
+   "after": 978828.0,
+   "folder": "edgar/data/744825",
+   "from": "2026-12-18",
+   "high": 1.1,
+   "id": "0001437749-26-040617",
+   "job": "chairman",
+   "low": 1.05,
+   "person": "Stachowiak Raymond C",
+   "rank": "boss",
+   "shares": 36722.0,
+   "ticker": "AMS",
+   "to": "2026-12-22",
+   "trades": [
+    "2026-12-18 26497 1.1",
+    "2026-12-21 8612 1.05",
+    "2026-12-22 1613 1.05"
+   ],
+   "value": 39883,
+   "when": "2026-12-22T18:57:03-05:00"
+  },
+  {
+   "after": 13580.0,
+   "folder": "edgar/data/1733939",
+   "from": "2026-12-22",
+   "high": 36.82,
+   "id": "0001193125-26-507099",
+   "job": "director",
+   "low": 36.82,
+   "person": "Bakst Evan",
+   "rank": "insider",
+   "shares": 13580.0,
+   "ticker": "PSUS",
+   "to": "2026-12-22",
+   "trades": [
+    "2026-12-22 13580 36.82"
+   ],
+   "value": 500016,
+   "when": "2026-12-22T19:19:04-05:00"
+  },
+  {
+   "after": 9869672.0,
+   "folder": "edgar/data/1370755",
+   "from": "2026-12-21",
+   "high": 3.93,
+   "id": "0001510281-26-000569",
+   "job": "large shareholder",
+   "low": 3.93,
+   "person": "Saba Capital Management, L.P.",
+   "rank": "investor",
+   "shares": 23598.0,
+   "ticker": "TCPC",
+   "to": "2026-12-21",
+   "trades": [
+    "2026-12-21 23598 3.93"
+   ],
+   "value": 92740,
+   "when": "2026-12-22T20:38:35-05:00"
+  }
+ ],
+ "read_to": "2026-12-23T06:03:29-05:00",
+ "seen": {
+  "0001046179-26-000882": "2026-12-23T06:00:31-05:00",
+  "0001046179-26-000883": "2026-12-23T06:00:38-05:00",
+  "0001178913-26-005854": "2026-12-23T06:00:32-05:00",
+  "0001193125-26-507226": "2026-12-23T06:00:25-05:00",
+  "0001418953-26-000011": "2026-12-23T06:03:29-05:00"
+ },
+ "sent": [
+  {
+   "day": "2026-12-15",
+   "person": "Wininger Shai",
+   "ticker": "LMND",
+   "value": 1010240
+  },
+  {
+   "day": "2026-12-15",
+   "person": "Legorreta Pablo G.",
+   "ticker": "PROK",
+   "value": 28749998
+  },
+  {
+   "day": "2026-12-15",
+   "person": "Malka Meyer",
+   "ticker": "HOOD",
+   "value": 14941777
+  },
+  {
+   "day": "2026-12-15",
+   "person": "Control Empresarial de Capitales S.A. de C.V.",
+   "ticker": "PROK",
+   "value": 10000000
+  },
+  {
+   "day": "2026-12-15",
+   "person": "Liberty 77 Capital L.P.",
+   "ticker": "FLG",
+   "value": 50081935
+  },
+  {
+   "day": "2026-12-16",
+   "people": 3,
+   "ticker": "MTDR"
+  },
+  {
+   "day": "2026-12-16",
+   "person": "Appel Shelley F",
+   "ticker": "MTDR",
+   "value": 43903
+  },
+  {
+   "day": "2026-12-16",
+   "person": "Foran Joseph Wm",
+   "ticker": "MTDR",
+   "value": 190475
+  },
+  {
+   "day": "2026-12-16",
+   "person": "Ehrman Monika U",
+   "ticker": "MTDR",
+   "value": 18245
+  },
+  {
+   "day": "2026-12-17",
+   "people": 3,
+   "ticker": "EQBK"
+  },
+  {
+   "day": "2026-12-17",
+   "person": "Sems Richard M",
+   "ticker": "EQBK",
+   "value": 29687
+  },
+  {
+   "day": "2026-12-17",
+   "person": "Schlehuber Lisa Ann",
+   "ticker": "EQBK",
+   "value": 200196
+  },
+  {
+   "day": "2026-12-17",
+   "person": "Rogerson Donald Scott",
+   "ticker": "EQBK",
+   "value": 62115
+  },
+  {
+   "day": "2026-12-17",
+   "person": "Antonoff Lauren",
+   "ticker": "LIF",
+   "value": 515700
+  },
+  {
+   "day": "2026-12-17",
+   "person": "Jardon Michael",
+   "ticker": "XPRO",
+   "value": 257625
+  },
+  {
+   "day": "2026-12-17",
+   "person": "JS Capital Management LLC",
+   "ticker": "PACK",
+   "value": 17363595
+  },
+  {
+   "day": "2026-12-18",
+   "person": "BERKSHIRE HATHAWAY INC",
+   "ticker": "DAL",
+   "value": 308416553
+  },
+  {
+   "day": "2026-12-21",
+   "person": "Sanghi Steve",
+   "ticker": "MCHP",
+   "value": 1977600
+  }
+ ]
+}

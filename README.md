@@ -3,7 +3,8 @@
 **Join the free public channel: [t.me/GuruTradeAlerts](https://t.me/GuruTradeAlerts)**
 
 Posts a Telegram message (to your private chat, a public channel, or both) when a famous investor or a member of the US
-Congress (House or Senate) buys or sells stocks. Data comes free from the SEC
+Congress (House or Senate) buys or sells stocks, or when a company's insiders buy
+its shares. Data comes free from the SEC
 (13F filings), the House Clerk and the Senate's eFD site (trade reports), and
 it runs free on GitHub Actions every 5 minutes.
 
@@ -24,11 +25,39 @@ decision to buy.
    **Settings → Secrets and variables → Actions → New repository secret** and add:
    - `TELEGRAM_BOT_TOKEN`: the token from step 1
    - `TELEGRAM_CHAT_ID`: the number from step 2
-   - `SEC_CONTACT_EMAIL` (optional): an email the SEC can contact about traffic
+   - `SEC_CONTACT_EMAIL`: an email the SEC can contact about traffic. The SEC
+     refuses scripts without one, so the fund and insider alerts need it.
 4. **Test it.** Go to **Actions → Guru trade alerts → Run workflow**, tick
    "Only send a test message", and run. You should get a ✅ message.
 5. **Start tracking.** Run the workflow once more without the tick. It records
    each investor's latest filing; from then on you get a message for every new one.
+
+## Insider purchases
+
+Company insiders (executives, directors and owners of more than 10%) must tell
+the SEC about a trade within two business days, with its date, price and number
+of shares. That's far sooner than Congress (up to 45 days) or the funds' 13F
+filings (up to 45 days after the quarter ends).
+
+`insider_alerts.py` reads each new Form 4, about 600 a day, and sends an alert when:
+
+- 🐋 one investor buys $10 million or more,
+- 👔 a chief executive, finance chief, chairman or president buys $250,000 or more, or
+- 👥 three or more insiders of one company buy within ten days, $250,000 or more together.
+
+In December 2026 that would have been about two alerts a business day. It leaves
+out share awards, purchases planned in advance, share offerings, funds and
+companies worth under $300 million. A smaller top-up by the same person within
+ten days isn't sent again.
+
+The amounts are in `insiders.json`. While `"channel"` there is `false`, these
+alerts go **only to your private chat**. Set it to `true` to post them to the
+public channel too.
+
+It needs the `SEC_CONTACT_EMAIL` secret, because the SEC refuses scripts that
+don't give an email. Company sizes come from the
+[stock calculators' data](https://tinyinvestmenttools.xyz/calculators/companies.json).
+A purchase isn't advice: insiders buy for many reasons, and are often wrong.
 
 ## Read scanned paper filings (optional)
 

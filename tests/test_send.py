@@ -37,6 +37,15 @@ class SendTest(unittest.TestCase):
         self.assertTrue(ga.SEND_ERRORS[0].startswith("TELEGRAM_CHANNEL_ID"))
 
 
+class PrivateTest(unittest.TestCase):
+    @mock.patch.dict(os.environ, {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "123",
+                                  "TELEGRAM_CHANNEL_ID": "@guru_channel"})
+    def test_channel_false_reaches_only_your_chat(self):
+        with mock.patch.object(ga, "_send_one") as send:
+            ga.send_telegram("hello", channel=False)
+        self.assertEqual([c.args[1] for c in send.call_args_list], ["123"])
+
+
 class AnnouncePhotoTest(unittest.TestCase):
     """An announcement given as a file in announcements/ goes out with its picture."""
 
@@ -115,7 +124,8 @@ class AnnouncePhotoTest(unittest.TestCase):
     def test_every_announcement_has_its_picture_and_source(self):
         d = os.path.join(ga.HERE, "announcements")
         for f in os.listdir(d):
-            if f.endswith(".txt") and not f.startswith("zz-test-"):
+            # A .tweet.txt is the text of a post on X, for the picture next to it.
+            if f.endswith(".txt") and not f.endswith(".tweet.txt") and not f.startswith("zz-test-"):
                 stem = f[:-4]
                 for ext in (".png", ".html"):
                     self.assertTrue(os.path.isfile(os.path.join(d, stem + ext)), f"{stem}{ext} is missing")
