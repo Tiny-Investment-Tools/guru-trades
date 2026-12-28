@@ -2,6 +2,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -30,6 +31,13 @@ def filing(person="DOE JANE A", title="Chief Executive Officer", shares=30000, p
 <postTransactionAmounts><sharesOwnedFollowingTransaction><value>{after}</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
 <ownershipNature><directOrIndirectOwnership><value>D</value></directOrIndirectOwnership></ownershipNature></nonDerivativeTransaction>
 </nonDerivativeTable><footnotes><footnote id="F1">{notes}</footnote></footnotes></ownershipDocument></SEC-DOCUMENT>"""
+
+
+def together(*filings):
+    """One filing with the purchases of several."""
+    row = re.compile(r"<nonDerivativeTransaction>.*?</nonDerivativeTransaction>", re.S)
+    rows = "".join(row.search(f).group(0) for f in filings)
+    return row.sub(lambda m: rows, filings[0])
 
 
 class Bot(unittest.TestCase):
@@ -92,6 +100,37 @@ class WhatCounts(Bot):
         self.assertIn("🐋 <b>Large Holdings bought Acme Steel-Works</b> (ACME)\n$20.0 million on 30 Nov", text)
         self.assertIn("Now holds 12.0 million shares, 12.0% of the company, up 20%", text)
         self.assertIn("(next day)", text)
+
+    def test_old_purchases_reported_late_and_two_classes_of_shares(self):
+        # Like Fairfax's Under Armour filing of 28 December 2026.
+        who = {"person": "WATSA V PREM ET AL", "title": "", "officer": 0}
+        a, c = {"security": "Class A Common Stock"}, {"security": "Class C Common Stock"}
+        self.filed.append(("2026-12-28T16:53:59-05:00", "0000000001-26-000001", "4", together(
+            filing(shares=1_000_000, price=5.15, date="2026-05-15", after=9_000_000, **a, **who),
+            filing(shares=4_000_000, price=4.25, date="2026-12-23", after=13_000_000, **a, **who),
+            filing(shares=1_500_000, price=4.20, date="2026-12-24", after=7_000_000, **c, **who))))
+        text, = self.go("2026-12-28T22:00:00+00:00")
+        self.assertIn("🐋 <b>V. Prem Watsa bought Acme Steel-Works</b> (ACME)\n"
+                      "$23.3 million from 23 to 24 Dec, at $4.20–$4.25 a share", text)
+        self.assertIn("Now holds 13.0 million Class A and 7.0 million Class C shares, up 38%", text)
+        self.assertIn("Public 28 Dec, 4:53pm New York time (next business day)", text)
+
+    def test_old_purchases_alone_are_not_news(self):
+        self.file(date="2026-11-23")
+        self.assertEqual(self.go(), [])
+        self.assertIn("1 filed late", self.log)
+
+    def test_waits_are_in_business_days(self):
+        for bought, public, words in (("2026-12-01", "2026-12-01", "same day"), ("2026-12-01", "2026-12-02", "next day"),
+                                      ("2026-12-04", "2026-12-07", "next business day"), ("2026-12-04", "2026-12-08", "2 business days later"),
+                                      ("2026-11-25", "2026-11-27", "next business day"), ("2026-12-31", "2027-01-05", "2 business days later")):
+            with self.subTest(bought=bought, public=public):
+                self.assertIn(f"({words})", ia.public_line([{"when": f"{public}T16:00:00-05:00", "to": bought}]))
+
+    def test_names(self):
+        for sec, ours in {"DOE JANE A": "Jane Doe", "Goncalves Celso L Jr": "Celso Goncalves Jr",
+                          "WATSA V PREM ET AL": "V. Prem Watsa", "SMITH J R": "J. R. Smith"}.items():
+            self.assertEqual(ia.person_name(sec), ours)
 
     def test_a_small_holding_is_not_given_as_all_they_own(self):
         self.file(person="ROE RICHARD", title="", officer=0, director=1, shares=2_000_000, after=2_500_000)

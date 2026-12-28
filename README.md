@@ -46,8 +46,8 @@ filings (up to 45 days after the quarter ends).
 - 👥 three or more insiders of one company buy within ten days, $250,000 or more together.
 
 In December 2026 that would have been about two alerts a business day. It leaves
-out share awards, purchases planned in advance, share offerings, funds and
-companies worth under $300 million. A smaller top-up by the same person within
+out share awards, purchases planned in advance, share offerings, purchases
+reported more than a week late, funds and companies worth under $300 million. A smaller top-up by the same person within
 ten days isn't sent again.
 
 The amounts are in `insiders.json`. `"channel": true` there posts these alerts

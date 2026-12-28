@@ -46,6 +46,10 @@ MAX_FILINGS_PER_RUN = 500
 SETTLE = dt.timedelta(hours=1)  # a filing can show up in the feed a little late
 KEEP_SEEN = dt.timedelta(hours=8)
 SMALL = 10_000  # smaller purchases don't count towards a group
+OLD = dt.timedelta(days=7)  # purchases reported later than this are old news
+# Days the SEC closes besides weekends and federal holidays. Missing one only
+# makes an alert say "2 business days later" instead of "next business day".
+EXTRA_CLOSED = {"2026-12-24"}
 
 DEFAULTS = {"channel": False, "investor": 10_000_000, "boss": 250_000, "group": 250_000,
             "group_people": 3, "group_days": 10, "smallest_company": 300_000_000}
@@ -144,11 +148,19 @@ def parse_filing(text):
 
 # ---------------------------------------------------------------- deciding
 
-def why_not(report, companies, filed):
+def drop_old(report, filed):
+    """Leave out purchases reported long after they were made. They can sit in
+    the same filing as new ones."""
+    new = [b for b in report["buys"] if filed - day(b["date"]) <= OLD]
+    report["late"] = len(report["buys"]) - len(new)
+    report["buys"] = new
+
+
+def why_not(report, companies):
     """Why a filing's purchases don't count, or ""."""
     ticker, buys = clean_ticker(report["ticker"]), report["buys"]
     if not buys:
-        return "no purchases"
+        return "filed late" if report["late"] else "no purchases"
     if ticker not in companies:
         return "not on a main exchange"
     if FUND.search(report["company"]):
@@ -159,8 +171,6 @@ def why_not(report, companies, filed):
         return "planned in advance"
     if NOT_MARKET.search(report["notes"]):
         return "not bought on the market"
-    if (filed - day(max(b["date"] for b in buys))).days > 7:
-        return "filed late"
     prices = [b["price"] for b in buys]
     outstanding = companies[ticker]["shares"]
     bought = sum(b["shares"] for b in buys)
@@ -192,14 +202,18 @@ def rank(owners):
 
 def purchase(report, acc, folder, when):
     """What's kept about a filing's purchases, for this alert and later groups."""
-    buys, accounts = report["buys"], collections.defaultdict(float)
+    buys, accounts, held = report["buys"], collections.defaultdict(float), collections.defaultdict(float)
     for b in buys:
-        accounts[b["account"]] = max(accounts[b["account"]], b["after"])
+        kind = re.search(r"\bclass ([A-Z])\b", b["security"], re.I)
+        key = f"Class {kind.group(1).upper()}" if kind else "", b["account"]
+        accounts[key] = max(accounts[key], b["after"])
+    for (kind, _), shares in accounts.items():
+        held[kind] += shares
     return {"id": acc, "folder": folder, "when": when, "ticker": clean_ticker(report["ticker"]),
             "person": report["owners"][0]["name"] if report["owners"] else "Someone",
             "rank": rank(report["owners"]), "job": job(report["owners"]),
             "value": round(sum(b["shares"] * b["price"] for b in buys)), "shares": sum(b["shares"] for b in buys),
-            "after": sum(accounts.values()), "from": min(b["date"] for b in buys), "to": max(b["date"] for b in buys),
+            "after": sum(held.values()), "held": dict(sorted(held.items())), "from": min(b["date"] for b in buys), "to": max(b["date"] for b in buys),
             "low": min(b["price"] for b in buys), "high": max(b["price"] for b in buys),
             "trades": sorted({f"{b['date']} {b['shares']:g} {b['price']:g}" for b in buys})}
 
@@ -309,10 +323,13 @@ def person_name(name):
     if FIRM.search(name):
         words = [w if "." in w or "/" in w or (len(w) <= 4 and w.upper() != "INC") or not w.isupper() else w.capitalize() for w in words]
         return re.sub(r",? (Inc|LLC|L\.P\.|LP|Corp)\.?$", "", " ".join(words), flags=re.I)
-    words = [w.strip(".,") for w in words]
+    words = [w.strip(".,") for w in re.sub(r"\bet al\b\.?", "", " ".join(words), flags=re.I).split()]
     ending = [w for w in words if w.upper() in ("JR", "SR", "II", "III", "IV")]
     words = [w for w in words if w not in ending]
-    full = [w.capitalize() if w.isupper() and len(w) > 1 else w for w in words[1:2] + words[:1]]
+    given = words[1:2]
+    if len(words) > 2 and len(words[1]) == 1:  # goes by the middle name, like V. Prem Watsa
+        given = [f"{w}." if len(w) == 1 else w for w in words[1:3]]
+    full = [w.capitalize() if w.isupper() and len(w) > 1 and w[-1] != "." else w for w in given + words[:1]]
     return " ".join(full + [e.capitalize() if e.upper() in ("JR", "SR") else e.upper() for e in ending[:1]])
 
 
@@ -332,11 +349,29 @@ def prices_of(ps):
     return f"${a:,.2f}" if f"{a:.2f}" == f"{b:.2f}" else f"${a:,.2f}–${b:,.2f}"
 
 
+def sec_closed(d):
+    """Weekends, federal holidays and EXTRA_CLOSED."""
+    if d.weekday() >= 5 or d.isoformat() in EXTRA_CLOSED:
+        return True
+    # A holiday on a Saturday is kept on the Friday, one on a Sunday on the Monday.
+    kept = [d] + [d + dt.timedelta(days=1)] * (d.weekday() == 4) + [d - dt.timedelta(days=1)] * (d.weekday() == 0)
+    if any((k.month, k.day) in {(1, 1), (6, 19), (7, 4), (11, 11), (12, 25)} for k in kept):
+        return True
+    week = (d.day + 6) // 7
+    if d.weekday() == 0:
+        return (d.month, week) in {(1, 3), (2, 3), (9, 1), (10, 2)} or (d.month == 5 and d.day > 24)
+    return d.weekday() == 3 and (d.month, week) == (11, 4)
+
+
 def public_line(ps):
-    """When the latest filing came out. The SEC's times are New York's."""
+    """When the latest filing came out. The SEC's times are New York's. Waits
+    are in business days, like the two that insiders get."""
     at = dt.datetime.fromisoformat(max(p["when"] for p in ps))
-    gap = (at.date() - day(max(p["to"] for p in ps))).days
-    ago = "same day" if gap == 0 else "next day" if gap == 1 else f"{gap} days later"
+    bought = day(max(p["to"] for p in ps))
+    gap = (at.date() - bought).days
+    working = sum(not sec_closed(bought + dt.timedelta(days=i)) for i in range(1, gap + 1))
+    ago = ("same day" if gap == 0 else "next day" if gap == 1 else "next business day" if working == 1
+           else f"{working} business days later" if working else f"{gap} days later")
     clock = f"{at.hour % 12 or 12}:{at.minute:02}{'am' if at.hour < 12 else 'pm'}"
     return f"Public {short_day(at.date())}, {clock} New York time ({ago})"
 
@@ -366,9 +401,12 @@ def one_message(name, ticker, ps, size, outstanding, investor):
         # says little about what someone owns in all.
         after, bought = ps[-1]["after"], sum(p["shares"] for p in ps)
         if outstanding and 0.05 <= after / outstanding < 1 and after > bought:
-            up = bought / (after - bought)
-            lines.append(f"Now holds {after / 1e6:,.1f} million shares, {after / outstanding:.1%} of the company, "
-                         + (f"up {up:.0%}" if up >= 0.01 else "up less than 1%"))
+            up, held = bought / (after - bought), ps[-1]["held"]
+            if set(held) == {""}:
+                now = f"{after / 1e6:,.1f} million shares, {after / outstanding:.1%} of the company"
+            else:  # it may own other classes too, which the filing needn't say
+                now = " and ".join(f"{n / 1e6:,.1f} million {kind or 'common'}" for kind, n in held.items()) + " shares"
+            lines.append(f"Now holds {now}, " + (f"up {up:.0%}" if up >= 0.01 else "up less than 1%"))
     else:
         lines = [f"👔 <b>{name}’s {ps[0]['job']} bought shares</b> ({ticker})", f"{who} spent {spent}", ""]
     lines.append(public_line(ps))
@@ -458,7 +496,9 @@ def run(get=fetch, now=None):
                 report = parse_filing(text) if isinstance(text, str) else None
             except ET.ParseError:
                 report = None
-            reason = why_not(report, companies, day(when[:10])) if report else "amended" if form != "4" else "unreadable"
+            if report:
+                drop_old(report, day(when[:10]))
+            reason = why_not(report, companies) if report else "amended" if form != "4" else "unreadable"
             reasons[reason or "counted"] += 1
             if not reason:
                 new.append(purchase(report, acc, folder, when))
