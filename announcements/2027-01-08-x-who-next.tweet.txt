@@ -1,0 +1,5 @@
+Who should my bot follow next?
+
+It tracks Berkshire, Ackman, Druckenmiller, Tepper, Li Lu, Klarman, Pabrai and Einhorn. Their next filings are due in mid-February.
+
+Reply with a fund manager. I'll add the most-liked one and credit whoever suggested it.

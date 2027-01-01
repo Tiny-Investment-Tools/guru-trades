@@ -50,6 +50,11 @@ out share awards, purchases planned in advance, share offerings, purchases
 reported more than a week late, funds and companies worth under $300 million. A smaller top-up by the same person within
 ten days isn't sent again.
 
+If other insiders of the same company sold within three days of the purchase,
+and their sales come to at least half of it, the alert says so (⚖️). When the
+sale is only reported after the alert, a follow-up is sent. Sales planned in
+advance, and sales under $250,000, are left out. Sales alone never make an alert.
+
 The amounts are in `insiders.json`. `"channel": true` there posts these alerts
 to the public channel as well as your private chat. Set it to `false` to send
 them **only to your private chat**.
