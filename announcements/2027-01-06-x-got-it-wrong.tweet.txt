@@ -1,0 +1,7 @@
+My bot's first insider alert was wrong.
+
+It said $29.4M of Under Armour. $6.1M of that was bought back in May and only just reported. The recent buying was $23.3M.
+
+Fixed: it now skips purchases reported over a week late.
+
+Free, code included: t.me/GuruTradeAlerts
