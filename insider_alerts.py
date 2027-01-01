@@ -13,6 +13,9 @@ market count, and an alert needs one of these (the amounts are in insiders.json)
   a large one by a chief executive, finance chief, chairman or president,
   or purchases by several insiders of one company within days.
 
+When another insider of the company sells a lot at about the same time, the
+alert says so. If that sale is reported after the alert, a follow-up is sent.
+
 What has been read is kept in insiders_state.json. It changes on most runs, so
 the workflow keeps it in its cache, and it's only saved to the repo when an
 alert goes out or a new day starts.
@@ -47,6 +50,9 @@ SETTLE = dt.timedelta(hours=1)  # a filing can show up in the feed a little late
 KEEP_SEEN = dt.timedelta(hours=8)
 SMALL = 10_000  # smaller purchases don't count towards a group
 OLD = dt.timedelta(days=7)  # purchases reported later than this are old news
+BIG_SALE = 250_000  # smaller sales are never mentioned
+NEAR = dt.timedelta(days=3)  # a sale this close to a purchase is mentioned with it...
+SALE_PART = 0.5  # ...if the sales come to at least this part of the purchase
 # Days the SEC closes besides weekends and federal holidays. Missing one only
 # makes an alert say "2 business days later" instead of "next business day".
 EXTRA_CLOSED = {"2026-12-24"}
@@ -131,18 +137,18 @@ def parse_filing(text):
         r = "reportingOwnerRelationship/"
         owners.append({"name": value(o, "reportingOwnerId/rptOwnerName"), "title": value(o, r + "officerTitle"),
                        "officer": yes(value(o, r + "isOfficer")), "director": yes(value(o, r + "isDirector"))})
-    buys = []
+    buys, sells = [], []
     for t in doc.findall("nonDerivativeTable/nonDerivativeTransaction"):
         a = "transactionAmounts/"
         shares, price = number(value(t, a + "transactionShares")), number(value(t, a + "transactionPricePerShare"))
-        if (value(t, "transactionCoding/transactionCode") == "P" and shares * price > 0
-                and value(t, a + "transactionAcquiredDisposedCode") == "A" and value(t, "transactionDate")):
-            buys.append({"security": value(t, "securityTitle"), "date": value(t, "transactionDate")[:10],
+        kind = value(t, "transactionCoding/transactionCode") + value(t, a + "transactionAcquiredDisposedCode")
+        if kind in ("PA", "SD") and shares * price > 0 and value(t, "transactionDate"):
+            (buys if kind == "PA" else sells).append({"security": value(t, "securityTitle"), "date": value(t, "transactionDate")[:10],
                          "shares": shares, "price": price,
                          "after": number(value(t, "postTransactionAmounts/sharesOwnedFollowingTransaction")),
                          "account": value(t, "ownershipNature/directOrIndirectOwnership") + value(t, "ownershipNature/natureOfOwnership")})
     return {"company": value(doc, "issuer/issuerName"), "ticker": value(doc, "issuer/issuerTradingSymbol"),
-            "plan": yes(value(doc, "aff10b5One")), "owners": owners, "buys": buys,
+            "plan": yes(value(doc, "aff10b5One")), "owners": owners, "buys": buys, "sells": sells,
             "notes": " ".join("".join(f.itertext()).strip() for f in doc.findall("footnotes/footnote"))}
 
 
@@ -178,6 +184,40 @@ def why_not(report, companies):
             not outstanding and sum(b["shares"] * b["price"] for b in buys) > 100_000_000):
         return "looks like a typing mistake"
     return ""
+
+
+def sale(report, companies, acc, folder, when):
+    """What's kept about a filing's sales, or None if they don't count."""
+    sells = [s for s in report["sells"] if day(when[:10]) - day(s["date"]) <= OLD and not NOT_ORDINARY.search(s["security"])]
+    ticker = clean_ticker(report["ticker"])
+    if not sells or report["plan"] or ticker not in companies:
+        return None
+    outstanding = companies[ticker]["shares"]
+    if outstanding and sum(s["shares"] for s in sells) > outstanding * 0.5:
+        return None  # looks like a typing mistake
+    sold = purchase({**report, "buys": sells}, acc, folder, when)
+    keep = ("id", "folder", "when", "ticker", "person", "job", "value", "after", "from", "to", "low", "high", "trades")
+    return {k: sold[k] for k in keep} if sold["value"] >= BIG_SALE else None
+
+
+def other_side(ps, sales):
+    """Sales by other insiders close to these purchases, if they come to enough
+    to matter."""
+    buyers, filings = {p["person"] for p in ps}, {p["id"] for p in ps}
+    first, last = day(min(p["from"] for p in ps)) - NEAR, day(max(p["to"] for p in ps)) + NEAR
+    near = once_each([s for s in sales if s["ticker"] == ps[0]["ticker"] and s["person"] not in buyers
+                      and s["id"] not in filings and day(s["to"]) >= first and day(s["from"]) <= last])
+    enough = sum(s["value"] for s in near) >= SALE_PART * sum(p["value"] for p in ps)
+    return near if enough else []
+
+
+def mark_told(near, sales):
+    """Remember that readers know about these sales, and about the same ones
+    reported again by someone else."""
+    told = {(s["ticker"], tuple(s["trades"]), s["after"]) for s in near}
+    for s in sales:
+        if (s["ticker"], tuple(s["trades"]), s["after"]) in told:
+            s["told"] = True
 
 
 def clean_ticker(text):
@@ -262,7 +302,9 @@ def alerts(new, state, companies, config, today):
         enough = max(config["group_people"], before + 2 if before else 0)
         if (size and len(people) >= enough and sum(p["value"] for p in recent) >= config["group"]
                 and any(p["rank"] != "investor" for p in fresh)):
-            out.append(group_message(companies[ticker]["name"], ticker, people, size))
+            near = other_side(recent, state["sales"])
+            mark_told(near, state["sales"])
+            out.append(group_message(companies[ticker]["name"], ticker, people, size, near))
             state["sent"].append({"ticker": ticker, "day": today.isoformat(), "people": len(people)})
             for person, ps in people.items():
                 state["sent"].append({"ticker": ticker, "day": today.isoformat(), "person": person,
@@ -279,12 +321,31 @@ def alerts(new, state, companies, config, today):
             investor = spent >= config["investor"] and ps[0]["rank"] != "boss"
             boss = ps[0]["rank"] == "boss" and spent >= config["boss"] and size
             if (investor or boss) and spent > top:
-                out.append(one_message(companies[ticker]["name"], ticker, ps, size, outstanding, investor))
+                near = other_side(ps, state["sales"])
+                mark_told(near, state["sales"])
+                out.append(one_message(companies[ticker]["name"], ticker, ps, size, outstanding, investor, near))
                 state["sent"].append({"ticker": ticker, "day": today.isoformat(), "person": person, "value": spent})
     return out
 
 
 # ---------------------------------------------------------------- writing
+
+def follow_ups(new_sales, state, companies):
+    """Messages about sales reported after the alert on the purchase."""
+    out = []
+    for ticker in sorted({s["ticker"] for s in new_sales}):
+        people = {s["person"]: s["day"] for s in state["sent"] if s["ticker"] == ticker and "person" in s}
+        bought = once_each([p for p in state["purchases"] if p["ticker"] == ticker and p["person"] in people])
+        if len({p["person"] for p in bought}) == 1:  # only what the latest alert was about
+            bought = [p for p in bought if p["when"][:10] == max(people.values())] or bought
+        mark_told([s for s in state["sales"] if s.get("told")], state["sales"])  # one may have been reported again
+        fresh = [s for s in state["sales"] if s["ticker"] == ticker and not s.get("told")]
+        near = other_side(bought, fresh) if bought else []
+        if near:
+            mark_told(near, state["sales"])
+            out.append(follow_up_message(companies[ticker]["name"], ticker, bought, near, max(people.values())))
+    return out
+
 
 def job(owners):
     o = next((o for o in owners if o["officer"]), owners[0] if owners else {"title": "", "officer": False, "director": False})
@@ -381,7 +442,23 @@ def link(ps, text):
     return f'<a href="{ARCHIVES}{p["folder"]}/{p["id"].replace("-", "")}/{p["id"]}-index.htm">{text}</a>'
 
 
-def group_message(name, ticker, people, size):
+def sold_line(near):
+    """Who sold, how much and when."""
+    sellers = sorted({s["person"] for s in near})
+    who = f"{ga.esc(person_name(sellers[0]))} ({near[0]['job']})" if len(sellers) == 1 else f"{len(sellers)} other insiders"
+    return f"{who} sold {money(sum(s['value'] for s in near))} {days_of(near)}, at {prices_of(near)} a share"
+
+
+def follow_up_message(name, ticker, bought, near, told):
+    buyers = sorted({p["person"] for p in bought})
+    who = ga.esc(person_name(buyers[0])) if len(buyers) == 1 else f"{len(buyers)} insiders"
+    return "\n".join([
+        f"⚖️ <b>An insider sale at {ga.esc(company_name(name))}</b> ({ticker})", sold_line(near), "",
+        f"It's the other side of our {short_day(day(told))} alert: {who} bought {money(sum(p['value'] for p in bought))} {days_of(bought)}",
+        public_line(near), link(near, "SEC filing")])
+
+
+def group_message(name, ticker, people, size, near=()):
     every = [p for ps in people.values() for p in ps]
     ranked = sorted(people.items(), key=lambda kv: -sum(p["value"] for p in kv[1]))
     lines = [f"👥 <b>{len(people)} insiders bought {ga.esc(company_name(name))}</b> ({ticker})",
@@ -389,10 +466,12 @@ def group_message(name, ticker, people, size):
     lines += [f"• {ga.esc(person_name(who))}, {ps[0]['job']}: {money(sum(p['value'] for p in ps))}" for who, ps in ranked[:4]]
     if len(ranked) > 4:
         lines.append(f"• and {len(ranked) - 4} more")
+    if near:
+        lines += ["", "⚖️ But " + sold_line(near)]
     return "\n".join(lines + ["", public_line(every), f"Company size: {company_size(size)}", link(every, "Latest filing")])
 
 
-def one_message(name, ticker, ps, size, outstanding, investor):
+def one_message(name, ticker, ps, size, outstanding, investor, near=()):
     who, name = ga.esc(person_name(ps[0]["person"])), ga.esc(company_name(name))
     spent = f"{money(sum(p['value'] for p in ps))} {days_of(ps)}, at {prices_of(ps)} a share"
     if investor:
@@ -409,6 +488,8 @@ def one_message(name, ticker, ps, size, outstanding, investor):
             lines.append(f"Now holds {now}, " + (f"up {up:.0%}" if up >= 0.01 else "up less than 1%"))
     else:
         lines = [f"👔 <b>{name}’s {ps[0]['job']} bought shares</b> ({ticker})", f"{who} spent {spent}", ""]
+    if near:
+        lines += [""] * (lines[-1] != "") + ["⚖️ But " + sold_line(near), ""]
     lines.append(public_line(ps))
     if size:
         lines.append(f"Company size: {company_size(size)}")
@@ -462,13 +543,14 @@ def run(get=fetch, now=None):
     if not state:
         state = {"read_to": now.isoformat(), "seen": {}, "purchases": [], "sent": []}
         print("Started tracking insider purchases")
+    state.setdefault("sales", [])
     companies = load_companies(get, now)
     if not companies:
         print("No list of companies, so nothing can be checked this run", file=sys.stderr)
         return 1
 
     waiting = new_filings(state, get)[:MAX_FILINGS_PER_RUN]
-    reasons, new, unread = collections.Counter(), [], []
+    reasons, new, new_sales, unread = collections.Counter(), [], [], []
 
     def read(item):
         when, acc, folder, form = item
@@ -497,6 +579,9 @@ def run(get=fetch, now=None):
             except ET.ParseError:
                 report = None
             if report:
+                sold = sale(report, companies, acc, folder, when)
+                if sold:
+                    new_sales.append(sold)
                 drop_old(report, day(when[:10]))
             reason = why_not(report, companies) if report else "amended" if form != "4" else "unreadable"
             reasons[reason or "counted"] += 1
@@ -506,8 +591,11 @@ def run(get=fetch, now=None):
     known = {p["id"] for p in state["purchases"]}
     new = [p for p in new if p["id"] not in known]
     state["purchases"] += [p for p in new if p["value"] >= SMALL]
+    known = {s["id"] for s in state["sales"]}
+    new_sales = [s for s in new_sales if s["id"] not in known]
+    state["sales"] += new_sales
     today = day(max((w[0] for w in waiting), default=state["read_to"])[:10])
-    messages = alerts(new, state, companies, config, today)
+    messages = alerts(new, state, companies, config, today) + follow_ups(new_sales, state, companies)
     for message in messages:
         ga.send_telegram(message, channel=config["channel"])
 
@@ -518,6 +606,7 @@ def run(get=fetch, now=None):
         state["seen"] = {k: v for k, v in state["seen"].items() if dt.datetime.fromisoformat(v) >= cutoff}
         old = (today - dt.timedelta(days=config["group_days"] + 1)).isoformat()
         state["purchases"] = [p for p in state["purchases"] if p["when"][:10] >= old]
+        state["sales"] = [s for s in state["sales"] if s["when"][:10] >= old]
         state["sent"] = [s for s in state["sent"] if s["day"] >= old]
         os.makedirs(CACHE, exist_ok=True)
         save_state(state, os.path.join(CACHE, "insiders_state.json"))

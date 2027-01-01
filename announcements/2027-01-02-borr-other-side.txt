@@ -1,0 +1,11 @@
+<b>⚖️ The other side of our Borr Drilling alert</b>
+
+On 30 December we told you that director Tor Olav Trøim bought $18.2 million of Borr Drilling (BORR). That's right, but it's only half the story.
+
+The same day, at the same price of $4.55, a company closely linked to another Borr director, Thiago Mordehachvili, sold $54.6 million. That's three times as much.
+
+Both trades were made off the exchange. The notices don't say who was on the other side of either one.
+
+Our alerts only looked at purchases. Now, when other insiders of the same company sell a lot within three days of a purchase, the alert will say so. If the sale is reported later, you'll get a follow-up.
+
+Source: <a href="https://api3.oslo.oslobors.no/v1/newsreader/attachment?messageId=689901&amp;attachmentId=339008">Borr Drilling's notice, 30 December</a>

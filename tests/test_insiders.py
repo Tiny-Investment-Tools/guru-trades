@@ -27,7 +27,7 @@ def filing(person="DOE JANE A", title="Chief Executive Officer", shares=30000, p
 <aff10b5One>{plan}</aff10b5One><nonDerivativeTable><nonDerivativeTransaction><securityTitle><value>{security}</value></securityTitle>
 <transactionDate><value>{date}</value></transactionDate><transactionCoding><transactionCode>{code}</transactionCode></transactionCoding>
 <transactionAmounts><transactionShares><value>{shares}</value></transactionShares><transactionPricePerShare><value>{price}</value>
-</transactionPricePerShare><transactionAcquiredDisposedCode><value>A</value></transactionAcquiredDisposedCode></transactionAmounts>
+</transactionPricePerShare><transactionAcquiredDisposedCode><value>{"D" if code == "S" else "A"}</value></transactionAcquiredDisposedCode></transactionAmounts>
 <postTransactionAmounts><sharesOwnedFollowingTransaction><value>{after}</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
 <ownershipNature><directOrIndirectOwnership><value>D</value></directOrIndirectOwnership></ownershipNature></nonDerivativeTransaction>
 </nonDerivativeTable><footnotes><footnote id="F1">{notes}</footnote></footnotes></ownershipDocument></SEC-DOCUMENT>"""
@@ -189,6 +189,77 @@ class Groups(Bot):
         for who in ("ROE RICHARD", "POE EDGAR"):
             self.file(person=who, title="", officer=0, director=1, shares=1_200_000, after=3_000_000)
         self.assertEqual(len(self.go()), 1)
+
+
+class Sales(Bot):
+    """Like Borr Drilling on 30 December 2026: one director bought $18.2 million
+    while another's company sold $54.6 million."""
+    buyer = {"person": "Troim Tor Olav", "title": "", "officer": 0, "director": 1, "shares": 4_000_000, "price": 4.55, "after": 9_000_000}
+    seller = {"person": "Mordehachvili Thiago", "title": "", "officer": 0, "director": 1, "shares": 12_000_000, "price": 4.55,
+              "after": 20_000_000, "code": "S"}
+    line = "Thiago Mordehachvili (director) sold $54.6 million on 1 Dec, at $4.55 a share"
+
+    def test_a_sale_known_by_then_is_in_the_alert(self):
+        self.file(**self.seller)
+        self.file(**self.buyer)
+        text, = self.go()
+        self.assertTrue(text.startswith("🐋 <b>Tor Troim bought"))
+        self.assertIn(f"\n\n⚖️ But {self.line}\n\nPublic", text)
+        self.assertEqual(self.go(), [])
+
+    def test_a_sale_reported_later_gets_one_follow_up(self):
+        self.file(**self.buyer)
+        self.assertNotIn("sold", self.go()[0])
+        acc = self.file(when="2026-12-03T16:00:00-05:00", **self.seller)
+        self.assertEqual(self.go("2026-12-03T21:05:00+00:00"), [
+            f"⚖️ <b>An insider sale at Acme Steel-Works</b> (ACME)\n{self.line}\n\n"
+            "It's the other side of our 1 Dec alert: Tor Troim bought $18.2 million on 1 Dec\n"
+            "Public 3 Dec, 4:00pm New York time (2 business days later)\n"
+            f'<a href="https://www.sec.gov/Archives/edgar/data/7/{acc.replace("-", "")}/{acc}-index.htm">SEC filing</a>'])
+        # The same sale again, reported by the director's company.
+        self.file(when="2026-12-03T17:00:00-05:00", **{**self.seller, "person": "GRANULAR CAPITAL LTD"})
+        self.assertEqual(self.go("2026-12-03T22:05:00+00:00"), [])
+
+    def test_a_follow_up_leaves_out_purchases_the_alert_did(self):
+        self.file(**{**self.buyer, "shares": 500_000, "after": 5_000_000})
+        self.assertEqual(self.go(), [])
+        self.file(when="2026-12-02T16:00:00-05:00", **{**self.buyer, "date": "2026-12-02"})
+        self.assertIn("$18.2 million on 2 Dec", self.go("2026-12-02T21:05:00+00:00")[0])
+        self.file(when="2026-12-03T16:00:00-05:00", **self.seller)
+        self.assertIn("our 2 Dec alert: Tor Troim bought $18.2 million on 2 Dec\n", self.go("2026-12-03T21:05:00+00:00")[0])
+
+    def test_state_from_before_sales_were_kept(self):
+        self.file(**self.buyer)
+        self.go()
+        for path in (ia.STATE_FILE, os.path.join(ia.CACHE, "insiders_state.json")):
+            state = json.load(open(path))
+            del state["sales"]
+            ia.save_state(state, path)
+        self.file(when="2026-12-03T16:00:00-05:00", **self.seller)
+        self.assertEqual(len(self.go("2026-12-03T21:05:00+00:00")), 1)
+
+    def test_sales_alone_are_not_news(self):
+        self.file(**self.seller)
+        self.assertEqual(self.go(), [])
+
+    def test_sales_that_are_not_mentioned(self):
+        for why, kw in {"small next to the purchase": {"shares": 1_900_000}, "a plan": {"plan": 1}, "tax withheld": {"code": "F"},
+                        "weeks apart": {"date": "2026-11-25"}, "another company": {"ticker": "GLOB"},
+                        "the buyer's own": {"person": "Troim Tor Olav"}, "not shares": {"security": "Warrant"}}.items():
+            with self.subTest(why):
+                self.filed.clear()
+                self.setUp()
+                self.file(**{**self.seller, **kw})
+                self.file(**self.buyer)
+                text, = self.go()
+                self.assertNotIn("sold", text)
+
+    def test_a_group_alert_mentions_them_too(self):
+        for i, who in enumerate(("ROE RICHARD", "POE EDGAR", "LEE ANN")):
+            self.file(person=who, title="SVP", shares=10000 + i, price=10.0 + i / 10)
+        for i, who in enumerate(("KAY MARY", "ORR BOBBY")):
+            self.file(person=who, title="SVP", shares=30000 + i, price=10.0, code="S")
+        self.assertIn("\n\n⚖️ But 2 other insiders sold $600,000 on 1 Dec, at $10.00 a share\n\nPublic", self.go()[0])
 
 
 class Running(Bot):
